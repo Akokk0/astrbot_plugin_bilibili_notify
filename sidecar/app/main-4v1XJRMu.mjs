@@ -1,6 +1,6 @@
-import { a as __require, n as __esmMin, o as __toCommonJS, r as __exportAll, s as __toESM, t as __commonJSMin } from "./chunk-B6ditiVD.mjs";
-import { t as require_src } from "./src-B9BmFhjL.mjs";
-import { t as require_dist$10 } from "./dist-qu_lINMw.mjs";
+import { a as __require, n as __esmMin, o as __toCommonJS, r as __exportAll, s as __toESM, t as __commonJSMin } from "./rolldown-runtime-DlpNvrWU.mjs";
+import { t as require_src } from "./src-BF-NK-y6.mjs";
+import { t as require_dist$10 } from "./dist-BJ-DqMkE.mjs";
 import fs, { accessSync } from "node:fs";
 import path from "node:path";
 import { URL as URL$1, fileURLToPath, urlToHttpOptions } from "node:url";
@@ -21643,7 +21643,7 @@ var require_es_proposals = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 var require_namedTypes = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.namedTypes = void 0;
-	(function(namedTypes) {})(exports.namedTypes || (exports.namedTypes = {}));
+	exports.namedTypes || (exports.namedTypes = {});
 }));
 //#endregion
 //#region ../../node_modules/ast-types/main.js
@@ -26305,6 +26305,11 @@ var require_dist = /* @__PURE__ */ __commonJSMin(((exports) => {
 //#region ../../node_modules/@puppeteer/browsers/lib/esm/httpUtil.js
 var import_semver = /* @__PURE__ */ __toESM(require_semver(), 1);
 var import_dist = require_dist();
+/**
+* @license
+* Copyright 2023 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 function httpRequest(url, method, response, keepAlive = true) {
 	const options = {
 		protocol: url.protocol,
@@ -26601,6 +26606,11 @@ function relativeExecutablePath$2(platform, _buildId) {
 		case BrowserPlatform.WIN64: return path.join("chromedriver-" + folder$1(platform), "chromedriver.exe");
 	}
 }
+/**
+* @license
+* Copyright 2023 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 function folder(platform) {
 	switch (platform) {
 		case BrowserPlatform.LINUX_ARM:
@@ -26627,6 +26637,11 @@ async function resolveBuildId$2(platform) {
 function compareVersions$1(a, b) {
 	return Number(a) - Number(b);
 }
+/**
+* @license
+* Copyright 2023 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 function parseBuildId(buildId) {
 	for (const value of Object.values(FirefoxChannel)) if (buildId.startsWith(value + "_")) {
 		buildId = buildId.substring(value.length + 1);
@@ -26691,7 +26706,7 @@ async function createProfile$1(options) {
 }
 function defaultProfilePreferences(extraPrefs) {
 	const server = "dummy.test";
-	const defaultPrefs = {
+	return Object.assign({
 		"app.normandy.api_url": "",
 		"app.update.checkInstallTime": false,
 		"app.update.disabledForTesting": true,
@@ -26767,8 +26782,7 @@ function defaultProfilePreferences(extraPrefs) {
 		"startup.homepage_welcome_url.additional": "",
 		"toolkit.cosmeticAnimations.enabled": false,
 		"toolkit.startup.max_resumed_crashes": -1
-	};
-	return Object.assign(defaultPrefs, extraPrefs);
+	}, extraPrefs);
 }
 async function backupFile(input) {
 	if (!fs.existsSync(input)) return;
@@ -26795,6 +26809,11 @@ async function syncPreferences(options) {
 function compareVersions(a, b) {
 	return parseInt(a.replace(".", ""), 16) - parseInt(b.replace(".", ""), 16);
 }
+/**
+* @license
+* Copyright 2023 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 Browser.CHROMEDRIVER, Browser.CHROMEHEADLESSSHELL, Browser.CHROME, Browser.CHROMIUM, Browser.FIREFOX;
 Browser.CHROMEDRIVER, Browser.CHROMEHEADLESSSHELL, Browser.CHROME, Browser.CHROMIUM, Browser.FIREFOX;
 const executablePathByBrowser = {
@@ -27677,7 +27696,22 @@ var require_node_progress = /* @__PURE__ */ __commonJSMin(((exports, module) => 
 (/* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = require_node_progress();
 })))();
+/**
+* @license
+* Copyright 2026 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
+/**
+* @license
+* Copyright 2023 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 (0, import_src.default)("puppeteer:browsers:fileUtil");
+/**
+* @license
+* Copyright 2017 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 (0, import_src.default)("puppeteer:browsers:install");
 /**
 *
@@ -27697,11 +27731,23 @@ async function getInstalledBrowsers(options) {
 	return new Cache(options.cacheDir).getInstalledBrowsers();
 }
 //#endregion
+//#region ../../node_modules/@puppeteer/browsers/lib/esm/CLI.js
+/**
+* @license
+* Copyright 2023 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
+//#endregion
 //#region ../../node_modules/@puppeteer/browsers/lib/esm/main.js
 var main_exports = /* @__PURE__ */ __exportAll({
 	Browser: () => Browser,
 	detectBrowserPlatform: () => detectBrowserPlatform,
 	resolveDefaultUserDataDir: () => resolveDefaultUserDataDir
 });
+/**
+* @license
+* Copyright 2023 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 //#endregion
 export { require_dist$8 as _, TimeoutError as a, computeSystemExecutablePath as c, createProfile as d, resolveBuildId as f, init_esm_shims as g, __dirname as h, CDP_WEBSOCKET_ENDPOINT_REGEX as i, launch as l, ChromeReleaseChannel as m, getInstalledBrowsers as n, WEBDRIVER_BIDI_WEBSOCKET_ENDPOINT_REGEX as o, Browser as p, uninstall as r, computeExecutablePath as s, main_exports as t, detectBrowserPlatform as u, require_dist$9 as v };

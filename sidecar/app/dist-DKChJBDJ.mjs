@@ -335,7 +335,7 @@ function getBtoa() {
 		throw new Error("Unsupported environment: `window.btoa` or `Buffer` should be supported.");
 	};
 }
-const btoa = /* @__PURE__ */ getBtoa();
+const btoa = /*#__PURE__*/ getBtoa();
 var SourceMap = class {
 	constructor(properties) {
 		this.version = 3;

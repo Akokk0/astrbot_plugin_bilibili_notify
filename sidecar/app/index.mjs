@@ -1,10 +1,9 @@
-import { a as __require, i as __reExport, r as __exportAll, s as __toESM, t as __commonJSMin } from "./chunk-B6ditiVD.mjs";
-import { t as require_src$2 } from "./src-B9BmFhjL.mjs";
-import { _ as require_dist$8, a as TimeoutError, c as computeSystemExecutablePath, d as createProfile, f as resolveBuildId, g as init_esm_shims, h as __dirname$1, i as CDP_WEBSOCKET_ENDPOINT_REGEX, l as launch$1, n as getInstalledBrowsers, o as WEBDRIVER_BIDI_WEBSOCKET_ENDPOINT_REGEX, p as Browser, r as uninstall, s as computeExecutablePath, u as detectBrowserPlatform, v as require_dist$7 } from "./main-BDBh5RkZ.mjs";
-import { t as require_dist$9 } from "./dist-BVjtW4y5.mjs";
-import { At as bufferCount, Bt as lastValueFrom, C as createIncrementalIdGenerator, Dt as DisposableStack, Et as EventEmitter$6, F as guarded, Ft as filter, Jt as timer, Kt as takeUntil, Lt as firstValueFrom, Mt as concatMap, Ot as asyncDisposeSymbol, Rt as from, Tt as environment, Ut as race, Vt as map, Y as CDPSessionEvent, c as Connection, et as DEFAULT_VIEWPORT, n as Puppeteer, ot as fromEmitterEvent, qt as tap, r as CdpBrowser, rt as debugError, t as PUPPETEER_REVISIONS, vt as TimeoutError$1, wt as assert$2, zt as fromEvent } from "./index-browser-pJUbRdKq.mjs";
-import { t as NodeWebSocketTransport } from "./NodeWebSocketTransport-CIJNr5hR.mjs";
-import { n as convertPuppeteerChannelToBrowsersChannel } from "./LaunchOptions-DzpdU-vJ.mjs";
+import { a as __require, i as __reExport, r as __exportAll, s as __toESM, t as __commonJSMin } from "./rolldown-runtime-DlpNvrWU.mjs";
+import { t as require_src$2 } from "./src-BF-NK-y6.mjs";
+import { _ as require_dist$8, a as TimeoutError, c as computeSystemExecutablePath, d as createProfile, f as resolveBuildId, g as init_esm_shims, h as __dirname$1, i as CDP_WEBSOCKET_ENDPOINT_REGEX, l as launch$1, m as ChromeReleaseChannel, n as getInstalledBrowsers, o as WEBDRIVER_BIDI_WEBSOCKET_ENDPOINT_REGEX, p as Browser, r as uninstall, s as computeExecutablePath, u as detectBrowserPlatform, v as require_dist$7 } from "./main-4v1XJRMu.mjs";
+import { t as require_dist$9 } from "./dist-B1OoHiME.mjs";
+import { At as bufferCount, Bt as lastValueFrom, C as createIncrementalIdGenerator, Dt as DisposableStack, Et as EventEmitter$8, F as guarded, Ft as filter, Jt as timer, Kt as takeUntil, Lt as firstValueFrom, Mt as concatMap, Ot as asyncDisposeSymbol, Rt as from, Tt as environment, Ut as race, Vt as map, Y as CDPSessionEvent, c as Connection, et as DEFAULT_VIEWPORT, n as Puppeteer, ot as fromEmitterEvent, qt as tap, r as CdpBrowser, rt as debugError, t as PUPPETEER_REVISIONS, vt as TimeoutError$1, wt as assert$2, zt as fromEvent } from "./index-browser-BjZYkZJx.mjs";
+import { t as packageVersion } from "./version-CwgB0SQw.mjs";
 import fs, { constants, existsSync, readFileSync, realpathSync } from "node:fs";
 import path, { dirname, join, resolve } from "node:path";
 import { URL as URL$1, fileURLToPath, pathToFileURL } from "node:url";
@@ -196,7 +195,7 @@ var require_util$3 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		if (Math.abs(ratio - roundedRatio) < tolerance) return 0;
 		return ratio - roundedRatio;
 	}
-	const EVALUATING = /* @__PURE__ */ Symbol("evaluating");
+	const EVALUATING = /* @__PURE__*/ Symbol("evaluating");
 	function defineLazy(object, key, getter) {
 		let value = void 0;
 		Object.defineProperty(object, key, {
@@ -404,8 +403,8 @@ var require_util$3 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		float64: [-Number.MAX_VALUE, Number.MAX_VALUE]
 	};
 	exports.BIGINT_FORMAT_RANGES = {
-		int64: [/* @__PURE__ */ BigInt("-9223372036854775808"), /* @__PURE__ */ BigInt("9223372036854775807")],
-		uint64: [/* @__PURE__ */ BigInt(0), /* @__PURE__ */ BigInt("18446744073709551615")]
+		int64: [/* @__PURE__*/ BigInt("-9223372036854775808"), /* @__PURE__*/ BigInt("9223372036854775807")],
+		uint64: [/* @__PURE__*/ BigInt(0), /* @__PURE__*/ BigInt("18446744073709551615")]
 	};
 	function pick(schema, mask) {
 		const currDef = schema._zod.def;
@@ -873,7 +872,7 @@ var require_parse$4 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		}, ctx);
 		if (result instanceof Promise) throw new core.$ZodAsyncError();
 		if (result.issues.length) {
-			const e = new (_params?.Err ?? _Err)(result.issues.map((iss) => util.finalizeIssue(iss, ctx, core.config())));
+			const e = new ((_params?.Err) ?? _Err)(result.issues.map((iss) => util.finalizeIssue(iss, ctx, core.config())));
 			util.captureStackTrace(e, _params?.callee);
 			throw e;
 		}
@@ -892,7 +891,7 @@ var require_parse$4 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		}, ctx);
 		if (result instanceof Promise) result = await result;
 		if (result.issues.length) {
-			const e = new (params?.Err ?? _Err)(result.issues.map((iss) => util.finalizeIssue(iss, ctx, core.config())));
+			const e = new ((params?.Err) ?? _Err)(result.issues.map((iss) => util.finalizeIssue(iss, ctx, core.config())));
 			util.captureStackTrace(e, params?.callee);
 			throw e;
 		}
@@ -1242,7 +1241,7 @@ var require_checks$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			});
 		};
 	});
-	exports.$ZodCheckMultipleOf = /* @__PURE__ */ core.$constructor("$ZodCheckMultipleOf", (inst, def) => {
+	exports.$ZodCheckMultipleOf = /*@__PURE__*/ core.$constructor("$ZodCheckMultipleOf", (inst, def) => {
 		exports.$ZodCheck.init(inst, def);
 		inst._zod.onattach.push((inst) => {
 			var _a;
@@ -2716,7 +2715,7 @@ var require_schemas$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			});
 		};
 	});
-	exports.$ZodDiscriminatedUnion = /* @__PURE__ */ core.$constructor("$ZodDiscriminatedUnion", (inst, def) => {
+	exports.$ZodDiscriminatedUnion = /*@__PURE__*/ core.$constructor("$ZodDiscriminatedUnion", (inst, def) => {
 		def.inclusive = false;
 		exports.$ZodUnion.init(inst, def);
 		const _super = inst._zod.parse;
@@ -11715,14 +11714,14 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	const registries = __importStar(require_registries());
 	const schemas = __importStar(require_schemas$1());
 	const util = __importStar(require_util$3());
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _string(Class, params) {
 		return new Class({
 			type: "string",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _coercedString(Class, params) {
 		return new Class({
 			type: "string",
@@ -11730,7 +11729,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _email(Class, params) {
 		return new Class({
 			type: "string",
@@ -11740,7 +11739,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _guid(Class, params) {
 		return new Class({
 			type: "string",
@@ -11750,7 +11749,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _uuid(Class, params) {
 		return new Class({
 			type: "string",
@@ -11760,7 +11759,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _uuidv4(Class, params) {
 		return new Class({
 			type: "string",
@@ -11771,7 +11770,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _uuidv6(Class, params) {
 		return new Class({
 			type: "string",
@@ -11782,7 +11781,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _uuidv7(Class, params) {
 		return new Class({
 			type: "string",
@@ -11793,7 +11792,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _url(Class, params) {
 		return new Class({
 			type: "string",
@@ -11803,7 +11802,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _emoji(Class, params) {
 		return new Class({
 			type: "string",
@@ -11813,7 +11812,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _nanoid(Class, params) {
 		return new Class({
 			type: "string",
@@ -11828,7 +11827,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	* (timestamps embedded in the id). Use {@link _cuid2} instead.
 	* See https://github.com/paralleldrive/cuid.
 	*/
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _cuid(Class, params) {
 		return new Class({
 			type: "string",
@@ -11838,7 +11837,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _cuid2(Class, params) {
 		return new Class({
 			type: "string",
@@ -11848,7 +11847,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _ulid(Class, params) {
 		return new Class({
 			type: "string",
@@ -11858,7 +11857,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _xid(Class, params) {
 		return new Class({
 			type: "string",
@@ -11868,7 +11867,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _ksuid(Class, params) {
 		return new Class({
 			type: "string",
@@ -11878,7 +11877,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _ipv4(Class, params) {
 		return new Class({
 			type: "string",
@@ -11888,7 +11887,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _ipv6(Class, params) {
 		return new Class({
 			type: "string",
@@ -11898,7 +11897,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _mac(Class, params) {
 		return new Class({
 			type: "string",
@@ -11908,7 +11907,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _cidrv4(Class, params) {
 		return new Class({
 			type: "string",
@@ -11918,7 +11917,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _cidrv6(Class, params) {
 		return new Class({
 			type: "string",
@@ -11928,7 +11927,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _base64(Class, params) {
 		return new Class({
 			type: "string",
@@ -11938,7 +11937,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _base64url(Class, params) {
 		return new Class({
 			type: "string",
@@ -11948,7 +11947,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _e164(Class, params) {
 		return new Class({
 			type: "string",
@@ -11958,7 +11957,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _jwt(Class, params) {
 		return new Class({
 			type: "string",
@@ -11975,7 +11974,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		Millisecond: 3,
 		Microsecond: 6
 	};
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _isoDateTime(Class, params) {
 		return new Class({
 			type: "string",
@@ -11987,7 +11986,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _isoDate(Class, params) {
 		return new Class({
 			type: "string",
@@ -11996,7 +11995,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _isoTime(Class, params) {
 		return new Class({
 			type: "string",
@@ -12006,7 +12005,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _isoDuration(Class, params) {
 		return new Class({
 			type: "string",
@@ -12015,7 +12014,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _number(Class, params) {
 		return new Class({
 			type: "number",
@@ -12023,7 +12022,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _coercedNumber(Class, params) {
 		return new Class({
 			type: "number",
@@ -12032,7 +12031,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _int(Class, params) {
 		return new Class({
 			type: "number",
@@ -12042,7 +12041,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _float32(Class, params) {
 		return new Class({
 			type: "number",
@@ -12052,7 +12051,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _float64(Class, params) {
 		return new Class({
 			type: "number",
@@ -12062,7 +12061,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _int32(Class, params) {
 		return new Class({
 			type: "number",
@@ -12072,7 +12071,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _uint32(Class, params) {
 		return new Class({
 			type: "number",
@@ -12082,14 +12081,14 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _boolean(Class, params) {
 		return new Class({
 			type: "boolean",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _coercedBoolean(Class, params) {
 		return new Class({
 			type: "boolean",
@@ -12097,14 +12096,14 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _bigint(Class, params) {
 		return new Class({
 			type: "bigint",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _coercedBigint(Class, params) {
 		return new Class({
 			type: "bigint",
@@ -12112,7 +12111,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _int64(Class, params) {
 		return new Class({
 			type: "bigint",
@@ -12122,7 +12121,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _uint64(Class, params) {
 		return new Class({
 			type: "bigint",
@@ -12132,57 +12131,57 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _symbol(Class, params) {
 		return new Class({
 			type: "symbol",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _undefined(Class, params) {
 		return new Class({
 			type: "undefined",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _null(Class, params) {
 		return new Class({
 			type: "null",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _any(Class) {
 		return new Class({ type: "any" });
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _unknown(Class) {
 		return new Class({ type: "unknown" });
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _never(Class, params) {
 		return new Class({
 			type: "never",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _void(Class, params) {
 		return new Class({
 			type: "void",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _date(Class, params) {
 		return new Class({
 			type: "date",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _coercedDate(Class, params) {
 		return new Class({
 			type: "date",
@@ -12190,14 +12189,14 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _nan(Class, params) {
 		return new Class({
 			type: "nan",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _lt(value, params) {
 		return new checks.$ZodCheckLessThan({
 			check: "less_than",
@@ -12206,7 +12205,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			inclusive: false
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _lte(value, params) {
 		return new checks.$ZodCheckLessThan({
 			check: "less_than",
@@ -12215,7 +12214,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			inclusive: true
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _gt(value, params) {
 		return new checks.$ZodCheckGreaterThan({
 			check: "greater_than",
@@ -12224,7 +12223,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			inclusive: false
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _gte(value, params) {
 		return new checks.$ZodCheckGreaterThan({
 			check: "greater_than",
@@ -12233,23 +12232,23 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			inclusive: true
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _positive(params) {
 		return /* @__PURE__ */ _gt(0, params);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _negative(params) {
 		return /* @__PURE__ */ _lt(0, params);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _nonpositive(params) {
 		return /* @__PURE__ */ _lte(0, params);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _nonnegative(params) {
 		return /* @__PURE__ */ _gte(0, params);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _multipleOf(value, params) {
 		return new checks.$ZodCheckMultipleOf({
 			check: "multiple_of",
@@ -12257,7 +12256,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			value
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _maxSize(maximum, params) {
 		return new checks.$ZodCheckMaxSize({
 			check: "max_size",
@@ -12265,7 +12264,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			maximum
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _minSize(minimum, params) {
 		return new checks.$ZodCheckMinSize({
 			check: "min_size",
@@ -12273,7 +12272,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			minimum
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _size(size, params) {
 		return new checks.$ZodCheckSizeEquals({
 			check: "size_equals",
@@ -12281,7 +12280,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			size
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _maxLength(maximum, params) {
 		return new checks.$ZodCheckMaxLength({
 			check: "max_length",
@@ -12289,7 +12288,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			maximum
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _minLength(minimum, params) {
 		return new checks.$ZodCheckMinLength({
 			check: "min_length",
@@ -12297,7 +12296,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			minimum
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _length(length, params) {
 		return new checks.$ZodCheckLengthEquals({
 			check: "length_equals",
@@ -12305,7 +12304,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			length
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _regex(pattern, params) {
 		return new checks.$ZodCheckRegex({
 			check: "string_format",
@@ -12314,7 +12313,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			pattern
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _lowercase(params) {
 		return new checks.$ZodCheckLowerCase({
 			check: "string_format",
@@ -12322,7 +12321,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _uppercase(params) {
 		return new checks.$ZodCheckUpperCase({
 			check: "string_format",
@@ -12330,7 +12329,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _includes(includes, params) {
 		return new checks.$ZodCheckIncludes({
 			check: "string_format",
@@ -12339,7 +12338,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			includes
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _startsWith(prefix, params) {
 		return new checks.$ZodCheckStartsWith({
 			check: "string_format",
@@ -12348,7 +12347,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			prefix
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _endsWith(suffix, params) {
 		return new checks.$ZodCheckEndsWith({
 			check: "string_format",
@@ -12357,7 +12356,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			suffix
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _property(property, schema, params) {
 		return new checks.$ZodCheckProperty({
 			check: "property",
@@ -12366,7 +12365,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _mime(types, params) {
 		return new checks.$ZodCheckMimeType({
 			check: "mime_type",
@@ -12374,34 +12373,34 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _overwrite(tx) {
 		return new checks.$ZodCheckOverwrite({
 			check: "overwrite",
 			tx
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _normalize(form) {
 		return /* @__PURE__ */ _overwrite((input) => input.normalize(form));
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _trim() {
 		return /* @__PURE__ */ _overwrite((input) => input.trim());
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _toLowerCase() {
 		return /* @__PURE__ */ _overwrite((input) => input.toLowerCase());
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _toUpperCase() {
 		return /* @__PURE__ */ _overwrite((input) => input.toUpperCase());
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _slugify() {
 		return /* @__PURE__ */ _overwrite((input) => util.slugify(input));
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _array(Class, element, params) {
 		return new Class({
 			type: "array",
@@ -12409,7 +12408,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _union(Class, options, params) {
 		return new Class({
 			type: "union",
@@ -12425,7 +12424,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _discriminatedUnion(Class, discriminator, options, params) {
 		return new Class({
 			type: "union",
@@ -12434,7 +12433,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _intersection(Class, left, right) {
 		return new Class({
 			type: "intersection",
@@ -12442,7 +12441,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			right
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _tuple(Class, items, _paramsOrRest, _params) {
 		const hasRest = _paramsOrRest instanceof schemas.$ZodType;
 		const params = hasRest ? _params : _paramsOrRest;
@@ -12453,7 +12452,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _record(Class, keyType, valueType, params) {
 		return new Class({
 			type: "record",
@@ -12462,7 +12461,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _map(Class, keyType, valueType, params) {
 		return new Class({
 			type: "map",
@@ -12471,7 +12470,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _set(Class, valueType, params) {
 		return new Class({
 			type: "set",
@@ -12479,7 +12478,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _enum(Class, values, params) {
 		return new Class({
 			type: "enum",
@@ -12494,7 +12493,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	* z.enum(Colors);
 	* ```
 	*/
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _nativeEnum(Class, entries, params) {
 		return new Class({
 			type: "enum",
@@ -12502,7 +12501,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _literal(Class, value, params) {
 		return new Class({
 			type: "literal",
@@ -12510,35 +12509,35 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _file(Class, params) {
 		return new Class({
 			type: "file",
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _transform(Class, fn) {
 		return new Class({
 			type: "transform",
 			transform: fn
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _optional(Class, innerType) {
 		return new Class({
 			type: "optional",
 			innerType
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _nullable(Class, innerType) {
 		return new Class({
 			type: "nullable",
 			innerType
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _default(Class, innerType, defaultValue) {
 		return new Class({
 			type: "default",
@@ -12548,7 +12547,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			}
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _nonoptional(Class, innerType, params) {
 		return new Class({
 			type: "nonoptional",
@@ -12556,14 +12555,14 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _success(Class, innerType) {
 		return new Class({
 			type: "success",
 			innerType
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _catch(Class, innerType, catchValue) {
 		return new Class({
 			type: "catch",
@@ -12571,7 +12570,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			catchValue: typeof catchValue === "function" ? catchValue : () => catchValue
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _pipe(Class, in_, out) {
 		return new Class({
 			type: "pipe",
@@ -12579,14 +12578,14 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			out
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _readonly(Class, innerType) {
 		return new Class({
 			type: "readonly",
 			innerType
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _templateLiteral(Class, parts, params) {
 		return new Class({
 			type: "template_literal",
@@ -12594,21 +12593,21 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _lazy(Class, getter) {
 		return new Class({
 			type: "lazy",
 			getter
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _promise(Class, innerType) {
 		return new Class({
 			type: "promise",
 			innerType
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _custom(Class, fn, _params) {
 		const norm = util.normalizeParams(_params);
 		norm.abort ?? (norm.abort = true);
@@ -12619,7 +12618,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...norm
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _refine(Class, fn, _params) {
 		return new Class({
 			type: "custom",
@@ -12628,7 +12627,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			...util.normalizeParams(_params)
 		});
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _superRefine(fn, params) {
 		const ch = /* @__PURE__ */ _check((payload) => {
 			payload.addIssue = (issue) => {
@@ -12647,7 +12646,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		}, params);
 		return ch;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _check(fn, params) {
 		const ch = new checks.$ZodCheck({
 			check: "custom",
@@ -12656,7 +12655,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		ch._zod.check = fn;
 		return ch;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function describe(description) {
 		const ch = new checks.$ZodCheck({ check: "describe" });
 		ch._zod.onattach = [(inst) => {
@@ -12669,7 +12668,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		ch._zod.check = () => {};
 		return ch;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function meta(metadata) {
 		const ch = new checks.$ZodCheck({ check: "meta" });
 		ch._zod.onattach = [(inst) => {
@@ -12682,7 +12681,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		ch._zod.check = () => {};
 		return ch;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _stringbool(Classes, _params) {
 		const params = util.normalizeParams(_params);
 		let truthyArray = params.truthy ?? [
@@ -12744,7 +12743,7 @@ var require_api$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		});
 		return codec;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function _stringFormat(Class, format, fnOrRegex, _params = {}) {
 		const params = util.normalizeParams(_params);
 		const def = {
@@ -13687,8 +13686,8 @@ var require_core = /* @__PURE__ */ __commonJSMin(((exports) => {
 	}) : function(o, v) {
 		o["default"] = v;
 	});
-	var __exportStar = exports && exports.__exportStar || function(m, exports$7) {
-		for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports$7, p)) __createBinding(exports$7, m, p);
+	var __exportStar = exports && exports.__exportStar || function(m, exports$6) {
+		for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports$6, p)) __createBinding(exports$6, m, p);
 	};
 	var __importStar = exports && exports.__importStar || function(mod) {
 		if (mod && mod.__esModule) return mod;
@@ -15611,7 +15610,7 @@ var require_compat = /* @__PURE__ */ __commonJSMin(((exports) => {
 	}
 	/** @deprecated Do not use. Stub definition, only included for zod-to-json-schema compatibility. */
 	var ZodFirstPartyTypeKind;
-	(function(ZodFirstPartyTypeKind) {})(ZodFirstPartyTypeKind || (exports.ZodFirstPartyTypeKind = ZodFirstPartyTypeKind = {}));
+	ZodFirstPartyTypeKind || (exports.ZodFirstPartyTypeKind = ZodFirstPartyTypeKind = {});
 }));
 //#endregion
 //#region ../../node_modules/zod/v4/classic/from-json-schema.cjs
@@ -15657,7 +15656,7 @@ var require_from_json_schema = /* @__PURE__ */ __commonJSMin(((exports) => {
 		..._checks,
 		iso: _iso
 	};
-	const RECOGNIZED_KEYS = /* @__PURE__ */ new Set([
+	const RECOGNIZED_KEYS = /*@__PURE__*/ new Set([
 		"$schema",
 		"$ref",
 		"$defs",
@@ -16074,8 +16073,8 @@ var require_external = /* @__PURE__ */ __commonJSMin(((exports) => {
 		__setModuleDefault(result, mod);
 		return result;
 	};
-	var __exportStar = exports && exports.__exportStar || function(m, exports$6) {
-		for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports$6, p)) __createBinding(exports$6, m, p);
+	var __exportStar = exports && exports.__exportStar || function(m, exports$5) {
+		for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports$5, p)) __createBinding(exports$5, m, p);
 	};
 	var __importDefault = exports && exports.__importDefault || function(mod) {
 		return mod && mod.__esModule ? mod : { "default": mod };
@@ -16259,8 +16258,8 @@ var require_zod = /* @__PURE__ */ __commonJSMin(((exports) => {
 		__setModuleDefault(result, mod);
 		return result;
 	};
-	var __exportStar = exports && exports.__exportStar || function(m, exports$5) {
-		for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports$5, p)) __createBinding(exports$5, m, p);
+	var __exportStar = exports && exports.__exportStar || function(m, exports$4) {
+		for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports$4, p)) __createBinding(exports$4, m, p);
 	};
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.z = void 0;
@@ -17095,13 +17094,15 @@ targetId: zod.z.uuid().optional() });
 	* - `koishi-bot`：仅 koishi 薄壳侧实现，通过 `ctx.bots[botPlatform]` 调 koishi bot
 	*   `sendMessage`；独立端不注册该 platform adapter
 	* - `astrbot`：仅 AstrBot 插件侧实现，通过 Python 壳按 `unified_msg_origin` 投递
+	* - `qq-official`：独立端 QQ 官方机器人(q.qq.com)WS 网关 adapter,频道/群/C2C
 	*/
 	const PushTargetPlatformSchema = zod.z.union([
 		zod.z.literal("onebot"),
 		zod.z.literal("webhook"),
 		zod.z.literal("web-dashboard"),
 		zod.z.literal("koishi-bot"),
-		zod.z.literal("astrbot")
+		zod.z.literal("astrbot"),
+		zod.z.literal("qq-official")
 	]);
 	const PushTargetScopeSchema = zod.z.enum([
 		"group",
@@ -17183,6 +17184,21 @@ targetId: zod.z.uuid().optional() });
 		selfId: zod.z.string().optional()
 	});
 	const AstrBotAdapterConfigSchema = zod.z.object({}).strict();
+	/**
+	* QQ 官方机器人公域/私域类型。私域可发原生 markdown,公域只能发模板 markdown ——
+	* 决定 adapter 的 markdown 能力门控(私域默认开、公域默认关)。
+	*/
+	const QQOfficialBotTypeSchema = zod.z.enum(["public", "private"]);
+	/**
+	* QQ 官方机器人(q.qq.com,非 OneBot/NapCat)适配器连接配置。
+	* 鉴权 appId+appSecret → getAppAccessToken;`sandbox` 切沙箱/正式环境的 wss+REST host。
+	*/
+	const QQOfficialAdapterConfigSchema = zod.z.object({
+		appId: zod.z.string().min(1),
+		appSecret: zod.z.string().min(1),
+		sandbox: zod.z.boolean().default(false),
+		botType: QQOfficialBotTypeSchema.default("public")
+	}).strict();
 	const PushAdapterTestStatusSchema = zod.z.object({
 		ok: zod.z.boolean(),
 		lastCheckedAt: zod.z.string(),
@@ -17226,12 +17242,18 @@ targetId: zod.z.uuid().optional() });
 		platform: zod.z.literal("astrbot"),
 		config: AstrBotAdapterConfigSchema
 	});
+	const QQOfficialAdapterSchema = zod.z.object({
+		...PushAdapterCommonShape,
+		platform: zod.z.literal("qq-official"),
+		config: QQOfficialAdapterConfigSchema
+	});
 	const PushAdapterSchema = zod.z.discriminatedUnion("platform", [
 		OnebotAdapterSchema,
 		WebhookAdapterSchema,
 		WebDashboardAdapterSchema,
 		KoishiBotAdapterSchema,
-		AstrBotAdapterSchema
+		AstrBotAdapterSchema,
+		QQOfficialAdapterSchema
 	]);
 	const OnebotSessionSchema = zod.z.object({
 		groupId: zod.z.string().optional(),
@@ -17255,6 +17277,18 @@ targetId: zod.z.uuid().optional() });
 		sessionId: zod.z.string().optional(),
 		/** 展示用会话名摘要。 */
 		sessionName: zod.z.string().optional()
+	}).strict();
+	/**
+	* QQ 官方机器人会话。按 target.scope 用不同字段(发送时运行期校验,缺失即拒)。
+	* - channel(频道子频道):channelId 必填,guildId 仅面板分组/排错用。
+	* - group(群):groupOpenid —— 不透明 id,只能从入站事件捞,用户不可手填群号。
+	* - private(C2C 单聊):userOpenid —— 同样从入站事件捞。
+	*/
+	const QQOfficialSessionSchema = zod.z.object({
+		guildId: zod.z.string().optional(),
+		channelId: zod.z.string().optional(),
+		groupOpenid: zod.z.string().optional(),
+		userOpenid: zod.z.string().optional()
 	}).strict();
 	const PushTargetCommonShape = {
 		id: zod.z.uuid(),
@@ -17296,12 +17330,18 @@ targetId: zod.z.uuid().optional() });
 		platform: zod.z.literal("astrbot"),
 		session: AstrBotSessionSchema
 	});
+	const QQOfficialPushTargetSchema = zod.z.object({
+		...PushTargetCommonShape,
+		platform: zod.z.literal("qq-official"),
+		session: QQOfficialSessionSchema
+	});
 	const PushTargetSchema = zod.z.discriminatedUnion("platform", [
 		OnebotPushTargetSchema,
 		WebhookPushTargetSchema,
 		WebDashboardPushTargetSchema,
 		KoishiBotPushTargetSchema,
-		AstrBotPushTargetSchema
+		AstrBotPushTargetSchema,
+		QQOfficialPushTargetSchema
 	]).superRefine((target, ctx) => {
 		if (target.managedBy === "adapter" && target.platform !== "webhook") ctx.addIssue({
 			code: "custom",
@@ -17510,6 +17550,9 @@ targetId: zod.z.uuid().optional() });
 	exports.PushTargetPlatformSchema = PushTargetPlatformSchema;
 	exports.PushTargetSchema = PushTargetSchema;
 	exports.PushTargetScopeSchema = PushTargetScopeSchema;
+	exports.QQOfficialAdapterConfigSchema = QQOfficialAdapterConfigSchema;
+	exports.QQOfficialBotTypeSchema = QQOfficialBotTypeSchema;
+	exports.QQOfficialSessionSchema = QQOfficialSessionSchema;
 	exports.ScheduleConfigPartialSchema = ScheduleConfigPartialSchema;
 	exports.ScheduleConfigSchema = ScheduleConfigSchema;
 	exports.SpecialUserSchema = SpecialUserSchema;
@@ -25901,8 +25944,8 @@ var require_form_data = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var CombinedStream = require_combined_stream();
 	var util$8 = __require("util");
 	var path$4 = __require("path");
-	var http$6 = __require("http");
-	var https$5 = __require("https");
+	var http$8 = __require("http");
+	var https$6 = __require("https");
 	var parseUrl = __require("url").parse;
 	var fs$5 = __require("fs");
 	var Stream$3 = __require("stream").Stream;
@@ -26094,8 +26137,8 @@ var require_form_data = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			if (!options.port) options.port = options.protocol === "https:" ? 443 : 80;
 		}
 		options.headers = this.getHeaders(params.headers);
-		if (options.protocol === "https:") request = https$5.request(options);
-		else request = http$6.request(options);
+		if (options.protocol === "https:") request = https$6.request(options);
+		else request = http$8.request(options);
 		this.getLength(function(err, length) {
 			if (err && err !== "Unknown stream") {
 				this._error(err);
@@ -26149,9 +26192,9 @@ var require_debug = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 var require_follow_redirects = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var url$1 = __require("url");
 	var URL = url$1.URL;
-	var http$5 = __require("http");
-	var https$4 = __require("https");
-	var Writable$2 = __require("stream").Writable;
+	var http$7 = __require("http");
+	var https$5 = __require("https");
+	var Writable$3 = __require("stream").Writable;
 	var assert$1 = __require("assert");
 	var debug = require_debug();
 	// istanbul ignore next
@@ -26205,9 +26248,9 @@ var require_follow_redirects = /* @__PURE__ */ __commonJSMin(((exports, module) 
 	var MaxBodyLengthExceededError = createErrorType("ERR_FR_MAX_BODY_LENGTH_EXCEEDED", "Request body larger than maxBodyLength limit");
 	var WriteAfterEndError = createErrorType("ERR_STREAM_WRITE_AFTER_END", "write after end");
 	// istanbul ignore next
-	var destroy = Writable$2.prototype.destroy || noop;
+	var destroy = Writable$3.prototype.destroy || noop;
 	function RedirectableRequest(options, responseCallback) {
-		Writable$2.call(this);
+		Writable$3.call(this);
 		this._sanitizeOptions(options);
 		this._options = options;
 		this._ended = false;
@@ -26228,7 +26271,7 @@ var require_follow_redirects = /* @__PURE__ */ __commonJSMin(((exports, module) 
 		this._headerFilter = new RegExp("^(?:" + sensitiveHeaders.concat(options.sensitiveHeaders).map(escapeRegex).join("|") + ")$", "i");
 		this._performRequest();
 	}
-	RedirectableRequest.prototype = Object.create(Writable$2.prototype);
+	RedirectableRequest.prototype = Object.create(Writable$3.prototype);
 	RedirectableRequest.prototype.abort = function() {
 		destroyRequest(this._currentRequest);
 		this._currentRequest.abort();
@@ -26445,7 +26488,7 @@ var require_follow_redirects = /* @__PURE__ */ __commonJSMin(((exports, module) 
 		this._performRequest();
 	};
 	function wrap(protocols) {
-		var exports$4 = {
+		var exports$3 = {
 			maxRedirects: 21,
 			maxBodyLength: 10 * 1024 * 1024
 		};
@@ -26453,7 +26496,7 @@ var require_follow_redirects = /* @__PURE__ */ __commonJSMin(((exports, module) 
 		Object.keys(protocols).forEach(function(scheme) {
 			var protocol = scheme + ":";
 			var nativeProtocol = nativeProtocols[protocol] = protocols[scheme];
-			var wrappedProtocol = exports$4[scheme] = Object.create(nativeProtocol);
+			var wrappedProtocol = exports$3[scheme] = Object.create(nativeProtocol);
 			function request(input, options, callback) {
 				if (isURL(input)) input = spreadUrlObject(input);
 				else if (isString(input)) input = spreadUrlObject(parseUrl(input));
@@ -26467,8 +26510,8 @@ var require_follow_redirects = /* @__PURE__ */ __commonJSMin(((exports, module) 
 					options = null;
 				}
 				options = Object.assign({
-					maxRedirects: exports$4.maxRedirects,
-					maxBodyLength: exports$4.maxBodyLength
+					maxRedirects: exports$3.maxRedirects,
+					maxBodyLength: exports$3.maxBodyLength
 				}, input, options);
 				options.nativeProtocols = nativeProtocols;
 				if (!isString(options.host) && !isString(options.hostname)) options.hostname = "::1";
@@ -26496,7 +26539,7 @@ var require_follow_redirects = /* @__PURE__ */ __commonJSMin(((exports, module) 
 				}
 			});
 		});
-		return exports$4;
+		return exports$3;
 	}
 	function noop() {}
 	function parseUrl(input) {
@@ -26584,8 +26627,8 @@ var require_follow_redirects = /* @__PURE__ */ __commonJSMin(((exports, module) 
 		return regex.replace(/[\]\\/()*+?.$]/g, "\\$&");
 	}
 	module.exports = wrap({
-		http: http$5,
-		https: https$4
+		http: http$7,
+		https: https$5
 	});
 	module.exports.wrap = wrap;
 }));
@@ -26596,13 +26639,13 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var FormData$1 = require_form_data();
 	var crypto$1 = __require("crypto");
 	var url = __require("url");
-	var http$4 = __require("http");
-	var https$3 = __require("https");
+	var http$6 = __require("http");
+	var https$4 = __require("https");
 	var http2 = __require("http2");
 	var util$7 = __require("util");
 	var path$3 = __require("path");
 	var followRedirects = require_follow_redirects();
-	var zlib$7 = __require("zlib");
+	var zlib$8 = __require("zlib");
 	var stream$1 = __require("stream");
 	var events = __require("events");
 	/**
@@ -28061,7 +28104,9 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	* `typeof window !== 'undefined' && typeof document !== 'undefined'`.
 	* This leads to a problem when axios post `FormData` in webWorker
 	*/
-	const hasStandardBrowserWebWorkerEnv = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope && typeof self.importScripts === "function";
+	const hasStandardBrowserWebWorkerEnv = (() => {
+		return typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope && typeof self.importScripts === "function";
+	})();
 	const origin = hasBrowserEnv && window.location.href || "http://localhost";
 	var platform = {
 		.../* @__PURE__ */ Object.freeze({
@@ -28899,14 +28944,14 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		return bytes;
 	}
 	const zlibOptions = {
-		flush: zlib$7.constants.Z_SYNC_FLUSH,
-		finishFlush: zlib$7.constants.Z_SYNC_FLUSH
+		flush: zlib$8.constants.Z_SYNC_FLUSH,
+		finishFlush: zlib$8.constants.Z_SYNC_FLUSH
 	};
 	const brotliOptions = {
-		flush: zlib$7.constants.BROTLI_OPERATION_FLUSH,
-		finishFlush: zlib$7.constants.BROTLI_OPERATION_FLUSH
+		flush: zlib$8.constants.BROTLI_OPERATION_FLUSH,
+		finishFlush: zlib$8.constants.BROTLI_OPERATION_FLUSH
 	};
-	const isBrotliSupported = utils$1.isFunction(zlib$7.createBrotliDecompress);
+	const isBrotliSupported = utils$1.isFunction(zlib$8.createBrotliDecompress);
 	const { http: httpFollow, https: httpsFollow } = followRedirects;
 	const isHttps = /https:?/;
 	const FORM_DATA_CONTENT_HEADERS$1 = ["content-type", "content-length"];
@@ -29224,7 +29269,7 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			}
 			if (supportedProtocols.indexOf(protocol) === -1) return reject(new AxiosError("Unsupported protocol " + protocol, AxiosError.ERR_BAD_REQUEST, config));
 			const headers = AxiosHeaders.from(config.headers).normalize();
-			headers.set("User-Agent", "axios/" + VERSION, false);
+			headers.set("User-Agent", "axios/1.16.0", false);
 			const { onUploadProgress, onDownloadProgress } = config;
 			const maxRate = config.maxRate;
 			let maxUploadRate = void 0;
@@ -29327,7 +29372,7 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 				const configTransport = own("transport");
 				if (configTransport) transport = configTransport;
 				else if (config.maxRedirects === 0) {
-					transport = isHttpsRequest ? https$3 : http$4;
+					transport = isHttpsRequest ? https$4 : http$6;
 					isNativeTransport = true;
 				} else {
 					if (config.maxRedirects) options.maxRedirects = config.maxRedirects;
@@ -29358,16 +29403,16 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 						case "x-gzip":
 						case "compress":
 						case "x-compress":
-							streams.push(zlib$7.createUnzip(zlibOptions));
+							streams.push(zlib$8.createUnzip(zlibOptions));
 							delete res.headers["content-encoding"];
 							break;
 						case "deflate":
 							streams.push(new ZlibHeaderTransformStream());
-							streams.push(zlib$7.createUnzip(zlibOptions));
+							streams.push(zlib$8.createUnzip(zlibOptions));
 							delete res.headers["content-encoding"];
 							break;
 						case "br": if (isBrotliSupported) {
-							streams.push(zlib$7.createBrotliDecompress(brotliOptions));
+							streams.push(zlib$8.createBrotliDecompress(brotliOptions));
 							delete res.headers["content-encoding"];
 						}
 					}
@@ -29913,19 +29958,21 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		});
 		const supportsResponseStream = isResponseSupported && isReadableStreamSupported && test(() => utils$1.isReadableStream(new Response("").body));
 		const resolvers = { stream: supportsResponseStream && ((res) => res.body) };
-		isFetchSupported && [
-			"text",
-			"arrayBuffer",
-			"blob",
-			"formData",
-			"stream"
-		].forEach((type) => {
-			!resolvers[type] && (resolvers[type] = (res, config) => {
-				let method = res && res[type];
-				if (method) return method.call(res);
-				throw new AxiosError(`Response type '${type}' is not supported`, AxiosError.ERR_NOT_SUPPORT, config);
+		isFetchSupported && (() => {
+			[
+				"text",
+				"arrayBuffer",
+				"blob",
+				"formData",
+				"stream"
+			].forEach((type) => {
+				!resolvers[type] && (resolvers[type] = (res, config) => {
+					let method = res && res[type];
+					if (method) return method.call(res);
+					throw new AxiosError(`Response type '${type}' is not supported`, AxiosError.ERR_NOT_SUPPORT, config);
+				});
 			});
-		});
+		})();
 		const getBodyLength = async (body) => {
 			if (body == null) return 0;
 			if (utils$1.isBlob(body)) return body.size;
@@ -29980,7 +30027,7 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 					const contentType = headers.getContentType();
 					if (contentType && /^multipart\/form-data/i.test(contentType) && !/boundary=/i.test(contentType)) headers.delete("content-type");
 				}
-				headers.set("User-Agent", "axios/" + VERSION, false);
+				headers.set("User-Agent", "axios/1.16.0", false);
 				const resolvedOptions = {
 					...fetchOptions,
 					signal: composedSignal,
@@ -30244,7 +30291,7 @@ var require_axios = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	*/
 	validators$1.transitional = function transitional(validator, version, message) {
 		function formatMessage(opt, desc) {
-			return "[Axios v" + VERSION + "] Transitional option '" + opt + "'" + desc + (message ? ". " + message : "");
+			return "[Axios v1.16.0] Transitional option '" + opt + "'" + desc + (message ? ". " + message : "");
 		}
 		return (value, opt, opts) => {
 			if (validator === false) throw new AxiosError(formatMessage(opt, " has been removed" + (version ? " in " + version : "")), AxiosError.ERR_DEPRECATED);
@@ -35401,7 +35448,7 @@ var require_luxon$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		*/
 		static fromMillis(milliseconds, options = {}) {
 			if (!isNumber(milliseconds)) throw new InvalidArgumentError(`fromMillis requires a numerical input, but received a ${typeof milliseconds} with value ${milliseconds}`);
-			else if (milliseconds < -MAX_DATE || milliseconds > MAX_DATE) return DateTime.invalid("Timestamp out of range");
+			else if (milliseconds < -864e13 || milliseconds > MAX_DATE) return DateTime.invalid("Timestamp out of range");
 			else return new DateTime({
 				ts: milliseconds,
 				zone: normalizeZone(options.zone, Settings.defaultZone),
@@ -36897,7 +36944,7 @@ var require_luxon$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 }));
 //#endregion
 //#region ../../packages/api/node_modules/cron/dist/constants.js
-var require_constants$5 = /* @__PURE__ */ __commonJSMin(((exports) => {
+var require_constants$6 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.RE_RANGE = exports.RE_WILDCARDS = exports.PRESETS = exports.TIME_UNITS_LEN = exports.TIME_UNITS = exports.TIME_UNITS_MAP = exports.ALIASES = exports.PARSE_DEFAULTS = exports.CONSTRAINTS = void 0;
 	exports.CONSTRAINTS = Object.freeze({
@@ -36981,7 +37028,7 @@ var require_time$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.CronTime = void 0;
 	const luxon_1 = require_luxon$1();
-	const constants_1 = require_constants$5();
+	const constants_1 = require_constants$6();
 	const errors_1 = require_errors$1();
 	exports.CronTime = class CronTime {
 		constructor(source, timeZone, utcOffset) {
@@ -48333,7 +48380,7 @@ var require_version$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 }));
 //#endregion
 //#region ../../node_modules/jsdom/node_modules/tough-cookie/dist/cookie/constants.js
-var require_constants$4 = /* @__PURE__ */ __commonJSMin(((exports) => {
+var require_constants$5 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.IP_V6_REGEX_OBJECT = exports.PrefixSecurityEnum = void 0;
 	/**
@@ -48374,7 +48421,7 @@ var require_constants$4 = /* @__PURE__ */ __commonJSMin(((exports) => {
 var require_canonicalDomain = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.canonicalDomain = canonicalDomain;
-	const constants_1 = require_constants$4();
+	const constants_1 = require_constants$5();
 	/**
 	* Normalizes a domain to lowercase and punycode-encoded.
 	* Runtime-agnostic equivalent to node's `domainToASCII`.
@@ -49511,7 +49558,7 @@ var require_cookieJar = /* @__PURE__ */ __commonJSMin(((exports) => {
 	const cookie_1 = require_cookie$1();
 	const utils_1 = require_utils$7();
 	const canonicalDomain_1 = require_canonicalDomain();
-	const constants_1 = require_constants$4();
+	const constants_1 = require_constants$5();
 	const defaultPath_1 = require_defaultPath();
 	const domainMatch_1 = require_domainMatch();
 	const cookieCompare_1 = require_cookieCompare();
@@ -49641,7 +49688,7 @@ var require_cookieJar = /* @__PURE__ */ __commonJSMin(((exports) => {
 			let sameSiteContext = null;
 			if (options?.sameSiteContext) {
 				sameSiteContext = checkSameSiteContext(options.sameSiteContext);
-				if (!sameSiteContext) return promiseCallback.reject(new Error(SAME_SITE_CONTEXT_VAL_ERR));
+				if (!sameSiteContext) return promiseCallback.reject(/* @__PURE__ */ new Error(SAME_SITE_CONTEXT_VAL_ERR));
 			}
 			if (typeof cookie === "string" || cookie instanceof String) {
 				const parsedCookie = cookie_1.Cookie.parse(cookie.toString(), { loose });
@@ -49787,9 +49834,9 @@ var require_cookieJar = /* @__PURE__ */ __commonJSMin(((exports) => {
 			let sameSiteLevel = 0;
 			if (options.sameSiteContext) {
 				const sameSiteContext = checkSameSiteContext(options.sameSiteContext);
-				if (sameSiteContext == null) return promiseCallback.reject(new Error(SAME_SITE_CONTEXT_VAL_ERR));
+				if (sameSiteContext == null) return promiseCallback.reject(/* @__PURE__ */ new Error(SAME_SITE_CONTEXT_VAL_ERR));
 				sameSiteLevel = cookie_1.Cookie.sameSiteLevel[sameSiteContext];
-				if (!sameSiteLevel) return promiseCallback.reject(new Error(SAME_SITE_CONTEXT_VAL_ERR));
+				if (!sameSiteLevel) return promiseCallback.reject(/* @__PURE__ */ new Error(SAME_SITE_CONTEXT_VAL_ERR));
 			}
 			const http = options.http ?? true;
 			const now = Date.now();
@@ -50298,7 +50345,7 @@ var require_cookie = /* @__PURE__ */ __commonJSMin(((exports) => {
 			return canonicalDomain_1.canonicalDomain;
 		}
 	});
-	var constants_1 = require_constants$4();
+	var constants_1 = require_constants$5();
 	Object.defineProperty(exports, "PrefixSecurityEnum", {
 		enumerable: true,
 		get: function() {
@@ -60009,8 +60056,8 @@ var require_punycode = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		let k = 0;
 		delta = firstTime ? floor(delta / damp) : delta >> 1;
 		delta += floor(delta / numPoints);
-		for (; delta > baseMinusTMin * tMax >> 1; k += base) delta = floor(delta / baseMinusTMin);
-		return floor(k + (baseMinusTMin + 1) * delta / (delta + skew));
+		for (; delta > 455; k += base) delta = floor(delta / baseMinusTMin);
+		return floor(k + 36 * delta / (delta + skew));
 	};
 	/**
 	* Converts a Punycode string of ASCII-only symbols to a string of Unicode
@@ -96392,8 +96439,8 @@ var require_utils$4 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#endregion
 //#region ../../node_modules/jsdom/lib/jsdom/virtual-console.js
 var require_virtual_console = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const { EventEmitter: EventEmitter$5 } = __require("events");
-	module.exports = class VirtualConsole extends EventEmitter$5 {
+	const { EventEmitter: EventEmitter$7 } = __require("events");
+	module.exports = class VirtualConsole extends EventEmitter$7 {
 		constructor() {
 			super();
 			this.on("error", () => {});
@@ -103595,6 +103642,9 @@ var require_dist$2 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		}
 		return clip(_([...o]));
 	}, exports.mapGamutRayTrace = function mapGamutRayTrace(t, _, n) {
+		/**
+		* @license MIT https://github.com/facelessuser/coloraide/blob/main/LICENSE.md
+		*/
 		const o = t[0], e = t[2];
 		let r = _(t);
 		const a = _([
@@ -111606,6 +111656,13 @@ var require_cjs$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	};
 	var isColor2 = utils.isColor;
 	var cssCalc2 = utils.cssCalc;
+	0 && (module.exports = {
+		convert,
+		cssCalc,
+		isColor,
+		resolve,
+		utils
+	});
 }));
 /*!
 * CSS color - Resolve, parse, convert CSS color.
@@ -111773,8 +111830,7 @@ var require_parsers = /* @__PURE__ */ __commonJSMin(((exports) => {
 		"windowtext"
 	]);
 	const DIGIT = "(?:0|[1-9]\\d*)";
-	const NUMBER = `[+-]?(?:${DIGIT}(?:\\.\\d*)?|\\.\\d+)(?:e-?${DIGIT})?`;
-	const unitRegEx = new RegExp(`^(${NUMBER})([a-z]+|%)?$`, "i");
+	const unitRegEx = new RegExp(`^(${`[+-]?(?:${DIGIT}(?:\\.\\d*)?|\\.\\d+)(?:e-?${DIGIT})?`})([a-z]+|%)?$`, "i");
 	const urlRegEx = /^url\(\s*((?:[^)]|\\\))*)\s*\)$/;
 	const keywordRegEx = /^[a-z]+(?:-[a-z]+)*$/i;
 	const stringRegEx = /^("[^"]*"|'[^']*')$/;
@@ -130779,14 +130835,14 @@ var require_token = /* @__PURE__ */ __commonJSMin(((exports) => {
 var require_decode_data_html$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.htmlDecodeTree = void 0;
-	exports.htmlDecodeTree = new Uint16Array(/* @__PURE__ */ "ᵁ<Õıʊҝջאٵ۞ޢߖࠏ੊ઑඡ๭༉༦჊ረዡᐕᒝᓃᓟᔥ\0\0\0\0\0\0ᕫᛍᦍᰒᷝ὾⁠↰⊍⏀⏻⑂⠤⤒ⴈ⹈⿎〖㊺㘹㞬㣾㨨㩱㫠㬮ࠀEMabcfglmnoprstu\\bfms¦³¹ÈÏlig耻Æ䃆P耻&䀦cute耻Á䃁reve;䄂Āiyx}rc耻Â䃂;䐐r;쀀𝔄rave耻À䃀pha;䎑acr;䄀d;橓Āgp¡on;䄄f;쀀𝔸plyFunction;恡ing耻Å䃅Ācs¾Ãr;쀀𝒜ign;扔ilde耻Ã䃃ml耻Ä䃄ЀaceforsuåûþėĜĢħĪĀcrêòkslash;或Ŷöø;櫧ed;挆y;䐑ƀcrtąċĔause;戵noullis;愬a;䎒r;쀀𝔅pf;쀀𝔹eve;䋘còēmpeq;扎܀HOacdefhilorsuōőŖƀƞƢƵƷƺǜȕɳɸɾcy;䐧PY耻©䂩ƀcpyŝŢźute;䄆Ā;iŧŨ拒talDifferentialD;慅leys;愭ȀaeioƉƎƔƘron;䄌dil耻Ç䃇rc;䄈nint;戰ot;䄊ĀdnƧƭilla;䂸terDot;䂷òſi;䎧rcleȀDMPTǇǋǑǖot;抙inus;抖lus;投imes;抗oĀcsǢǸkwiseContourIntegral;戲eCurlyĀDQȃȏoubleQuote;思uote;怙ȀlnpuȞȨɇɕonĀ;eȥȦ户;橴ƀgitȯȶȺruent;扡nt;戯ourIntegral;戮ĀfrɌɎ;愂oduct;成nterClockwiseContourIntegral;戳oss;樯cr;쀀𝒞pĀ;Cʄʅ拓ap;才րDJSZacefiosʠʬʰʴʸˋ˗ˡ˦̳ҍĀ;oŹʥtrahd;椑cy;䐂cy;䐅cy;䐏ƀgrsʿ˄ˇger;怡r;憡hv;櫤Āayː˕ron;䄎;䐔lĀ;t˝˞戇a;䎔r;쀀𝔇Āaf˫̧Ācm˰̢riticalȀADGT̖̜̀̆cute;䂴oŴ̋̍;䋙bleAcute;䋝rave;䁠ilde;䋜ond;拄ferentialD;慆Ѱ̽\0\0\0͔͂\0Ѕf;쀀𝔻ƀ;DE͈͉͍䂨ot;惜qual;扐blèCDLRUVͣͲ΂ϏϢϸontourIntegraìȹoɴ͹\0\0ͻ»͉nArrow;懓Āeo·ΤftƀARTΐΖΡrrow;懐ightArrow;懔eåˊngĀLRΫτeftĀARγιrrow;柸ightArrow;柺ightArrow;柹ightĀATϘϞrrow;懒ee;抨pɁϩ\0\0ϯrrow;懑ownArrow;懕erticalBar;戥ǹABLRTaВЪаўѿͼrrowƀ;BUНОТ憓ar;椓pArrow;懵reve;䌑eft˒к\0ц\0ѐightVector;楐eeVector;楞ectorĀ;Bљњ憽ar;楖ightǔѧ\0ѱeeVector;楟ectorĀ;BѺѻ懁ar;楗eeĀ;A҆҇护rrow;憧ĀctҒҗr;쀀𝒟rok;䄐ࠀNTacdfglmopqstuxҽӀӄӋӞӢӧӮӵԡԯԶՒ՝ՠեG;䅊H耻Ð䃐cute耻É䃉ƀaiyӒӗӜron;䄚rc耻Ê䃊;䐭ot;䄖r;쀀𝔈rave耻È䃈ement;戈ĀapӺӾcr;䄒tyɓԆ\0\0ԒmallSquare;旻erySmallSquare;斫ĀgpԦԪon;䄘f;쀀𝔼silon;䎕uĀaiԼՉlĀ;TՂՃ橵ilde;扂librium;懌Āci՗՚r;愰m;橳a;䎗ml耻Ë䃋Āipժկsts;戃onentialE;慇ʀcfiosօֈ֍ֲ׌y;䐤r;쀀𝔉lledɓ֗\0\0֣mallSquare;旼erySmallSquare;斪Ͱֺ\0ֿ\0\0ׄf;쀀𝔽All;戀riertrf;愱cò׋؀JTabcdfgorstר׬ׯ׺؀ؒؖ؛؝أ٬ٲcy;䐃耻>䀾mmaĀ;d׷׸䎓;䏜reve;䄞ƀeiy؇،ؐdil;䄢rc;䄜;䐓ot;䄠r;쀀𝔊;拙pf;쀀𝔾eater̀EFGLSTصلَٖٛ٦qualĀ;Lؾؿ扥ess;招ullEqual;执reater;檢ess;扷lantEqual;橾ilde;扳cr;쀀𝒢;扫ЀAacfiosuڅڋږڛڞڪھۊRDcy;䐪Āctڐڔek;䋇;䁞irc;䄤r;愌lbertSpace;愋ǰگ\0ڲf;愍izontalLine;攀Āctۃۅòکrok;䄦mpńېۘownHumðįqual;扏܀EJOacdfgmnostuۺ۾܃܇܎ܚܞܡܨ݄ݸދޏޕcy;䐕lig;䄲cy;䐁cute耻Í䃍Āiyܓܘrc耻Î䃎;䐘ot;䄰r;愑rave耻Ì䃌ƀ;apܠܯܿĀcgܴܷr;䄪inaryI;慈lieóϝǴ݉\0ݢĀ;eݍݎ戬Āgrݓݘral;戫section;拂isibleĀCTݬݲomma;恣imes;恢ƀgptݿރވon;䄮f;쀀𝕀a;䎙cr;愐ilde;䄨ǫޚ\0ޞcy;䐆l耻Ï䃏ʀcfosuެ޷޼߂ߐĀiyޱ޵rc;䄴;䐙r;쀀𝔍pf;쀀𝕁ǣ߇\0ߌr;쀀𝒥rcy;䐈kcy;䐄΀HJacfosߤߨ߽߬߱ࠂࠈcy;䐥cy;䐌ppa;䎚Āey߶߻dil;䄶;䐚r;쀀𝔎pf;쀀𝕂cr;쀀𝒦րJTaceflmostࠥࠩࠬࡐࡣ঳সে্਷ੇcy;䐉耻<䀼ʀcmnpr࠷࠼ࡁࡄࡍute;䄹bda;䎛g;柪lacetrf;愒r;憞ƀaeyࡗ࡜ࡡron;䄽dil;䄻;䐛Āfsࡨ॰tԀACDFRTUVarࡾࢩࢱࣦ࣠ࣼयज़ΐ४Ānrࢃ࢏gleBracket;柨rowƀ;BR࢙࢚࢞憐ar;懤ightArrow;懆eiling;挈oǵࢷ\0ࣃbleBracket;柦nǔࣈ\0࣒eeVector;楡ectorĀ;Bࣛࣜ懃ar;楙loor;挊ightĀAV࣯ࣵrrow;憔ector;楎Āerँगeƀ;AVउऊऐ抣rrow;憤ector;楚iangleƀ;BEतथऩ抲ar;槏qual;抴pƀDTVषूौownVector;楑eeVector;楠ectorĀ;Bॖॗ憿ar;楘ectorĀ;B॥०憼ar;楒ightáΜs̀EFGLSTॾঋকঝঢভqualGreater;拚ullEqual;扦reater;扶ess;檡lantEqual;橽ilde;扲r;쀀𝔏Ā;eঽা拘ftarrow;懚idot;䄿ƀnpw৔ਖਛgȀLRlr৞৷ਂਐeftĀAR০৬rrow;柵ightArrow;柷ightArrow;柶eftĀarγਊightáοightáϊf;쀀𝕃erĀLRਢਬeftArrow;憙ightArrow;憘ƀchtਾੀੂòࡌ;憰rok;䅁;扪Ѐacefiosuਗ਼੝੠੷੼અઋ઎p;椅y;䐜Ādl੥੯iumSpace;恟lintrf;愳r;쀀𝔐nusPlus;戓pf;쀀𝕄cò੶;䎜ҀJacefostuણધભીଔଙඑ඗ඞcy;䐊cute;䅃ƀaey઴હાron;䅇dil;䅅;䐝ƀgswે૰଎ativeƀMTV૓૟૨ediumSpace;怋hiĀcn૦૘ë૙eryThiî૙tedĀGL૸ଆreaterGreateòٳessLesóੈLine;䀊r;쀀𝔑ȀBnptଢନଷ଺reak;恠BreakingSpace;䂠f;愕ڀ;CDEGHLNPRSTV୕ୖ୪୼஡௫ఄ౞಄ದ೘ൡඅ櫬Āou୛୤ngruent;扢pCap;扭oubleVerticalBar;戦ƀlqxஃஊ஛ement;戉ualĀ;Tஒஓ扠ilde;쀀≂̸ists;戄reater΀;EFGLSTஶஷ஽௉௓௘௥扯qual;扱ullEqual;쀀≧̸reater;쀀≫̸ess;批lantEqual;쀀⩾̸ilde;扵umpń௲௽ownHump;쀀≎̸qual;쀀≏̸eĀfsఊధtTriangleƀ;BEచఛడ拪ar;쀀⧏̸qual;括s̀;EGLSTవశ఼ౄోౘ扮qual;扰reater;扸ess;쀀≪̸lantEqual;쀀⩽̸ilde;扴estedĀGL౨౹reaterGreater;쀀⪢̸essLess;쀀⪡̸recedesƀ;ESಒಓಛ技qual;쀀⪯̸lantEqual;拠ĀeiಫಹverseElement;戌ghtTriangleƀ;BEೋೌ೒拫ar;쀀⧐̸qual;拭ĀquೝഌuareSuĀbp೨೹setĀ;E೰ೳ쀀⊏̸qual;拢ersetĀ;Eഃആ쀀⊐̸qual;拣ƀbcpഓതൎsetĀ;Eഛഞ쀀⊂⃒qual;抈ceedsȀ;ESTലള഻െ抁qual;쀀⪰̸lantEqual;拡ilde;쀀≿̸ersetĀ;E൘൛쀀⊃⃒qual;抉ildeȀ;EFT൮൯൵ൿ扁qual;扄ullEqual;扇ilde;扉erticalBar;戤cr;쀀𝒩ilde耻Ñ䃑;䎝܀Eacdfgmoprstuvලෂ෉෕ෛ෠෧෼ขภยา฿ไlig;䅒cute耻Ó䃓Āiy෎ීrc耻Ô䃔;䐞blac;䅐r;쀀𝔒rave耻Ò䃒ƀaei෮ෲ෶cr;䅌ga;䎩cron;䎟pf;쀀𝕆enCurlyĀDQฎบoubleQuote;怜uote;怘;橔Āclวฬr;쀀𝒪ash耻Ø䃘iŬื฼de耻Õ䃕es;樷ml耻Ö䃖erĀBP๋๠Āar๐๓r;怾acĀek๚๜;揞et;掴arenthesis;揜Ҁacfhilors๿ງຊຏຒດຝະ໼rtialD;戂y;䐟r;쀀𝔓i;䎦;䎠usMinus;䂱Āipຢອncareplanåڝf;愙Ȁ;eio຺ູ໠໤檻cedesȀ;EST່້໏໚扺qual;檯lantEqual;扼ilde;找me;怳Ādp໩໮uct;戏ortionĀ;aȥ໹l;戝Āci༁༆r;쀀𝒫;䎨ȀUfos༑༖༛༟OT耻\"䀢r;쀀𝔔pf;愚cr;쀀𝒬؀BEacefhiorsu༾གྷཇའཱིྦྷྪྭ႖ႩႴႾarr;椐G耻®䂮ƀcnrཎནབute;䅔g;柫rĀ;tཛྷཝ憠l;椖ƀaeyཧཬཱron;䅘dil;䅖;䐠Ā;vླྀཹ愜erseĀEUྂྙĀlq྇ྎement;戋uilibrium;懋pEquilibrium;楯r»ཹo;䎡ghtЀACDFTUVa࿁࿫࿳ဢဨၛႇϘĀnr࿆࿒gleBracket;柩rowƀ;BL࿜࿝࿡憒ar;懥eftArrow;懄eiling;按oǵ࿹\0စbleBracket;柧nǔည\0နeeVector;楝ectorĀ;Bဝသ懂ar;楕loor;挋Āerိ၃eƀ;AVဵံြ抢rrow;憦ector;楛iangleƀ;BEၐၑၕ抳ar;槐qual;抵pƀDTVၣၮၸownVector;楏eeVector;楜ectorĀ;Bႂႃ憾ar;楔ectorĀ;B႑႒懀ar;楓Āpuႛ႞f;愝ndImplies;楰ightarrow;懛ĀchႹႼr;愛;憱leDelayed;槴ڀHOacfhimoqstuფჱჷჽᄙᄞᅑᅖᅡᅧᆵᆻᆿĀCcჩხHcy;䐩y;䐨FTcy;䐬cute;䅚ʀ;aeiyᄈᄉᄎᄓᄗ檼ron;䅠dil;䅞rc;䅜;䐡r;쀀𝔖ortȀDLRUᄪᄴᄾᅉownArrow»ОeftArrow»࢚ightArrow»࿝pArrow;憑gma;䎣allCircle;战pf;쀀𝕊ɲᅭ\0\0ᅰt;戚areȀ;ISUᅻᅼᆉᆯ斡ntersection;抓uĀbpᆏᆞsetĀ;Eᆗᆘ抏qual;抑ersetĀ;Eᆨᆩ抐qual;抒nion;抔cr;쀀𝒮ar;拆ȀbcmpᇈᇛሉላĀ;sᇍᇎ拐etĀ;Eᇍᇕqual;抆ĀchᇠህeedsȀ;ESTᇭᇮᇴᇿ扻qual;檰lantEqual;扽ilde;承Tháྌ;我ƀ;esሒሓሣ拑rsetĀ;Eሜም抃qual;抇et»ሓրHRSacfhiorsሾቄ቉ቕ቞ቱቶኟዂወዑORN耻Þ䃞ADE;愢ĀHc቎ቒcy;䐋y;䐦Ābuቚቜ;䀉;䎤ƀaeyብቪቯron;䅤dil;䅢;䐢r;쀀𝔗Āeiቻ኉ǲኀ\0ኇefore;戴a;䎘Ācn኎ኘkSpace;쀀  Space;怉ldeȀ;EFTካኬኲኼ戼qual;扃ullEqual;扅ilde;扈pf;쀀𝕋ipleDot;惛Āctዖዛr;쀀𝒯rok;䅦ૡዷጎጚጦ\0ጬጱ\0\0\0\0\0ጸጽ፷ᎅ\0᏿ᐄᐊᐐĀcrዻጁute耻Ú䃚rĀ;oጇገ憟cir;楉rǣጓ\0጖y;䐎ve;䅬Āiyጞጣrc耻Û䃛;䐣blac;䅰r;쀀𝔘rave耻Ù䃙acr;䅪Ādiፁ፩erĀBPፈ፝Āarፍፐr;䁟acĀekፗፙ;揟et;掵arenthesis;揝onĀ;P፰፱拃lus;抎Āgp፻፿on;䅲f;쀀𝕌ЀADETadps᎕ᎮᎸᏄϨᏒᏗᏳrrowƀ;BDᅐᎠᎤar;椒ownArrow;懅ownArrow;憕quilibrium;楮eeĀ;AᏋᏌ报rrow;憥ownáϳerĀLRᏞᏨeftArrow;憖ightArrow;憗iĀ;lᏹᏺ䏒on;䎥ing;䅮cr;쀀𝒰ilde;䅨ml耻Ü䃜ҀDbcdefosvᐧᐬᐰᐳᐾᒅᒊᒐᒖash;披ar;櫫y;䐒ashĀ;lᐻᐼ抩;櫦Āerᑃᑅ;拁ƀbtyᑌᑐᑺar;怖Ā;iᑏᑕcalȀBLSTᑡᑥᑪᑴar;戣ine;䁼eparator;杘ilde;所ThinSpace;怊r;쀀𝔙pf;쀀𝕍cr;쀀𝒱dash;抪ʀcefosᒧᒬᒱᒶᒼirc;䅴dge;拀r;쀀𝔚pf;쀀𝕎cr;쀀𝒲Ȁfiosᓋᓐᓒᓘr;쀀𝔛;䎞pf;쀀𝕏cr;쀀𝒳ҀAIUacfosuᓱᓵᓹᓽᔄᔏᔔᔚᔠcy;䐯cy;䐇cy;䐮cute耻Ý䃝Āiyᔉᔍrc;䅶;䐫r;쀀𝔜pf;쀀𝕐cr;쀀𝒴ml;䅸ЀHacdefosᔵᔹᔿᕋᕏᕝᕠᕤcy;䐖cute;䅹Āayᕄᕉron;䅽;䐗ot;䅻ǲᕔ\0ᕛoWidtè૙a;䎖r;愨pf;愤cr;쀀𝒵௡ᖃᖊᖐ\0ᖰᖶᖿ\0\0\0\0ᗆᗛᗫᙟ᙭\0ᚕ᚛ᚲᚹ\0ᚾcute耻á䃡reve;䄃̀;Ediuyᖜᖝᖡᖣᖨᖭ戾;쀀∾̳;房rc耻â䃢te肻´̆;䐰lig耻æ䃦Ā;r²ᖺ;쀀𝔞rave耻à䃠ĀepᗊᗖĀfpᗏᗔsym;愵èᗓha;䎱ĀapᗟcĀclᗤᗧr;䄁g;樿ɤᗰ\0\0ᘊʀ;adsvᗺᗻᗿᘁᘇ戧nd;橕;橜lope;橘;橚΀;elmrszᘘᘙᘛᘞᘿᙏᙙ戠;榤e»ᘙsdĀ;aᘥᘦ戡ѡᘰᘲᘴᘶᘸᘺᘼᘾ;榨;榩;榪;榫;榬;榭;榮;榯tĀ;vᙅᙆ戟bĀ;dᙌᙍ抾;榝Āptᙔᙗh;戢»¹arr;捼Āgpᙣᙧon;䄅f;쀀𝕒΀;Eaeiop዁ᙻᙽᚂᚄᚇᚊ;橰cir;橯;扊d;手s;䀧roxĀ;e዁ᚒñᚃing耻å䃥ƀctyᚡᚦᚨr;쀀𝒶;䀪mpĀ;e዁ᚯñʈilde耻ã䃣ml耻ä䃤Āciᛂᛈoninôɲnt;樑ࠀNabcdefiklnoprsu᛭ᛱᜰ᜼ᝃᝈ᝸᝽០៦ᠹᡐᜍ᤽᥈ᥰot;櫭Ācrᛶ᜞kȀcepsᜀᜅᜍᜓong;扌psilon;䏶rime;怵imĀ;e᜚᜛戽q;拍Ŷᜢᜦee;抽edĀ;gᜬᜭ挅e»ᜭrkĀ;t፜᜷brk;掶Āoyᜁᝁ;䐱quo;怞ʀcmprtᝓ᝛ᝡᝤᝨausĀ;eĊĉptyv;榰séᜌnoõēƀahwᝯ᝱ᝳ;䎲;愶een;扬r;쀀𝔟g΀costuvwឍឝឳេ៕៛៞ƀaiuបពរðݠrc;旯p»፱ƀdptឤឨឭot;樀lus;樁imes;樂ɱឹ\0\0ើcup;樆ar;昅riangleĀdu៍្own;施p;斳plus;樄eåᑄåᒭarow;植ƀako៭ᠦᠵĀcn៲ᠣkƀlst៺֫᠂ozenge;槫riangleȀ;dlr᠒᠓᠘᠝斴own;斾eft;旂ight;斸k;搣Ʊᠫ\0ᠳƲᠯ\0ᠱ;斒;斑4;斓ck;斈ĀeoᠾᡍĀ;qᡃᡆ쀀=⃥uiv;쀀≡⃥t;挐Ȁptwxᡙᡞᡧᡬf;쀀𝕓Ā;tᏋᡣom»Ꮜtie;拈؀DHUVbdhmptuvᢅᢖᢪᢻᣗᣛᣬ᣿ᤅᤊᤐᤡȀLRlrᢎᢐᢒᢔ;敗;敔;敖;敓ʀ;DUduᢡᢢᢤᢦᢨ敐;敦;敩;敤;敧ȀLRlrᢳᢵᢷᢹ;敝;敚;敜;教΀;HLRhlrᣊᣋᣍᣏᣑᣓᣕ救;敬;散;敠;敫;敢;敟ox;槉ȀLRlrᣤᣦᣨᣪ;敕;敒;攐;攌ʀ;DUduڽ᣷᣹᣻᣽;敥;敨;攬;攴inus;抟lus;択imes;抠ȀLRlrᤙᤛᤝ᤟;敛;敘;攘;攔΀;HLRhlrᤰᤱᤳᤵᤷ᤻᤹攂;敪;敡;敞;攼;攤;攜Āevģ᥂bar耻¦䂦Ȁceioᥑᥖᥚᥠr;쀀𝒷mi;恏mĀ;e᜚᜜lƀ;bhᥨᥩᥫ䁜;槅sub;柈Ŭᥴ᥾lĀ;e᥹᥺怢t»᥺pƀ;Eeįᦅᦇ;檮Ā;qۜۛೡᦧ\0᧨ᨑᨕᨲ\0ᨷᩐ\0\0᪴\0\0᫁\0\0ᬡᬮ᭍᭒\0᯽\0ᰌƀcpr᦭ᦲ᧝ute;䄇̀;abcdsᦿᧀᧄ᧊᧕᧙戩nd;橄rcup;橉Āau᧏᧒p;橋p;橇ot;橀;쀀∩︀Āeo᧢᧥t;恁îړȀaeiu᧰᧻ᨁᨅǰ᧵\0᧸s;橍on;䄍dil耻ç䃧rc;䄉psĀ;sᨌᨍ橌m;橐ot;䄋ƀdmnᨛᨠᨦil肻¸ƭptyv;榲t脀¢;eᨭᨮ䂢räƲr;쀀𝔠ƀceiᨽᩀᩍy;䑇ckĀ;mᩇᩈ朓ark»ᩈ;䏇r΀;Ecefms᩟᩠ᩢᩫ᪤᪪᪮旋;槃ƀ;elᩩᩪᩭ䋆q;扗eɡᩴ\0\0᪈rrowĀlr᩼᪁eft;憺ight;憻ʀRSacd᪒᪔᪖᪚᪟»ཇ;擈st;抛irc;抚ash;抝nint;樐id;櫯cir;槂ubsĀ;u᪻᪼晣it»᪼ˬ᫇᫔᫺\0ᬊonĀ;eᫍᫎ䀺Ā;qÇÆɭ᫙\0\0᫢aĀ;t᫞᫟䀬;䁀ƀ;fl᫨᫩᫫戁îᅠeĀmx᫱᫶ent»᫩eóɍǧ᫾\0ᬇĀ;dኻᬂot;橭nôɆƀfryᬐᬔᬗ;쀀𝕔oäɔ脀©;sŕᬝr;愗Āaoᬥᬩrr;憵ss;朗Ācuᬲᬷr;쀀𝒸Ābpᬼ᭄Ā;eᭁᭂ櫏;櫑Ā;eᭉᭊ櫐;櫒dot;拯΀delprvw᭠᭬᭷ᮂᮬᯔ᯹arrĀlr᭨᭪;椸;椵ɰ᭲\0\0᭵r;拞c;拟arrĀ;p᭿ᮀ憶;椽̀;bcdosᮏᮐᮖᮡᮥᮨ截rcap;橈Āauᮛᮞp;橆p;橊ot;抍r;橅;쀀∪︀Ȁalrv᮵ᮿᯞᯣrrĀ;mᮼᮽ憷;椼yƀevwᯇᯔᯘqɰᯎ\0\0ᯒreã᭳uã᭵ee;拎edge;拏en耻¤䂤earrowĀlrᯮ᯳eft»ᮀight»ᮽeäᯝĀciᰁᰇoninôǷnt;戱lcty;挭ঀAHabcdefhijlorstuwz᰸᰻᰿ᱝᱩᱵᲊᲞᲬᲷ᳻᳿ᴍᵻᶑᶫᶻ᷆᷍rò΁ar;楥Ȁglrs᱈ᱍ᱒᱔ger;怠eth;愸òᄳhĀ;vᱚᱛ怐»ऊūᱡᱧarow;椏aã̕Āayᱮᱳron;䄏;䐴ƀ;ao̲ᱼᲄĀgrʿᲁr;懊tseq;橷ƀglmᲑᲔᲘ耻°䂰ta;䎴ptyv;榱ĀirᲣᲨsht;楿;쀀𝔡arĀlrᲳᲵ»ࣜ»သʀaegsv᳂͸᳖᳜᳠mƀ;oș᳊᳔ndĀ;ș᳑uit;晦amma;䏝in;拲ƀ;io᳧᳨᳸䃷de脀÷;o᳧ᳰntimes;拇nø᳷cy;䑒cɯᴆ\0\0ᴊrn;挞op;挍ʀlptuwᴘᴝᴢᵉᵕlar;䀤f;쀀𝕕ʀ;emps̋ᴭᴷᴽᵂqĀ;d͒ᴳot;扑inus;戸lus;戔quare;抡blebarwedgåúnƀadhᄮᵝᵧownarrowóᲃarpoonĀlrᵲᵶefôᲴighôᲶŢᵿᶅkaro÷གɯᶊ\0\0ᶎrn;挟op;挌ƀcotᶘᶣᶦĀryᶝᶡ;쀀𝒹;䑕l;槶rok;䄑Ādrᶰᶴot;拱iĀ;fᶺ᠖斿Āah᷀᷃ròЩaòྦangle;榦Āci᷒ᷕy;䑟grarr;柿ऀDacdefglmnopqrstuxḁḉḙḸոḼṉṡṾấắẽỡἪἷὄ὎὚ĀDoḆᴴoôᲉĀcsḎḔute耻é䃩ter;橮ȀaioyḢḧḱḶron;䄛rĀ;cḭḮ扖耻ê䃪lon;払;䑍ot;䄗ĀDrṁṅot;扒;쀀𝔢ƀ;rsṐṑṗ檚ave耻è䃨Ā;dṜṝ檖ot;檘Ȁ;ilsṪṫṲṴ檙nters;揧;愓Ā;dṹṺ檕ot;檗ƀapsẅẉẗcr;䄓tyƀ;svẒẓẕ戅et»ẓpĀ1;ẝẤĳạả;怄;怅怃ĀgsẪẬ;䅋p;怂ĀgpẴẸon;䄙f;쀀𝕖ƀalsỄỎỒrĀ;sỊị拕l;槣us;橱iƀ;lvỚớở䎵on»ớ;䏵ȀcsuvỪỳἋἣĀioữḱrc»Ḯɩỹ\0\0ỻíՈantĀglἂἆtr»ṝess»Ṻƀaeiἒ἖Ἒls;䀽st;扟vĀ;DȵἠD;橸parsl;槥ĀDaἯἳot;打rr;楱ƀcdiἾὁỸr;愯oô͒ĀahὉὋ;䎷耻ð䃰Āmrὓὗl耻ë䃫o;悬ƀcipὡὤὧl;䀡sôծĀeoὬὴctatioîՙnentialåչৡᾒ\0ᾞ\0ᾡᾧ\0\0ῆῌ\0ΐ\0ῦῪ \0 ⁚llingdotseñṄy;䑄male;晀ƀilrᾭᾳ῁lig;耀ﬃɩᾹ\0\0᾽g;耀ﬀig;耀ﬄ;쀀𝔣lig;耀ﬁlig;쀀fjƀaltῙ῜ῡt;晭ig;耀ﬂns;斱of;䆒ǰ΅\0ῳf;쀀𝕗ĀakֿῷĀ;vῼ´拔;櫙artint;樍Āao‌⁕Ācs‑⁒α‚‰‸⁅⁈\0⁐β•‥‧‪‬\0‮耻½䂽;慓耻¼䂼;慕;慙;慛Ƴ‴\0‶;慔;慖ʴ‾⁁\0\0⁃耻¾䂾;慗;慜5;慘ƶ⁌\0⁎;慚;慝8;慞l;恄wn;挢cr;쀀𝒻ࢀEabcdefgijlnorstv₂₉₟₥₰₴⃰⃵⃺⃿℃ℒℸ̗ℾ⅒↞Ā;lٍ₇;檌ƀcmpₐₕ₝ute;䇵maĀ;dₜ᳚䎳;檆reve;䄟Āiy₪₮rc;䄝;䐳ot;䄡Ȁ;lqsؾق₽⃉ƀ;qsؾٌ⃄lanô٥Ȁ;cdl٥⃒⃥⃕c;檩otĀ;o⃜⃝檀Ā;l⃢⃣檂;檄Ā;e⃪⃭쀀⋛︀s;檔r;쀀𝔤Ā;gٳ؛mel;愷cy;䑓Ȁ;Eajٚℌℎℐ;檒;檥;檤ȀEaesℛℝ℩ℴ;扩pĀ;p℣ℤ檊rox»ℤĀ;q℮ℯ檈Ā;q℮ℛim;拧pf;쀀𝕘Āci⅃ⅆr;愊mƀ;el٫ⅎ⅐;檎;檐茀>;cdlqr׮ⅠⅪⅮⅳⅹĀciⅥⅧ;檧r;橺ot;拗Par;榕uest;橼ʀadelsↄⅪ←ٖ↛ǰ↉\0↎proø₞r;楸qĀlqؿ↖lesó₈ií٫Āen↣↭rtneqq;쀀≩︀Å↪ԀAabcefkosy⇄⇇⇱⇵⇺∘∝∯≨≽ròΠȀilmr⇐⇔⇗⇛rsðᒄf»․ilôکĀdr⇠⇤cy;䑊ƀ;cwࣴ⇫⇯ir;楈;憭ar;意irc;䄥ƀalr∁∎∓rtsĀ;u∉∊晥it»∊lip;怦con;抹r;쀀𝔥sĀew∣∩arow;椥arow;椦ʀamopr∺∾≃≞≣rr;懿tht;戻kĀlr≉≓eftarrow;憩ightarrow;憪f;쀀𝕙bar;怕ƀclt≯≴≸r;쀀𝒽asè⇴rok;䄧Ābp⊂⊇ull;恃hen»ᱛૡ⊣\0⊪\0⊸⋅⋎\0⋕⋳\0\0⋸⌢⍧⍢⍿\0⎆⎪⎴cute耻í䃭ƀ;iyݱ⊰⊵rc耻î䃮;䐸Ācx⊼⊿y;䐵cl耻¡䂡ĀfrΟ⋉;쀀𝔦rave耻ì䃬Ȁ;inoܾ⋝⋩⋮Āin⋢⋦nt;樌t;戭fin;槜ta;愩lig;䄳ƀaop⋾⌚⌝ƀcgt⌅⌈⌗r;䄫ƀelpܟ⌏⌓inåގarôܠh;䄱f;抷ed;䆵ʀ;cfotӴ⌬⌱⌽⍁are;愅inĀ;t⌸⌹戞ie;槝doô⌙ʀ;celpݗ⍌⍐⍛⍡al;抺Āgr⍕⍙eróᕣã⍍arhk;樗rod;樼Ȁcgpt⍯⍲⍶⍻y;䑑on;䄯f;쀀𝕚a;䎹uest耻¿䂿Āci⎊⎏r;쀀𝒾nʀ;EdsvӴ⎛⎝⎡ӳ;拹ot;拵Ā;v⎦⎧拴;拳Ā;iݷ⎮lde;䄩ǫ⎸\0⎼cy;䑖l耻ï䃯̀cfmosu⏌⏗⏜⏡⏧⏵Āiy⏑⏕rc;䄵;䐹r;쀀𝔧ath;䈷pf;쀀𝕛ǣ⏬\0⏱r;쀀𝒿rcy;䑘kcy;䑔Ѐacfghjos␋␖␢␧␭␱␵␻ppaĀ;v␓␔䎺;䏰Āey␛␠dil;䄷;䐺r;쀀𝔨reen;䄸cy;䑅cy;䑜pf;쀀𝕜cr;쀀𝓀஀ABEHabcdefghjlmnoprstuv⑰⒁⒆⒍⒑┎┽╚▀♎♞♥♹♽⚚⚲⛘❝❨➋⟀⠁⠒ƀart⑷⑺⑼rò৆òΕail;椛arr;椎Ā;gঔ⒋;檋ar;楢ॣ⒥\0⒪\0⒱\0\0\0\0\0⒵Ⓔ\0ⓆⓈⓍ\0⓹ute;䄺mptyv;榴raîࡌbda;䎻gƀ;dlࢎⓁⓃ;榑åࢎ;檅uo耻«䂫rЀ;bfhlpst࢙ⓞⓦⓩ⓫⓮⓱⓵Ā;f࢝ⓣs;椟s;椝ë≒p;憫l;椹im;楳l;憢ƀ;ae⓿─┄檫il;椙Ā;s┉┊檭;쀀⪭︀ƀabr┕┙┝rr;椌rk;杲Āak┢┬cĀek┨┪;䁻;䁛Āes┱┳;榋lĀdu┹┻;榏;榍Ȁaeuy╆╋╖╘ron;䄾Ādi═╔il;䄼ìࢰâ┩;䐻Ȁcqrs╣╦╭╽a;椶uoĀ;rนᝆĀdu╲╷har;楧shar;楋h;憲ʀ;fgqs▋▌উ◳◿扤tʀahlrt▘▤▷◂◨rrowĀ;t࢙□aé⓶arpoonĀdu▯▴own»њp»०eftarrows;懇ightƀahs◍◖◞rrowĀ;sࣴࢧarpoonó྘quigarro÷⇰hreetimes;拋ƀ;qs▋ও◺lanôবʀ;cdgsব☊☍☝☨c;檨otĀ;o☔☕橿Ā;r☚☛檁;檃Ā;e☢☥쀀⋚︀s;檓ʀadegs☳☹☽♉♋pproøⓆot;拖qĀgq♃♅ôউgtò⒌ôছiíলƀilr♕࣡♚sht;楼;쀀𝔩Ā;Eজ♣;檑š♩♶rĀdu▲♮Ā;l॥♳;楪lk;斄cy;䑙ʀ;achtੈ⚈⚋⚑⚖rò◁orneòᴈard;楫ri;旺Āio⚟⚤dot;䅀ustĀ;a⚬⚭掰che»⚭ȀEaes⚻⚽⛉⛔;扨pĀ;p⛃⛄檉rox»⛄Ā;q⛎⛏檇Ā;q⛎⚻im;拦Ѐabnoptwz⛩⛴⛷✚✯❁❇❐Ānr⛮⛱g;柬r;懽rëࣁgƀlmr⛿✍✔eftĀar০✇ightá৲apsto;柼ightá৽parrowĀlr✥✩efô⓭ight;憬ƀafl✶✹✽r;榅;쀀𝕝us;樭imes;樴š❋❏st;戗áፎƀ;ef❗❘᠀旊nge»❘arĀ;l❤❥䀨t;榓ʀachmt❳❶❼➅➇ròࢨorneòᶌarĀ;d྘➃;業;怎ri;抿̀achiqt➘➝ੀ➢➮➻quo;怹r;쀀𝓁mƀ;egল➪➬;檍;檏Ābu┪➳oĀ;rฟ➹;怚rok;䅂萀<;cdhilqrࠫ⟒☹⟜⟠⟥⟪⟰Āci⟗⟙;檦r;橹reå◲mes;拉arr;楶uest;橻ĀPi⟵⟹ar;榖ƀ;ef⠀भ᠛旃rĀdu⠇⠍shar;楊har;楦Āen⠗⠡rtneqq;쀀≨︀Å⠞܀Dacdefhilnopsu⡀⡅⢂⢎⢓⢠⢥⢨⣚⣢⣤ઃ⣳⤂Dot;戺Ȁclpr⡎⡒⡣⡽r耻¯䂯Āet⡗⡙;時Ā;e⡞⡟朠se»⡟Ā;sျ⡨toȀ;dluျ⡳⡷⡻owîҌefôएðᏑker;斮Āoy⢇⢌mma;権;䐼ash;怔asuredangle»ᘦr;쀀𝔪o;愧ƀcdn⢯⢴⣉ro耻µ䂵Ȁ;acdᑤ⢽⣀⣄sôᚧir;櫰ot肻·Ƶusƀ;bd⣒ᤃ⣓戒Ā;uᴼ⣘;横ţ⣞⣡p;櫛ò−ðઁĀdp⣩⣮els;抧f;쀀𝕞Āct⣸⣽r;쀀𝓂pos»ᖝƀ;lm⤉⤊⤍䎼timap;抸ఀGLRVabcdefghijlmoprstuvw⥂⥓⥾⦉⦘⧚⧩⨕⨚⩘⩝⪃⪕⪤⪨⬄⬇⭄⭿⮮ⰴⱧⱼ⳩Āgt⥇⥋;쀀⋙̸Ā;v⥐௏쀀≫⃒ƀelt⥚⥲⥶ftĀar⥡⥧rrow;懍ightarrow;懎;쀀⋘̸Ā;v⥻ే쀀≪⃒ightarrow;懏ĀDd⦎⦓ash;抯ash;抮ʀbcnpt⦣⦧⦬⦱⧌la»˞ute;䅄g;쀀∠⃒ʀ;Eiop඄⦼⧀⧅⧈;쀀⩰̸d;쀀≋̸s;䅉roø඄urĀ;a⧓⧔普lĀ;s⧓ସǳ⧟\0⧣p肻\xA0ଷmpĀ;e௹ఀʀaeouy⧴⧾⨃⨐⨓ǰ⧹\0⧻;橃on;䅈dil;䅆ngĀ;dൾ⨊ot;쀀⩭̸p;橂;䐽ash;怓΀;Aadqsxஒ⨩⨭⨻⩁⩅⩐rr;懗rĀhr⨳⨶k;椤Ā;oᏲᏰot;쀀≐̸uiöୣĀei⩊⩎ar;椨í஘istĀ;s஠டr;쀀𝔫ȀEest௅⩦⩹⩼ƀ;qs஼⩭௡ƀ;qs஼௅⩴lanô௢ií௪Ā;rஶ⪁»ஷƀAap⪊⪍⪑rò⥱rr;憮ar;櫲ƀ;svྍ⪜ྌĀ;d⪡⪢拼;拺cy;䑚΀AEadest⪷⪺⪾⫂⫅⫶⫹rò⥦;쀀≦̸rr;憚r;急Ȁ;fqs఻⫎⫣⫯tĀar⫔⫙rro÷⫁ightarro÷⪐ƀ;qs఻⪺⫪lanôౕĀ;sౕ⫴»శiíౝĀ;rవ⫾iĀ;eచథiäඐĀpt⬌⬑f;쀀𝕟膀¬;in⬙⬚⬶䂬nȀ;Edvஉ⬤⬨⬮;쀀⋹̸ot;쀀⋵̸ǡஉ⬳⬵;拷;拶iĀ;vಸ⬼ǡಸ⭁⭃;拾;拽ƀaor⭋⭣⭩rȀ;ast୻⭕⭚⭟lleì୻l;쀀⫽⃥;쀀∂̸lint;樔ƀ;ceಒ⭰⭳uåಥĀ;cಘ⭸Ā;eಒ⭽ñಘȀAait⮈⮋⮝⮧rò⦈rrƀ;cw⮔⮕⮙憛;쀀⤳̸;쀀↝̸ghtarrow»⮕riĀ;eೋೖ΀chimpqu⮽⯍⯙⬄୸⯤⯯Ȁ;cerല⯆ഷ⯉uå൅;쀀𝓃ortɭ⬅\0\0⯖ará⭖mĀ;e൮⯟Ā;q൴൳suĀbp⯫⯭å೸åഋƀbcp⯶ⰑⰙȀ;Ees⯿ⰀഢⰄ抄;쀀⫅̸etĀ;eഛⰋqĀ;qണⰀcĀ;eലⰗñസȀ;EesⰢⰣൟⰧ抅;쀀⫆̸etĀ;e൘ⰮqĀ;qൠⰣȀgilrⰽⰿⱅⱇìௗlde耻ñ䃱çృiangleĀlrⱒⱜeftĀ;eచⱚñదightĀ;eೋⱥñ೗Ā;mⱬⱭ䎽ƀ;esⱴⱵⱹ䀣ro;愖p;怇ҀDHadgilrsⲏⲔⲙⲞⲣⲰⲶⳓⳣash;抭arr;椄p;쀀≍⃒ash;抬ĀetⲨⲬ;쀀≥⃒;쀀>⃒nfin;槞ƀAetⲽⳁⳅrr;椂;쀀≤⃒Ā;rⳊⳍ쀀<⃒ie;쀀⊴⃒ĀAtⳘⳜrr;椃rie;쀀⊵⃒im;쀀∼⃒ƀAan⳰⳴ⴂrr;懖rĀhr⳺⳽k;椣Ā;oᏧᏥear;椧ቓ᪕\0\0\0\0\0\0\0\0\0\0\0\0\0ⴭ\0ⴸⵈⵠⵥ⵲ⶄᬇ\0\0ⶍⶫ\0ⷈⷎ\0ⷜ⸙⸫⸾⹃Ācsⴱ᪗ute耻ó䃳ĀiyⴼⵅrĀ;c᪞ⵂ耻ô䃴;䐾ʀabios᪠ⵒⵗǈⵚlac;䅑v;樸old;榼lig;䅓Ācr⵩⵭ir;榿;쀀𝔬ͯ⵹\0\0⵼\0ⶂn;䋛ave耻ò䃲;槁Ābmⶈ෴ar;榵Ȁacitⶕ⶘ⶥⶨrò᪀Āir⶝ⶠr;榾oss;榻nå๒;槀ƀaeiⶱⶵⶹcr;䅍ga;䏉ƀcdnⷀⷅǍron;䎿;榶pf;쀀𝕠ƀaelⷔ⷗ǒr;榷rp;榹΀;adiosvⷪⷫⷮ⸈⸍⸐⸖戨rò᪆Ȁ;efmⷷⷸ⸂⸅橝rĀ;oⷾⷿ愴f»ⷿ耻ª䂪耻º䂺gof;抶r;橖lope;橗;橛ƀclo⸟⸡⸧ò⸁ash耻ø䃸l;折iŬⸯ⸴de耻õ䃵esĀ;aǛ⸺s;樶ml耻ö䃶bar;挽ૡ⹞\0⹽\0⺀⺝\0⺢⺹\0\0⻋ຜ\0⼓\0\0⼫⾼\0⿈rȀ;astЃ⹧⹲຅脀¶;l⹭⹮䂶leìЃɩ⹸\0\0⹻m;櫳;櫽y;䐿rʀcimpt⺋⺏⺓ᡥ⺗nt;䀥od;䀮il;怰enk;怱r;쀀𝔭ƀimo⺨⺰⺴Ā;v⺭⺮䏆;䏕maô੶ne;明ƀ;tv⺿⻀⻈䏀chfork»´;䏖Āau⻏⻟nĀck⻕⻝kĀ;h⇴⻛;愎ö⇴sҀ;abcdemst⻳⻴ᤈ⻹⻽⼄⼆⼊⼎䀫cir;樣ir;樢Āouᵀ⼂;樥;橲n肻±ຝim;樦wo;樧ƀipu⼙⼠⼥ntint;樕f;쀀𝕡nd耻£䂣Ԁ;Eaceinosu່⼿⽁⽄⽇⾁⾉⾒⽾⾶;檳p;檷uå໙Ā;c໎⽌̀;acens່⽙⽟⽦⽨⽾pproø⽃urlyeñ໙ñ໎ƀaes⽯⽶⽺pprox;檹qq;檵im;拨iíໟmeĀ;s⾈ຮ怲ƀEas⽸⾐⽺ð⽵ƀdfp໬⾙⾯ƀals⾠⾥⾪lar;挮ine;挒urf;挓Ā;t໻⾴ï໻rel;抰Āci⿀⿅r;쀀𝓅;䏈ncsp;怈̀fiopsu⿚⋢⿟⿥⿫⿱r;쀀𝔮pf;쀀𝕢rime;恗cr;쀀𝓆ƀaeo⿸〉〓tĀei⿾々rnionóڰnt;樖stĀ;e【】䀿ñἙô༔઀ABHabcdefhilmnoprstux぀けさすムㄎㄫㅇㅢㅲㆎ㈆㈕㈤㈩㉘㉮㉲㊐㊰㊷ƀartぇおがròႳòϝail;検aròᱥar;楤΀cdenqrtとふへみわゔヌĀeuねぱ;쀀∽̱te;䅕iãᅮmptyv;榳gȀ;del࿑らるろ;榒;榥å࿑uo耻»䂻rր;abcfhlpstw࿜ガクシスゼゾダッデナp;極Ā;f࿠ゴs;椠;椳s;椞ë≝ð✮l;楅im;楴l;憣;憝Āaiパフil;椚oĀ;nホボ戶aló༞ƀabrョリヮrò៥rk;杳ĀakンヽcĀekヹ・;䁽;䁝Āes㄂㄄;榌lĀduㄊㄌ;榎;榐Ȁaeuyㄗㄜㄧㄩron;䅙Ādiㄡㄥil;䅗ì࿲âヺ;䑀Ȁclqsㄴㄷㄽㅄa;椷dhar;楩uoĀ;rȎȍh;憳ƀacgㅎㅟངlȀ;ipsླྀㅘㅛႜnåႻarôྩt;断ƀilrㅩဣㅮsht;楽;쀀𝔯ĀaoㅷㆆrĀduㅽㅿ»ѻĀ;l႑ㆄ;楬Ā;vㆋㆌ䏁;䏱ƀgns㆕ㇹㇼht̀ahlrstㆤㆰ㇂㇘㇤㇮rrowĀ;t࿜ㆭaéトarpoonĀduㆻㆿowîㅾp»႒eftĀah㇊㇐rrowó࿪arpoonóՑightarrows;應quigarro÷ニhreetimes;拌g;䋚ingdotseñἲƀahm㈍㈐㈓rò࿪aòՑ;怏oustĀ;a㈞㈟掱che»㈟mid;櫮Ȁabpt㈲㈽㉀㉒Ānr㈷㈺g;柭r;懾rëဃƀafl㉇㉊㉎r;榆;쀀𝕣us;樮imes;樵Āap㉝㉧rĀ;g㉣㉤䀩t;榔olint;樒arò㇣Ȁachq㉻㊀Ⴜ㊅quo;怺r;쀀𝓇Ābu・㊊oĀ;rȔȓƀhir㊗㊛㊠reåㇸmes;拊iȀ;efl㊪ၙᠡ㊫方tri;槎luhar;楨;愞ൡ㋕㋛㋟㌬㌸㍱\0㍺㎤\0\0㏬㏰\0㐨㑈㑚㒭㒱㓊㓱\0㘖\0\0㘳cute;䅛quï➺Ԁ;Eaceinpsyᇭ㋳㋵㋿㌂㌋㌏㌟㌦㌩;檴ǰ㋺\0㋼;檸on;䅡uåᇾĀ;dᇳ㌇il;䅟rc;䅝ƀEas㌖㌘㌛;檶p;檺im;择olint;樓iíሄ;䑁otƀ;be㌴ᵇ㌵担;橦΀Aacmstx㍆㍊㍗㍛㍞㍣㍭rr;懘rĀhr㍐㍒ë∨Ā;oਸ਼਴t耻§䂧i;䀻war;椩mĀin㍩ðnuóñt;朶rĀ;o㍶⁕쀀𝔰Ȁacoy㎂㎆㎑㎠rp;景Āhy㎋㎏cy;䑉;䑈rtɭ㎙\0\0㎜iäᑤaraì⹯耻­䂭Āgm㎨㎴maƀ;fv㎱㎲㎲䏃;䏂Ѐ;deglnprካ㏅㏉㏎㏖㏞㏡㏦ot;橪Ā;q኱ኰĀ;E㏓㏔檞;檠Ā;E㏛㏜檝;檟e;扆lus;樤arr;楲aròᄽȀaeit㏸㐈㐏㐗Āls㏽㐄lsetmé㍪hp;樳parsl;槤Ādlᑣ㐔e;挣Ā;e㐜㐝檪Ā;s㐢㐣檬;쀀⪬︀ƀflp㐮㐳㑂tcy;䑌Ā;b㐸㐹䀯Ā;a㐾㐿槄r;挿f;쀀𝕤aĀdr㑍ЂesĀ;u㑔㑕晠it»㑕ƀcsu㑠㑹㒟Āau㑥㑯pĀ;sᆈ㑫;쀀⊓︀pĀ;sᆴ㑵;쀀⊔︀uĀbp㑿㒏ƀ;esᆗᆜ㒆etĀ;eᆗ㒍ñᆝƀ;esᆨᆭ㒖etĀ;eᆨ㒝ñᆮƀ;afᅻ㒦ְrť㒫ֱ»ᅼaròᅈȀcemt㒹㒾㓂㓅r;쀀𝓈tmîñiì㐕aræᆾĀar㓎㓕rĀ;f㓔ឿ昆Āan㓚㓭ightĀep㓣㓪psiloîỠhé⺯s»⡒ʀbcmnp㓻㕞ሉ㖋㖎Ҁ;Edemnprs㔎㔏㔑㔕㔞㔣㔬㔱㔶抂;櫅ot;檽Ā;dᇚ㔚ot;櫃ult;櫁ĀEe㔨㔪;櫋;把lus;檿arr;楹ƀeiu㔽㕒㕕tƀ;en㔎㕅㕋qĀ;qᇚ㔏eqĀ;q㔫㔨m;櫇Ābp㕚㕜;櫕;櫓c̀;acensᇭ㕬㕲㕹㕻㌦pproø㋺urlyeñᇾñᇳƀaes㖂㖈㌛pproø㌚qñ㌗g;晪ڀ123;Edehlmnps㖩㖬㖯ሜ㖲㖴㗀㗉㗕㗚㗟㗨㗭耻¹䂹耻²䂲耻³䂳;櫆Āos㖹㖼t;檾ub;櫘Ā;dሢ㗅ot;櫄sĀou㗏㗒l;柉b;櫗arr;楻ult;櫂ĀEe㗤㗦;櫌;抋lus;櫀ƀeiu㗴㘉㘌tƀ;enሜ㗼㘂qĀ;qሢ㖲eqĀ;q㗧㗤m;櫈Ābp㘑㘓;櫔;櫖ƀAan㘜㘠㘭rr;懙rĀhr㘦㘨ë∮Ā;oਫ਩war;椪lig耻ß䃟௡㙑㙝㙠ዎ㙳㙹\0㙾㛂\0\0\0\0\0㛛㜃\0㜉㝬\0\0\0㞇ɲ㙖\0\0㙛get;挖;䏄rë๟ƀaey㙦㙫㙰ron;䅥dil;䅣;䑂lrec;挕r;쀀𝔱Ȁeiko㚆㚝㚵㚼ǲ㚋\0㚑eĀ4fኄኁaƀ;sv㚘㚙㚛䎸ym;䏑Ācn㚢㚲kĀas㚨㚮pproø዁im»ኬsðኞĀas㚺㚮ð዁rn耻þ䃾Ǭ̟㛆⋧es膀×;bd㛏㛐㛘䃗Ā;aᤏ㛕r;樱;樰ƀeps㛡㛣㜀á⩍Ȁ;bcf҆㛬㛰㛴ot;挶ir;櫱Ā;o㛹㛼쀀𝕥rk;櫚á㍢rime;怴ƀaip㜏㜒㝤dåቈ΀adempst㜡㝍㝀㝑㝗㝜㝟ngleʀ;dlqr㜰㜱㜶㝀㝂斵own»ᶻeftĀ;e⠀㜾ñम;扜ightĀ;e㊪㝋ñၚot;旬inus;樺lus;樹b;槍ime;樻ezium;揢ƀcht㝲㝽㞁Āry㝷㝻;쀀𝓉;䑆cy;䑛rok;䅧Āio㞋㞎xô᝷headĀlr㞗㞠eftarro÷ࡏightarrow»ཝऀAHabcdfghlmoprstuw㟐㟓㟗㟤㟰㟼㠎㠜㠣㠴㡑㡝㡫㢩㣌㣒㣪㣶ròϭar;楣Ācr㟜㟢ute耻ú䃺òᅐrǣ㟪\0㟭y;䑞ve;䅭Āiy㟵㟺rc耻û䃻;䑃ƀabh㠃㠆㠋ròᎭlac;䅱aòᏃĀir㠓㠘sht;楾;쀀𝔲rave耻ù䃹š㠧㠱rĀlr㠬㠮»ॗ»ႃlk;斀Āct㠹㡍ɯ㠿\0\0㡊rnĀ;e㡅㡆挜r»㡆op;挏ri;旸Āal㡖㡚cr;䅫肻¨͉Āgp㡢㡦on;䅳f;쀀𝕦̀adhlsuᅋ㡸㡽፲㢑㢠ownáᎳarpoonĀlr㢈㢌efô㠭ighô㠯iƀ;hl㢙㢚㢜䏅»ᏺon»㢚parrows;懈ƀcit㢰㣄㣈ɯ㢶\0\0㣁rnĀ;e㢼㢽挝r»㢽op;挎ng;䅯ri;旹cr;쀀𝓊ƀdir㣙㣝㣢ot;拰lde;䅩iĀ;f㜰㣨»᠓Āam㣯㣲rò㢨l耻ü䃼angle;榧ހABDacdeflnoprsz㤜㤟㤩㤭㦵㦸㦽㧟㧤㧨㧳㧹㧽㨁㨠ròϷarĀ;v㤦㤧櫨;櫩asèϡĀnr㤲㤷grt;榜΀eknprst㓣㥆㥋㥒㥝㥤㦖appá␕othinçẖƀhir㓫⻈㥙opô⾵Ā;hᎷ㥢ïㆍĀiu㥩㥭gmá㎳Ābp㥲㦄setneqĀ;q㥽㦀쀀⊊︀;쀀⫋︀setneqĀ;q㦏㦒쀀⊋︀;쀀⫌︀Āhr㦛㦟etá㚜iangleĀlr㦪㦯eft»थight»ၑy;䐲ash»ံƀelr㧄㧒㧗ƀ;beⷪ㧋㧏ar;抻q;扚lip;拮Ābt㧜ᑨaòᑩr;쀀𝔳tré㦮suĀbp㧯㧱»ജ»൙pf;쀀𝕧roð໻tré㦴Ācu㨆㨋r;쀀𝓋Ābp㨐㨘nĀEe㦀㨖»㥾nĀEe㦒㨞»㦐igzag;榚΀cefoprs㨶㨻㩖㩛㩔㩡㩪irc;䅵Ādi㩀㩑Ābg㩅㩉ar;機eĀ;qᗺ㩏;扙erp;愘r;쀀𝔴pf;쀀𝕨Ā;eᑹ㩦atèᑹcr;쀀𝓌ૣណ㪇\0㪋\0㪐㪛\0\0㪝㪨㪫㪯\0\0㫃㫎\0㫘ៜ៟tré៑r;쀀𝔵ĀAa㪔㪗ròσrò৶;䎾ĀAa㪡㪤ròθrò৫að✓is;拻ƀdptឤ㪵㪾Āfl㪺ឩ;쀀𝕩imåឲĀAa㫇㫊ròώròਁĀcq㫒ីr;쀀𝓍Āpt៖㫜ré។Ѐacefiosu㫰㫽㬈㬌㬑㬕㬛㬡cĀuy㫶㫻te耻ý䃽;䑏Āiy㬂㬆rc;䅷;䑋n耻¥䂥r;쀀𝔶cy;䑗pf;쀀𝕪cr;쀀𝓎Ācm㬦㬩y;䑎l耻ÿ䃿Ԁacdefhiosw㭂㭈㭔㭘㭤㭩㭭㭴㭺㮀cute;䅺Āay㭍㭒ron;䅾;䐷ot;䅼Āet㭝㭡træᕟa;䎶r;쀀𝔷cy;䐶grarr;懝pf;쀀𝕫cr;쀀𝓏Ājn㮅㮇;怍j;怌".split("").map((c) => c.charCodeAt(0)));
+	exports.htmlDecodeTree = new Uint16Array(/* #__PURE__ */ "ᵁ<Õıʊҝջאٵ۞ޢߖࠏ੊ઑඡ๭༉༦჊ረዡᐕᒝᓃᓟᔥ\0\0\0\0\0\0ᕫᛍᦍᰒᷝ὾⁠↰⊍⏀⏻⑂⠤⤒ⴈ⹈⿎〖㊺㘹㞬㣾㨨㩱㫠㬮ࠀEMabcfglmnoprstu\\bfms¦³¹ÈÏlig耻Æ䃆P耻&䀦cute耻Á䃁reve;䄂Āiyx}rc耻Â䃂;䐐r;쀀𝔄rave耻À䃀pha;䎑acr;䄀d;橓Āgp¡on;䄄f;쀀𝔸plyFunction;恡ing耻Å䃅Ācs¾Ãr;쀀𝒜ign;扔ilde耻Ã䃃ml耻Ä䃄ЀaceforsuåûþėĜĢħĪĀcrêòkslash;或Ŷöø;櫧ed;挆y;䐑ƀcrtąċĔause;戵noullis;愬a;䎒r;쀀𝔅pf;쀀𝔹eve;䋘còēmpeq;扎܀HOacdefhilorsuōőŖƀƞƢƵƷƺǜȕɳɸɾcy;䐧PY耻©䂩ƀcpyŝŢźute;䄆Ā;iŧŨ拒talDifferentialD;慅leys;愭ȀaeioƉƎƔƘron;䄌dil耻Ç䃇rc;䄈nint;戰ot;䄊ĀdnƧƭilla;䂸terDot;䂷òſi;䎧rcleȀDMPTǇǋǑǖot;抙inus;抖lus;投imes;抗oĀcsǢǸkwiseContourIntegral;戲eCurlyĀDQȃȏoubleQuote;思uote;怙ȀlnpuȞȨɇɕonĀ;eȥȦ户;橴ƀgitȯȶȺruent;扡nt;戯ourIntegral;戮ĀfrɌɎ;愂oduct;成nterClockwiseContourIntegral;戳oss;樯cr;쀀𝒞pĀ;Cʄʅ拓ap;才րDJSZacefiosʠʬʰʴʸˋ˗ˡ˦̳ҍĀ;oŹʥtrahd;椑cy;䐂cy;䐅cy;䐏ƀgrsʿ˄ˇger;怡r;憡hv;櫤Āayː˕ron;䄎;䐔lĀ;t˝˞戇a;䎔r;쀀𝔇Āaf˫̧Ācm˰̢riticalȀADGT̖̜̀̆cute;䂴oŴ̋̍;䋙bleAcute;䋝rave;䁠ilde;䋜ond;拄ferentialD;慆Ѱ̽\0\0\0͔͂\0Ѕf;쀀𝔻ƀ;DE͈͉͍䂨ot;惜qual;扐blèCDLRUVͣͲ΂ϏϢϸontourIntegraìȹoɴ͹\0\0ͻ»͉nArrow;懓Āeo·ΤftƀARTΐΖΡrrow;懐ightArrow;懔eåˊngĀLRΫτeftĀARγιrrow;柸ightArrow;柺ightArrow;柹ightĀATϘϞrrow;懒ee;抨pɁϩ\0\0ϯrrow;懑ownArrow;懕erticalBar;戥ǹABLRTaВЪаўѿͼrrowƀ;BUНОТ憓ar;椓pArrow;懵reve;䌑eft˒к\0ц\0ѐightVector;楐eeVector;楞ectorĀ;Bљњ憽ar;楖ightǔѧ\0ѱeeVector;楟ectorĀ;BѺѻ懁ar;楗eeĀ;A҆҇护rrow;憧ĀctҒҗr;쀀𝒟rok;䄐ࠀNTacdfglmopqstuxҽӀӄӋӞӢӧӮӵԡԯԶՒ՝ՠեG;䅊H耻Ð䃐cute耻É䃉ƀaiyӒӗӜron;䄚rc耻Ê䃊;䐭ot;䄖r;쀀𝔈rave耻È䃈ement;戈ĀapӺӾcr;䄒tyɓԆ\0\0ԒmallSquare;旻erySmallSquare;斫ĀgpԦԪon;䄘f;쀀𝔼silon;䎕uĀaiԼՉlĀ;TՂՃ橵ilde;扂librium;懌Āci՗՚r;愰m;橳a;䎗ml耻Ë䃋Āipժկsts;戃onentialE;慇ʀcfiosօֈ֍ֲ׌y;䐤r;쀀𝔉lledɓ֗\0\0֣mallSquare;旼erySmallSquare;斪Ͱֺ\0ֿ\0\0ׄf;쀀𝔽All;戀riertrf;愱cò׋؀JTabcdfgorstר׬ׯ׺؀ؒؖ؛؝أ٬ٲcy;䐃耻>䀾mmaĀ;d׷׸䎓;䏜reve;䄞ƀeiy؇،ؐdil;䄢rc;䄜;䐓ot;䄠r;쀀𝔊;拙pf;쀀𝔾eater̀EFGLSTصلَٖٛ٦qualĀ;Lؾؿ扥ess;招ullEqual;执reater;檢ess;扷lantEqual;橾ilde;扳cr;쀀𝒢;扫ЀAacfiosuڅڋږڛڞڪھۊRDcy;䐪Āctڐڔek;䋇;䁞irc;䄤r;愌lbertSpace;愋ǰگ\0ڲf;愍izontalLine;攀Āctۃۅòکrok;䄦mpńېۘownHumðįqual;扏܀EJOacdfgmnostuۺ۾܃܇܎ܚܞܡܨ݄ݸދޏޕcy;䐕lig;䄲cy;䐁cute耻Í䃍Āiyܓܘrc耻Î䃎;䐘ot;䄰r;愑rave耻Ì䃌ƀ;apܠܯܿĀcgܴܷr;䄪inaryI;慈lieóϝǴ݉\0ݢĀ;eݍݎ戬Āgrݓݘral;戫section;拂isibleĀCTݬݲomma;恣imes;恢ƀgptݿރވon;䄮f;쀀𝕀a;䎙cr;愐ilde;䄨ǫޚ\0ޞcy;䐆l耻Ï䃏ʀcfosuެ޷޼߂ߐĀiyޱ޵rc;䄴;䐙r;쀀𝔍pf;쀀𝕁ǣ߇\0ߌr;쀀𝒥rcy;䐈kcy;䐄΀HJacfosߤߨ߽߬߱ࠂࠈcy;䐥cy;䐌ppa;䎚Āey߶߻dil;䄶;䐚r;쀀𝔎pf;쀀𝕂cr;쀀𝒦րJTaceflmostࠥࠩࠬࡐࡣ঳সে্਷ੇcy;䐉耻<䀼ʀcmnpr࠷࠼ࡁࡄࡍute;䄹bda;䎛g;柪lacetrf;愒r;憞ƀaeyࡗ࡜ࡡron;䄽dil;䄻;䐛Āfsࡨ॰tԀACDFRTUVarࡾࢩࢱࣦ࣠ࣼयज़ΐ४Ānrࢃ࢏gleBracket;柨rowƀ;BR࢙࢚࢞憐ar;懤ightArrow;懆eiling;挈oǵࢷ\0ࣃbleBracket;柦nǔࣈ\0࣒eeVector;楡ectorĀ;Bࣛࣜ懃ar;楙loor;挊ightĀAV࣯ࣵrrow;憔ector;楎Āerँगeƀ;AVउऊऐ抣rrow;憤ector;楚iangleƀ;BEतथऩ抲ar;槏qual;抴pƀDTVषूौownVector;楑eeVector;楠ectorĀ;Bॖॗ憿ar;楘ectorĀ;B॥०憼ar;楒ightáΜs̀EFGLSTॾঋকঝঢভqualGreater;拚ullEqual;扦reater;扶ess;檡lantEqual;橽ilde;扲r;쀀𝔏Ā;eঽা拘ftarrow;懚idot;䄿ƀnpw৔ਖਛgȀLRlr৞৷ਂਐeftĀAR০৬rrow;柵ightArrow;柷ightArrow;柶eftĀarγਊightáοightáϊf;쀀𝕃erĀLRਢਬeftArrow;憙ightArrow;憘ƀchtਾੀੂòࡌ;憰rok;䅁;扪Ѐacefiosuਗ਼੝੠੷੼અઋ઎p;椅y;䐜Ādl੥੯iumSpace;恟lintrf;愳r;쀀𝔐nusPlus;戓pf;쀀𝕄cò੶;䎜ҀJacefostuણધભીଔଙඑ඗ඞcy;䐊cute;䅃ƀaey઴હાron;䅇dil;䅅;䐝ƀgswે૰଎ativeƀMTV૓૟૨ediumSpace;怋hiĀcn૦૘ë૙eryThiî૙tedĀGL૸ଆreaterGreateòٳessLesóੈLine;䀊r;쀀𝔑ȀBnptଢନଷ଺reak;恠BreakingSpace;䂠f;愕ڀ;CDEGHLNPRSTV୕ୖ୪୼஡௫ఄ౞಄ದ೘ൡඅ櫬Āou୛୤ngruent;扢pCap;扭oubleVerticalBar;戦ƀlqxஃஊ஛ement;戉ualĀ;Tஒஓ扠ilde;쀀≂̸ists;戄reater΀;EFGLSTஶஷ஽௉௓௘௥扯qual;扱ullEqual;쀀≧̸reater;쀀≫̸ess;批lantEqual;쀀⩾̸ilde;扵umpń௲௽ownHump;쀀≎̸qual;쀀≏̸eĀfsఊధtTriangleƀ;BEచఛడ拪ar;쀀⧏̸qual;括s̀;EGLSTవశ఼ౄోౘ扮qual;扰reater;扸ess;쀀≪̸lantEqual;쀀⩽̸ilde;扴estedĀGL౨౹reaterGreater;쀀⪢̸essLess;쀀⪡̸recedesƀ;ESಒಓಛ技qual;쀀⪯̸lantEqual;拠ĀeiಫಹverseElement;戌ghtTriangleƀ;BEೋೌ೒拫ar;쀀⧐̸qual;拭ĀquೝഌuareSuĀbp೨೹setĀ;E೰ೳ쀀⊏̸qual;拢ersetĀ;Eഃആ쀀⊐̸qual;拣ƀbcpഓതൎsetĀ;Eഛഞ쀀⊂⃒qual;抈ceedsȀ;ESTലള഻െ抁qual;쀀⪰̸lantEqual;拡ilde;쀀≿̸ersetĀ;E൘൛쀀⊃⃒qual;抉ildeȀ;EFT൮൯൵ൿ扁qual;扄ullEqual;扇ilde;扉erticalBar;戤cr;쀀𝒩ilde耻Ñ䃑;䎝܀Eacdfgmoprstuvලෂ෉෕ෛ෠෧෼ขภยา฿ไlig;䅒cute耻Ó䃓Āiy෎ීrc耻Ô䃔;䐞blac;䅐r;쀀𝔒rave耻Ò䃒ƀaei෮ෲ෶cr;䅌ga;䎩cron;䎟pf;쀀𝕆enCurlyĀDQฎบoubleQuote;怜uote;怘;橔Āclวฬr;쀀𝒪ash耻Ø䃘iŬื฼de耻Õ䃕es;樷ml耻Ö䃖erĀBP๋๠Āar๐๓r;怾acĀek๚๜;揞et;掴arenthesis;揜Ҁacfhilors๿ງຊຏຒດຝະ໼rtialD;戂y;䐟r;쀀𝔓i;䎦;䎠usMinus;䂱Āipຢອncareplanåڝf;愙Ȁ;eio຺ູ໠໤檻cedesȀ;EST່້໏໚扺qual;檯lantEqual;扼ilde;找me;怳Ādp໩໮uct;戏ortionĀ;aȥ໹l;戝Āci༁༆r;쀀𝒫;䎨ȀUfos༑༖༛༟OT耻\"䀢r;쀀𝔔pf;愚cr;쀀𝒬؀BEacefhiorsu༾གྷཇའཱིྦྷྪྭ႖ႩႴႾarr;椐G耻®䂮ƀcnrཎནབute;䅔g;柫rĀ;tཛྷཝ憠l;椖ƀaeyཧཬཱron;䅘dil;䅖;䐠Ā;vླྀཹ愜erseĀEUྂྙĀlq྇ྎement;戋uilibrium;懋pEquilibrium;楯r»ཹo;䎡ghtЀACDFTUVa࿁࿫࿳ဢဨၛႇϘĀnr࿆࿒gleBracket;柩rowƀ;BL࿜࿝࿡憒ar;懥eftArrow;懄eiling;按oǵ࿹\0စbleBracket;柧nǔည\0နeeVector;楝ectorĀ;Bဝသ懂ar;楕loor;挋Āerိ၃eƀ;AVဵံြ抢rrow;憦ector;楛iangleƀ;BEၐၑၕ抳ar;槐qual;抵pƀDTVၣၮၸownVector;楏eeVector;楜ectorĀ;Bႂႃ憾ar;楔ectorĀ;B႑႒懀ar;楓Āpuႛ႞f;愝ndImplies;楰ightarrow;懛ĀchႹႼr;愛;憱leDelayed;槴ڀHOacfhimoqstuფჱჷჽᄙᄞᅑᅖᅡᅧᆵᆻᆿĀCcჩხHcy;䐩y;䐨FTcy;䐬cute;䅚ʀ;aeiyᄈᄉᄎᄓᄗ檼ron;䅠dil;䅞rc;䅜;䐡r;쀀𝔖ortȀDLRUᄪᄴᄾᅉownArrow»ОeftArrow»࢚ightArrow»࿝pArrow;憑gma;䎣allCircle;战pf;쀀𝕊ɲᅭ\0\0ᅰt;戚areȀ;ISUᅻᅼᆉᆯ斡ntersection;抓uĀbpᆏᆞsetĀ;Eᆗᆘ抏qual;抑ersetĀ;Eᆨᆩ抐qual;抒nion;抔cr;쀀𝒮ar;拆ȀbcmpᇈᇛሉላĀ;sᇍᇎ拐etĀ;Eᇍᇕqual;抆ĀchᇠህeedsȀ;ESTᇭᇮᇴᇿ扻qual;檰lantEqual;扽ilde;承Tháྌ;我ƀ;esሒሓሣ拑rsetĀ;Eሜም抃qual;抇et»ሓրHRSacfhiorsሾቄ቉ቕ቞ቱቶኟዂወዑORN耻Þ䃞ADE;愢ĀHc቎ቒcy;䐋y;䐦Ābuቚቜ;䀉;䎤ƀaeyብቪቯron;䅤dil;䅢;䐢r;쀀𝔗Āeiቻ኉ǲኀ\0ኇefore;戴a;䎘Ācn኎ኘkSpace;쀀  Space;怉ldeȀ;EFTካኬኲኼ戼qual;扃ullEqual;扅ilde;扈pf;쀀𝕋ipleDot;惛Āctዖዛr;쀀𝒯rok;䅦ૡዷጎጚጦ\0ጬጱ\0\0\0\0\0ጸጽ፷ᎅ\0᏿ᐄᐊᐐĀcrዻጁute耻Ú䃚rĀ;oጇገ憟cir;楉rǣጓ\0጖y;䐎ve;䅬Āiyጞጣrc耻Û䃛;䐣blac;䅰r;쀀𝔘rave耻Ù䃙acr;䅪Ādiፁ፩erĀBPፈ፝Āarፍፐr;䁟acĀekፗፙ;揟et;掵arenthesis;揝onĀ;P፰፱拃lus;抎Āgp፻፿on;䅲f;쀀𝕌ЀADETadps᎕ᎮᎸᏄϨᏒᏗᏳrrowƀ;BDᅐᎠᎤar;椒ownArrow;懅ownArrow;憕quilibrium;楮eeĀ;AᏋᏌ报rrow;憥ownáϳerĀLRᏞᏨeftArrow;憖ightArrow;憗iĀ;lᏹᏺ䏒on;䎥ing;䅮cr;쀀𝒰ilde;䅨ml耻Ü䃜ҀDbcdefosvᐧᐬᐰᐳᐾᒅᒊᒐᒖash;披ar;櫫y;䐒ashĀ;lᐻᐼ抩;櫦Āerᑃᑅ;拁ƀbtyᑌᑐᑺar;怖Ā;iᑏᑕcalȀBLSTᑡᑥᑪᑴar;戣ine;䁼eparator;杘ilde;所ThinSpace;怊r;쀀𝔙pf;쀀𝕍cr;쀀𝒱dash;抪ʀcefosᒧᒬᒱᒶᒼirc;䅴dge;拀r;쀀𝔚pf;쀀𝕎cr;쀀𝒲Ȁfiosᓋᓐᓒᓘr;쀀𝔛;䎞pf;쀀𝕏cr;쀀𝒳ҀAIUacfosuᓱᓵᓹᓽᔄᔏᔔᔚᔠcy;䐯cy;䐇cy;䐮cute耻Ý䃝Āiyᔉᔍrc;䅶;䐫r;쀀𝔜pf;쀀𝕐cr;쀀𝒴ml;䅸ЀHacdefosᔵᔹᔿᕋᕏᕝᕠᕤcy;䐖cute;䅹Āayᕄᕉron;䅽;䐗ot;䅻ǲᕔ\0ᕛoWidtè૙a;䎖r;愨pf;愤cr;쀀𝒵௡ᖃᖊᖐ\0ᖰᖶᖿ\0\0\0\0ᗆᗛᗫᙟ᙭\0ᚕ᚛ᚲᚹ\0ᚾcute耻á䃡reve;䄃̀;Ediuyᖜᖝᖡᖣᖨᖭ戾;쀀∾̳;房rc耻â䃢te肻´̆;䐰lig耻æ䃦Ā;r²ᖺ;쀀𝔞rave耻à䃠ĀepᗊᗖĀfpᗏᗔsym;愵èᗓha;䎱ĀapᗟcĀclᗤᗧr;䄁g;樿ɤᗰ\0\0ᘊʀ;adsvᗺᗻᗿᘁᘇ戧nd;橕;橜lope;橘;橚΀;elmrszᘘᘙᘛᘞᘿᙏᙙ戠;榤e»ᘙsdĀ;aᘥᘦ戡ѡᘰᘲᘴᘶᘸᘺᘼᘾ;榨;榩;榪;榫;榬;榭;榮;榯tĀ;vᙅᙆ戟bĀ;dᙌᙍ抾;榝Āptᙔᙗh;戢»¹arr;捼Āgpᙣᙧon;䄅f;쀀𝕒΀;Eaeiop዁ᙻᙽᚂᚄᚇᚊ;橰cir;橯;扊d;手s;䀧roxĀ;e዁ᚒñᚃing耻å䃥ƀctyᚡᚦᚨr;쀀𝒶;䀪mpĀ;e዁ᚯñʈilde耻ã䃣ml耻ä䃤Āciᛂᛈoninôɲnt;樑ࠀNabcdefiklnoprsu᛭ᛱᜰ᜼ᝃᝈ᝸᝽០៦ᠹᡐᜍ᤽᥈ᥰot;櫭Ācrᛶ᜞kȀcepsᜀᜅᜍᜓong;扌psilon;䏶rime;怵imĀ;e᜚᜛戽q;拍Ŷᜢᜦee;抽edĀ;gᜬᜭ挅e»ᜭrkĀ;t፜᜷brk;掶Āoyᜁᝁ;䐱quo;怞ʀcmprtᝓ᝛ᝡᝤᝨausĀ;eĊĉptyv;榰séᜌnoõēƀahwᝯ᝱ᝳ;䎲;愶een;扬r;쀀𝔟g΀costuvwឍឝឳេ៕៛៞ƀaiuបពរðݠrc;旯p»፱ƀdptឤឨឭot;樀lus;樁imes;樂ɱឹ\0\0ើcup;樆ar;昅riangleĀdu៍្own;施p;斳plus;樄eåᑄåᒭarow;植ƀako៭ᠦᠵĀcn៲ᠣkƀlst៺֫᠂ozenge;槫riangleȀ;dlr᠒᠓᠘᠝斴own;斾eft;旂ight;斸k;搣Ʊᠫ\0ᠳƲᠯ\0ᠱ;斒;斑4;斓ck;斈ĀeoᠾᡍĀ;qᡃᡆ쀀=⃥uiv;쀀≡⃥t;挐Ȁptwxᡙᡞᡧᡬf;쀀𝕓Ā;tᏋᡣom»Ꮜtie;拈؀DHUVbdhmptuvᢅᢖᢪᢻᣗᣛᣬ᣿ᤅᤊᤐᤡȀLRlrᢎᢐᢒᢔ;敗;敔;敖;敓ʀ;DUduᢡᢢᢤᢦᢨ敐;敦;敩;敤;敧ȀLRlrᢳᢵᢷᢹ;敝;敚;敜;教΀;HLRhlrᣊᣋᣍᣏᣑᣓᣕ救;敬;散;敠;敫;敢;敟ox;槉ȀLRlrᣤᣦᣨᣪ;敕;敒;攐;攌ʀ;DUduڽ᣷᣹᣻᣽;敥;敨;攬;攴inus;抟lus;択imes;抠ȀLRlrᤙᤛᤝ᤟;敛;敘;攘;攔΀;HLRhlrᤰᤱᤳᤵᤷ᤻᤹攂;敪;敡;敞;攼;攤;攜Āevģ᥂bar耻¦䂦Ȁceioᥑᥖᥚᥠr;쀀𝒷mi;恏mĀ;e᜚᜜lƀ;bhᥨᥩᥫ䁜;槅sub;柈Ŭᥴ᥾lĀ;e᥹᥺怢t»᥺pƀ;Eeįᦅᦇ;檮Ā;qۜۛೡᦧ\0᧨ᨑᨕᨲ\0ᨷᩐ\0\0᪴\0\0᫁\0\0ᬡᬮ᭍᭒\0᯽\0ᰌƀcpr᦭ᦲ᧝ute;䄇̀;abcdsᦿᧀᧄ᧊᧕᧙戩nd;橄rcup;橉Āau᧏᧒p;橋p;橇ot;橀;쀀∩︀Āeo᧢᧥t;恁îړȀaeiu᧰᧻ᨁᨅǰ᧵\0᧸s;橍on;䄍dil耻ç䃧rc;䄉psĀ;sᨌᨍ橌m;橐ot;䄋ƀdmnᨛᨠᨦil肻¸ƭptyv;榲t脀¢;eᨭᨮ䂢räƲr;쀀𝔠ƀceiᨽᩀᩍy;䑇ckĀ;mᩇᩈ朓ark»ᩈ;䏇r΀;Ecefms᩟᩠ᩢᩫ᪤᪪᪮旋;槃ƀ;elᩩᩪᩭ䋆q;扗eɡᩴ\0\0᪈rrowĀlr᩼᪁eft;憺ight;憻ʀRSacd᪒᪔᪖᪚᪟»ཇ;擈st;抛irc;抚ash;抝nint;樐id;櫯cir;槂ubsĀ;u᪻᪼晣it»᪼ˬ᫇᫔᫺\0ᬊonĀ;eᫍᫎ䀺Ā;qÇÆɭ᫙\0\0᫢aĀ;t᫞᫟䀬;䁀ƀ;fl᫨᫩᫫戁îᅠeĀmx᫱᫶ent»᫩eóɍǧ᫾\0ᬇĀ;dኻᬂot;橭nôɆƀfryᬐᬔᬗ;쀀𝕔oäɔ脀©;sŕᬝr;愗Āaoᬥᬩrr;憵ss;朗Ācuᬲᬷr;쀀𝒸Ābpᬼ᭄Ā;eᭁᭂ櫏;櫑Ā;eᭉᭊ櫐;櫒dot;拯΀delprvw᭠᭬᭷ᮂᮬᯔ᯹arrĀlr᭨᭪;椸;椵ɰ᭲\0\0᭵r;拞c;拟arrĀ;p᭿ᮀ憶;椽̀;bcdosᮏᮐᮖᮡᮥᮨ截rcap;橈Āauᮛᮞp;橆p;橊ot;抍r;橅;쀀∪︀Ȁalrv᮵ᮿᯞᯣrrĀ;mᮼᮽ憷;椼yƀevwᯇᯔᯘqɰᯎ\0\0ᯒreã᭳uã᭵ee;拎edge;拏en耻¤䂤earrowĀlrᯮ᯳eft»ᮀight»ᮽeäᯝĀciᰁᰇoninôǷnt;戱lcty;挭ঀAHabcdefhijlorstuwz᰸᰻᰿ᱝᱩᱵᲊᲞᲬᲷ᳻᳿ᴍᵻᶑᶫᶻ᷆᷍rò΁ar;楥Ȁglrs᱈ᱍ᱒᱔ger;怠eth;愸òᄳhĀ;vᱚᱛ怐»ऊūᱡᱧarow;椏aã̕Āayᱮᱳron;䄏;䐴ƀ;ao̲ᱼᲄĀgrʿᲁr;懊tseq;橷ƀglmᲑᲔᲘ耻°䂰ta;䎴ptyv;榱ĀirᲣᲨsht;楿;쀀𝔡arĀlrᲳᲵ»ࣜ»သʀaegsv᳂͸᳖᳜᳠mƀ;oș᳊᳔ndĀ;ș᳑uit;晦amma;䏝in;拲ƀ;io᳧᳨᳸䃷de脀÷;o᳧ᳰntimes;拇nø᳷cy;䑒cɯᴆ\0\0ᴊrn;挞op;挍ʀlptuwᴘᴝᴢᵉᵕlar;䀤f;쀀𝕕ʀ;emps̋ᴭᴷᴽᵂqĀ;d͒ᴳot;扑inus;戸lus;戔quare;抡blebarwedgåúnƀadhᄮᵝᵧownarrowóᲃarpoonĀlrᵲᵶefôᲴighôᲶŢᵿᶅkaro÷གɯᶊ\0\0ᶎrn;挟op;挌ƀcotᶘᶣᶦĀryᶝᶡ;쀀𝒹;䑕l;槶rok;䄑Ādrᶰᶴot;拱iĀ;fᶺ᠖斿Āah᷀᷃ròЩaòྦangle;榦Āci᷒ᷕy;䑟grarr;柿ऀDacdefglmnopqrstuxḁḉḙḸոḼṉṡṾấắẽỡἪἷὄ὎὚ĀDoḆᴴoôᲉĀcsḎḔute耻é䃩ter;橮ȀaioyḢḧḱḶron;䄛rĀ;cḭḮ扖耻ê䃪lon;払;䑍ot;䄗ĀDrṁṅot;扒;쀀𝔢ƀ;rsṐṑṗ檚ave耻è䃨Ā;dṜṝ檖ot;檘Ȁ;ilsṪṫṲṴ檙nters;揧;愓Ā;dṹṺ檕ot;檗ƀapsẅẉẗcr;䄓tyƀ;svẒẓẕ戅et»ẓpĀ1;ẝẤĳạả;怄;怅怃ĀgsẪẬ;䅋p;怂ĀgpẴẸon;䄙f;쀀𝕖ƀalsỄỎỒrĀ;sỊị拕l;槣us;橱iƀ;lvỚớở䎵on»ớ;䏵ȀcsuvỪỳἋἣĀioữḱrc»Ḯɩỹ\0\0ỻíՈantĀglἂἆtr»ṝess»Ṻƀaeiἒ἖Ἒls;䀽st;扟vĀ;DȵἠD;橸parsl;槥ĀDaἯἳot;打rr;楱ƀcdiἾὁỸr;愯oô͒ĀahὉὋ;䎷耻ð䃰Āmrὓὗl耻ë䃫o;悬ƀcipὡὤὧl;䀡sôծĀeoὬὴctatioîՙnentialåչৡᾒ\0ᾞ\0ᾡᾧ\0\0ῆῌ\0ΐ\0ῦῪ \0 ⁚llingdotseñṄy;䑄male;晀ƀilrᾭᾳ῁lig;耀ﬃɩᾹ\0\0᾽g;耀ﬀig;耀ﬄ;쀀𝔣lig;耀ﬁlig;쀀fjƀaltῙ῜ῡt;晭ig;耀ﬂns;斱of;䆒ǰ΅\0ῳf;쀀𝕗ĀakֿῷĀ;vῼ´拔;櫙artint;樍Āao‌⁕Ācs‑⁒α‚‰‸⁅⁈\0⁐β•‥‧‪‬\0‮耻½䂽;慓耻¼䂼;慕;慙;慛Ƴ‴\0‶;慔;慖ʴ‾⁁\0\0⁃耻¾䂾;慗;慜5;慘ƶ⁌\0⁎;慚;慝8;慞l;恄wn;挢cr;쀀𝒻ࢀEabcdefgijlnorstv₂₉₟₥₰₴⃰⃵⃺⃿℃ℒℸ̗ℾ⅒↞Ā;lٍ₇;檌ƀcmpₐₕ₝ute;䇵maĀ;dₜ᳚䎳;檆reve;䄟Āiy₪₮rc;䄝;䐳ot;䄡Ȁ;lqsؾق₽⃉ƀ;qsؾٌ⃄lanô٥Ȁ;cdl٥⃒⃥⃕c;檩otĀ;o⃜⃝檀Ā;l⃢⃣檂;檄Ā;e⃪⃭쀀⋛︀s;檔r;쀀𝔤Ā;gٳ؛mel;愷cy;䑓Ȁ;Eajٚℌℎℐ;檒;檥;檤ȀEaesℛℝ℩ℴ;扩pĀ;p℣ℤ檊rox»ℤĀ;q℮ℯ檈Ā;q℮ℛim;拧pf;쀀𝕘Āci⅃ⅆr;愊mƀ;el٫ⅎ⅐;檎;檐茀>;cdlqr׮ⅠⅪⅮⅳⅹĀciⅥⅧ;檧r;橺ot;拗Par;榕uest;橼ʀadelsↄⅪ←ٖ↛ǰ↉\0↎proø₞r;楸qĀlqؿ↖lesó₈ií٫Āen↣↭rtneqq;쀀≩︀Å↪ԀAabcefkosy⇄⇇⇱⇵⇺∘∝∯≨≽ròΠȀilmr⇐⇔⇗⇛rsðᒄf»․ilôکĀdr⇠⇤cy;䑊ƀ;cwࣴ⇫⇯ir;楈;憭ar;意irc;䄥ƀalr∁∎∓rtsĀ;u∉∊晥it»∊lip;怦con;抹r;쀀𝔥sĀew∣∩arow;椥arow;椦ʀamopr∺∾≃≞≣rr;懿tht;戻kĀlr≉≓eftarrow;憩ightarrow;憪f;쀀𝕙bar;怕ƀclt≯≴≸r;쀀𝒽asè⇴rok;䄧Ābp⊂⊇ull;恃hen»ᱛૡ⊣\0⊪\0⊸⋅⋎\0⋕⋳\0\0⋸⌢⍧⍢⍿\0⎆⎪⎴cute耻í䃭ƀ;iyݱ⊰⊵rc耻î䃮;䐸Ācx⊼⊿y;䐵cl耻¡䂡ĀfrΟ⋉;쀀𝔦rave耻ì䃬Ȁ;inoܾ⋝⋩⋮Āin⋢⋦nt;樌t;戭fin;槜ta;愩lig;䄳ƀaop⋾⌚⌝ƀcgt⌅⌈⌗r;䄫ƀelpܟ⌏⌓inåގarôܠh;䄱f;抷ed;䆵ʀ;cfotӴ⌬⌱⌽⍁are;愅inĀ;t⌸⌹戞ie;槝doô⌙ʀ;celpݗ⍌⍐⍛⍡al;抺Āgr⍕⍙eróᕣã⍍arhk;樗rod;樼Ȁcgpt⍯⍲⍶⍻y;䑑on;䄯f;쀀𝕚a;䎹uest耻¿䂿Āci⎊⎏r;쀀𝒾nʀ;EdsvӴ⎛⎝⎡ӳ;拹ot;拵Ā;v⎦⎧拴;拳Ā;iݷ⎮lde;䄩ǫ⎸\0⎼cy;䑖l耻ï䃯̀cfmosu⏌⏗⏜⏡⏧⏵Āiy⏑⏕rc;䄵;䐹r;쀀𝔧ath;䈷pf;쀀𝕛ǣ⏬\0⏱r;쀀𝒿rcy;䑘kcy;䑔Ѐacfghjos␋␖␢␧␭␱␵␻ppaĀ;v␓␔䎺;䏰Āey␛␠dil;䄷;䐺r;쀀𝔨reen;䄸cy;䑅cy;䑜pf;쀀𝕜cr;쀀𝓀஀ABEHabcdefghjlmnoprstuv⑰⒁⒆⒍⒑┎┽╚▀♎♞♥♹♽⚚⚲⛘❝❨➋⟀⠁⠒ƀart⑷⑺⑼rò৆òΕail;椛arr;椎Ā;gঔ⒋;檋ar;楢ॣ⒥\0⒪\0⒱\0\0\0\0\0⒵Ⓔ\0ⓆⓈⓍ\0⓹ute;䄺mptyv;榴raîࡌbda;䎻gƀ;dlࢎⓁⓃ;榑åࢎ;檅uo耻«䂫rЀ;bfhlpst࢙ⓞⓦⓩ⓫⓮⓱⓵Ā;f࢝ⓣs;椟s;椝ë≒p;憫l;椹im;楳l;憢ƀ;ae⓿─┄檫il;椙Ā;s┉┊檭;쀀⪭︀ƀabr┕┙┝rr;椌rk;杲Āak┢┬cĀek┨┪;䁻;䁛Āes┱┳;榋lĀdu┹┻;榏;榍Ȁaeuy╆╋╖╘ron;䄾Ādi═╔il;䄼ìࢰâ┩;䐻Ȁcqrs╣╦╭╽a;椶uoĀ;rนᝆĀdu╲╷har;楧shar;楋h;憲ʀ;fgqs▋▌উ◳◿扤tʀahlrt▘▤▷◂◨rrowĀ;t࢙□aé⓶arpoonĀdu▯▴own»њp»०eftarrows;懇ightƀahs◍◖◞rrowĀ;sࣴࢧarpoonó྘quigarro÷⇰hreetimes;拋ƀ;qs▋ও◺lanôবʀ;cdgsব☊☍☝☨c;檨otĀ;o☔☕橿Ā;r☚☛檁;檃Ā;e☢☥쀀⋚︀s;檓ʀadegs☳☹☽♉♋pproøⓆot;拖qĀgq♃♅ôউgtò⒌ôছiíলƀilr♕࣡♚sht;楼;쀀𝔩Ā;Eজ♣;檑š♩♶rĀdu▲♮Ā;l॥♳;楪lk;斄cy;䑙ʀ;achtੈ⚈⚋⚑⚖rò◁orneòᴈard;楫ri;旺Āio⚟⚤dot;䅀ustĀ;a⚬⚭掰che»⚭ȀEaes⚻⚽⛉⛔;扨pĀ;p⛃⛄檉rox»⛄Ā;q⛎⛏檇Ā;q⛎⚻im;拦Ѐabnoptwz⛩⛴⛷✚✯❁❇❐Ānr⛮⛱g;柬r;懽rëࣁgƀlmr⛿✍✔eftĀar০✇ightá৲apsto;柼ightá৽parrowĀlr✥✩efô⓭ight;憬ƀafl✶✹✽r;榅;쀀𝕝us;樭imes;樴š❋❏st;戗áፎƀ;ef❗❘᠀旊nge»❘arĀ;l❤❥䀨t;榓ʀachmt❳❶❼➅➇ròࢨorneòᶌarĀ;d྘➃;業;怎ri;抿̀achiqt➘➝ੀ➢➮➻quo;怹r;쀀𝓁mƀ;egল➪➬;檍;檏Ābu┪➳oĀ;rฟ➹;怚rok;䅂萀<;cdhilqrࠫ⟒☹⟜⟠⟥⟪⟰Āci⟗⟙;檦r;橹reå◲mes;拉arr;楶uest;橻ĀPi⟵⟹ar;榖ƀ;ef⠀भ᠛旃rĀdu⠇⠍shar;楊har;楦Āen⠗⠡rtneqq;쀀≨︀Å⠞܀Dacdefhilnopsu⡀⡅⢂⢎⢓⢠⢥⢨⣚⣢⣤ઃ⣳⤂Dot;戺Ȁclpr⡎⡒⡣⡽r耻¯䂯Āet⡗⡙;時Ā;e⡞⡟朠se»⡟Ā;sျ⡨toȀ;dluျ⡳⡷⡻owîҌefôएðᏑker;斮Āoy⢇⢌mma;権;䐼ash;怔asuredangle»ᘦr;쀀𝔪o;愧ƀcdn⢯⢴⣉ro耻µ䂵Ȁ;acdᑤ⢽⣀⣄sôᚧir;櫰ot肻·Ƶusƀ;bd⣒ᤃ⣓戒Ā;uᴼ⣘;横ţ⣞⣡p;櫛ò−ðઁĀdp⣩⣮els;抧f;쀀𝕞Āct⣸⣽r;쀀𝓂pos»ᖝƀ;lm⤉⤊⤍䎼timap;抸ఀGLRVabcdefghijlmoprstuvw⥂⥓⥾⦉⦘⧚⧩⨕⨚⩘⩝⪃⪕⪤⪨⬄⬇⭄⭿⮮ⰴⱧⱼ⳩Āgt⥇⥋;쀀⋙̸Ā;v⥐௏쀀≫⃒ƀelt⥚⥲⥶ftĀar⥡⥧rrow;懍ightarrow;懎;쀀⋘̸Ā;v⥻ే쀀≪⃒ightarrow;懏ĀDd⦎⦓ash;抯ash;抮ʀbcnpt⦣⦧⦬⦱⧌la»˞ute;䅄g;쀀∠⃒ʀ;Eiop඄⦼⧀⧅⧈;쀀⩰̸d;쀀≋̸s;䅉roø඄urĀ;a⧓⧔普lĀ;s⧓ସǳ⧟\0⧣p肻\xA0ଷmpĀ;e௹ఀʀaeouy⧴⧾⨃⨐⨓ǰ⧹\0⧻;橃on;䅈dil;䅆ngĀ;dൾ⨊ot;쀀⩭̸p;橂;䐽ash;怓΀;Aadqsxஒ⨩⨭⨻⩁⩅⩐rr;懗rĀhr⨳⨶k;椤Ā;oᏲᏰot;쀀≐̸uiöୣĀei⩊⩎ar;椨í஘istĀ;s஠டr;쀀𝔫ȀEest௅⩦⩹⩼ƀ;qs஼⩭௡ƀ;qs஼௅⩴lanô௢ií௪Ā;rஶ⪁»ஷƀAap⪊⪍⪑rò⥱rr;憮ar;櫲ƀ;svྍ⪜ྌĀ;d⪡⪢拼;拺cy;䑚΀AEadest⪷⪺⪾⫂⫅⫶⫹rò⥦;쀀≦̸rr;憚r;急Ȁ;fqs఻⫎⫣⫯tĀar⫔⫙rro÷⫁ightarro÷⪐ƀ;qs఻⪺⫪lanôౕĀ;sౕ⫴»శiíౝĀ;rవ⫾iĀ;eచథiäඐĀpt⬌⬑f;쀀𝕟膀¬;in⬙⬚⬶䂬nȀ;Edvஉ⬤⬨⬮;쀀⋹̸ot;쀀⋵̸ǡஉ⬳⬵;拷;拶iĀ;vಸ⬼ǡಸ⭁⭃;拾;拽ƀaor⭋⭣⭩rȀ;ast୻⭕⭚⭟lleì୻l;쀀⫽⃥;쀀∂̸lint;樔ƀ;ceಒ⭰⭳uåಥĀ;cಘ⭸Ā;eಒ⭽ñಘȀAait⮈⮋⮝⮧rò⦈rrƀ;cw⮔⮕⮙憛;쀀⤳̸;쀀↝̸ghtarrow»⮕riĀ;eೋೖ΀chimpqu⮽⯍⯙⬄୸⯤⯯Ȁ;cerല⯆ഷ⯉uå൅;쀀𝓃ortɭ⬅\0\0⯖ará⭖mĀ;e൮⯟Ā;q൴൳suĀbp⯫⯭å೸åഋƀbcp⯶ⰑⰙȀ;Ees⯿ⰀഢⰄ抄;쀀⫅̸etĀ;eഛⰋqĀ;qണⰀcĀ;eലⰗñസȀ;EesⰢⰣൟⰧ抅;쀀⫆̸etĀ;e൘ⰮqĀ;qൠⰣȀgilrⰽⰿⱅⱇìௗlde耻ñ䃱çృiangleĀlrⱒⱜeftĀ;eచⱚñదightĀ;eೋⱥñ೗Ā;mⱬⱭ䎽ƀ;esⱴⱵⱹ䀣ro;愖p;怇ҀDHadgilrsⲏⲔⲙⲞⲣⲰⲶⳓⳣash;抭arr;椄p;쀀≍⃒ash;抬ĀetⲨⲬ;쀀≥⃒;쀀>⃒nfin;槞ƀAetⲽⳁⳅrr;椂;쀀≤⃒Ā;rⳊⳍ쀀<⃒ie;쀀⊴⃒ĀAtⳘⳜrr;椃rie;쀀⊵⃒im;쀀∼⃒ƀAan⳰⳴ⴂrr;懖rĀhr⳺⳽k;椣Ā;oᏧᏥear;椧ቓ᪕\0\0\0\0\0\0\0\0\0\0\0\0\0ⴭ\0ⴸⵈⵠⵥ⵲ⶄᬇ\0\0ⶍⶫ\0ⷈⷎ\0ⷜ⸙⸫⸾⹃Ācsⴱ᪗ute耻ó䃳ĀiyⴼⵅrĀ;c᪞ⵂ耻ô䃴;䐾ʀabios᪠ⵒⵗǈⵚlac;䅑v;樸old;榼lig;䅓Ācr⵩⵭ir;榿;쀀𝔬ͯ⵹\0\0⵼\0ⶂn;䋛ave耻ò䃲;槁Ābmⶈ෴ar;榵Ȁacitⶕ⶘ⶥⶨrò᪀Āir⶝ⶠr;榾oss;榻nå๒;槀ƀaeiⶱⶵⶹcr;䅍ga;䏉ƀcdnⷀⷅǍron;䎿;榶pf;쀀𝕠ƀaelⷔ⷗ǒr;榷rp;榹΀;adiosvⷪⷫⷮ⸈⸍⸐⸖戨rò᪆Ȁ;efmⷷⷸ⸂⸅橝rĀ;oⷾⷿ愴f»ⷿ耻ª䂪耻º䂺gof;抶r;橖lope;橗;橛ƀclo⸟⸡⸧ò⸁ash耻ø䃸l;折iŬⸯ⸴de耻õ䃵esĀ;aǛ⸺s;樶ml耻ö䃶bar;挽ૡ⹞\0⹽\0⺀⺝\0⺢⺹\0\0⻋ຜ\0⼓\0\0⼫⾼\0⿈rȀ;astЃ⹧⹲຅脀¶;l⹭⹮䂶leìЃɩ⹸\0\0⹻m;櫳;櫽y;䐿rʀcimpt⺋⺏⺓ᡥ⺗nt;䀥od;䀮il;怰enk;怱r;쀀𝔭ƀimo⺨⺰⺴Ā;v⺭⺮䏆;䏕maô੶ne;明ƀ;tv⺿⻀⻈䏀chfork»´;䏖Āau⻏⻟nĀck⻕⻝kĀ;h⇴⻛;愎ö⇴sҀ;abcdemst⻳⻴ᤈ⻹⻽⼄⼆⼊⼎䀫cir;樣ir;樢Āouᵀ⼂;樥;橲n肻±ຝim;樦wo;樧ƀipu⼙⼠⼥ntint;樕f;쀀𝕡nd耻£䂣Ԁ;Eaceinosu່⼿⽁⽄⽇⾁⾉⾒⽾⾶;檳p;檷uå໙Ā;c໎⽌̀;acens່⽙⽟⽦⽨⽾pproø⽃urlyeñ໙ñ໎ƀaes⽯⽶⽺pprox;檹qq;檵im;拨iíໟmeĀ;s⾈ຮ怲ƀEas⽸⾐⽺ð⽵ƀdfp໬⾙⾯ƀals⾠⾥⾪lar;挮ine;挒urf;挓Ā;t໻⾴ï໻rel;抰Āci⿀⿅r;쀀𝓅;䏈ncsp;怈̀fiopsu⿚⋢⿟⿥⿫⿱r;쀀𝔮pf;쀀𝕢rime;恗cr;쀀𝓆ƀaeo⿸〉〓tĀei⿾々rnionóڰnt;樖stĀ;e【】䀿ñἙô༔઀ABHabcdefhilmnoprstux぀けさすムㄎㄫㅇㅢㅲㆎ㈆㈕㈤㈩㉘㉮㉲㊐㊰㊷ƀartぇおがròႳòϝail;検aròᱥar;楤΀cdenqrtとふへみわゔヌĀeuねぱ;쀀∽̱te;䅕iãᅮmptyv;榳gȀ;del࿑らるろ;榒;榥å࿑uo耻»䂻rր;abcfhlpstw࿜ガクシスゼゾダッデナp;極Ā;f࿠ゴs;椠;椳s;椞ë≝ð✮l;楅im;楴l;憣;憝Āaiパフil;椚oĀ;nホボ戶aló༞ƀabrョリヮrò៥rk;杳ĀakンヽcĀekヹ・;䁽;䁝Āes㄂㄄;榌lĀduㄊㄌ;榎;榐Ȁaeuyㄗㄜㄧㄩron;䅙Ādiㄡㄥil;䅗ì࿲âヺ;䑀Ȁclqsㄴㄷㄽㅄa;椷dhar;楩uoĀ;rȎȍh;憳ƀacgㅎㅟངlȀ;ipsླྀㅘㅛႜnåႻarôྩt;断ƀilrㅩဣㅮsht;楽;쀀𝔯ĀaoㅷㆆrĀduㅽㅿ»ѻĀ;l႑ㆄ;楬Ā;vㆋㆌ䏁;䏱ƀgns㆕ㇹㇼht̀ahlrstㆤㆰ㇂㇘㇤㇮rrowĀ;t࿜ㆭaéトarpoonĀduㆻㆿowîㅾp»႒eftĀah㇊㇐rrowó࿪arpoonóՑightarrows;應quigarro÷ニhreetimes;拌g;䋚ingdotseñἲƀahm㈍㈐㈓rò࿪aòՑ;怏oustĀ;a㈞㈟掱che»㈟mid;櫮Ȁabpt㈲㈽㉀㉒Ānr㈷㈺g;柭r;懾rëဃƀafl㉇㉊㉎r;榆;쀀𝕣us;樮imes;樵Āap㉝㉧rĀ;g㉣㉤䀩t;榔olint;樒arò㇣Ȁachq㉻㊀Ⴜ㊅quo;怺r;쀀𝓇Ābu・㊊oĀ;rȔȓƀhir㊗㊛㊠reåㇸmes;拊iȀ;efl㊪ၙᠡ㊫方tri;槎luhar;楨;愞ൡ㋕㋛㋟㌬㌸㍱\0㍺㎤\0\0㏬㏰\0㐨㑈㑚㒭㒱㓊㓱\0㘖\0\0㘳cute;䅛quï➺Ԁ;Eaceinpsyᇭ㋳㋵㋿㌂㌋㌏㌟㌦㌩;檴ǰ㋺\0㋼;檸on;䅡uåᇾĀ;dᇳ㌇il;䅟rc;䅝ƀEas㌖㌘㌛;檶p;檺im;择olint;樓iíሄ;䑁otƀ;be㌴ᵇ㌵担;橦΀Aacmstx㍆㍊㍗㍛㍞㍣㍭rr;懘rĀhr㍐㍒ë∨Ā;oਸ਼਴t耻§䂧i;䀻war;椩mĀin㍩ðnuóñt;朶rĀ;o㍶⁕쀀𝔰Ȁacoy㎂㎆㎑㎠rp;景Āhy㎋㎏cy;䑉;䑈rtɭ㎙\0\0㎜iäᑤaraì⹯耻­䂭Āgm㎨㎴maƀ;fv㎱㎲㎲䏃;䏂Ѐ;deglnprካ㏅㏉㏎㏖㏞㏡㏦ot;橪Ā;q኱ኰĀ;E㏓㏔檞;檠Ā;E㏛㏜檝;檟e;扆lus;樤arr;楲aròᄽȀaeit㏸㐈㐏㐗Āls㏽㐄lsetmé㍪hp;樳parsl;槤Ādlᑣ㐔e;挣Ā;e㐜㐝檪Ā;s㐢㐣檬;쀀⪬︀ƀflp㐮㐳㑂tcy;䑌Ā;b㐸㐹䀯Ā;a㐾㐿槄r;挿f;쀀𝕤aĀdr㑍ЂesĀ;u㑔㑕晠it»㑕ƀcsu㑠㑹㒟Āau㑥㑯pĀ;sᆈ㑫;쀀⊓︀pĀ;sᆴ㑵;쀀⊔︀uĀbp㑿㒏ƀ;esᆗᆜ㒆etĀ;eᆗ㒍ñᆝƀ;esᆨᆭ㒖etĀ;eᆨ㒝ñᆮƀ;afᅻ㒦ְrť㒫ֱ»ᅼaròᅈȀcemt㒹㒾㓂㓅r;쀀𝓈tmîñiì㐕aræᆾĀar㓎㓕rĀ;f㓔ឿ昆Āan㓚㓭ightĀep㓣㓪psiloîỠhé⺯s»⡒ʀbcmnp㓻㕞ሉ㖋㖎Ҁ;Edemnprs㔎㔏㔑㔕㔞㔣㔬㔱㔶抂;櫅ot;檽Ā;dᇚ㔚ot;櫃ult;櫁ĀEe㔨㔪;櫋;把lus;檿arr;楹ƀeiu㔽㕒㕕tƀ;en㔎㕅㕋qĀ;qᇚ㔏eqĀ;q㔫㔨m;櫇Ābp㕚㕜;櫕;櫓c̀;acensᇭ㕬㕲㕹㕻㌦pproø㋺urlyeñᇾñᇳƀaes㖂㖈㌛pproø㌚qñ㌗g;晪ڀ123;Edehlmnps㖩㖬㖯ሜ㖲㖴㗀㗉㗕㗚㗟㗨㗭耻¹䂹耻²䂲耻³䂳;櫆Āos㖹㖼t;檾ub;櫘Ā;dሢ㗅ot;櫄sĀou㗏㗒l;柉b;櫗arr;楻ult;櫂ĀEe㗤㗦;櫌;抋lus;櫀ƀeiu㗴㘉㘌tƀ;enሜ㗼㘂qĀ;qሢ㖲eqĀ;q㗧㗤m;櫈Ābp㘑㘓;櫔;櫖ƀAan㘜㘠㘭rr;懙rĀhr㘦㘨ë∮Ā;oਫ਩war;椪lig耻ß䃟௡㙑㙝㙠ዎ㙳㙹\0㙾㛂\0\0\0\0\0㛛㜃\0㜉㝬\0\0\0㞇ɲ㙖\0\0㙛get;挖;䏄rë๟ƀaey㙦㙫㙰ron;䅥dil;䅣;䑂lrec;挕r;쀀𝔱Ȁeiko㚆㚝㚵㚼ǲ㚋\0㚑eĀ4fኄኁaƀ;sv㚘㚙㚛䎸ym;䏑Ācn㚢㚲kĀas㚨㚮pproø዁im»ኬsðኞĀas㚺㚮ð዁rn耻þ䃾Ǭ̟㛆⋧es膀×;bd㛏㛐㛘䃗Ā;aᤏ㛕r;樱;樰ƀeps㛡㛣㜀á⩍Ȁ;bcf҆㛬㛰㛴ot;挶ir;櫱Ā;o㛹㛼쀀𝕥rk;櫚á㍢rime;怴ƀaip㜏㜒㝤dåቈ΀adempst㜡㝍㝀㝑㝗㝜㝟ngleʀ;dlqr㜰㜱㜶㝀㝂斵own»ᶻeftĀ;e⠀㜾ñम;扜ightĀ;e㊪㝋ñၚot;旬inus;樺lus;樹b;槍ime;樻ezium;揢ƀcht㝲㝽㞁Āry㝷㝻;쀀𝓉;䑆cy;䑛rok;䅧Āio㞋㞎xô᝷headĀlr㞗㞠eftarro÷ࡏightarrow»ཝऀAHabcdfghlmoprstuw㟐㟓㟗㟤㟰㟼㠎㠜㠣㠴㡑㡝㡫㢩㣌㣒㣪㣶ròϭar;楣Ācr㟜㟢ute耻ú䃺òᅐrǣ㟪\0㟭y;䑞ve;䅭Āiy㟵㟺rc耻û䃻;䑃ƀabh㠃㠆㠋ròᎭlac;䅱aòᏃĀir㠓㠘sht;楾;쀀𝔲rave耻ù䃹š㠧㠱rĀlr㠬㠮»ॗ»ႃlk;斀Āct㠹㡍ɯ㠿\0\0㡊rnĀ;e㡅㡆挜r»㡆op;挏ri;旸Āal㡖㡚cr;䅫肻¨͉Āgp㡢㡦on;䅳f;쀀𝕦̀adhlsuᅋ㡸㡽፲㢑㢠ownáᎳarpoonĀlr㢈㢌efô㠭ighô㠯iƀ;hl㢙㢚㢜䏅»ᏺon»㢚parrows;懈ƀcit㢰㣄㣈ɯ㢶\0\0㣁rnĀ;e㢼㢽挝r»㢽op;挎ng;䅯ri;旹cr;쀀𝓊ƀdir㣙㣝㣢ot;拰lde;䅩iĀ;f㜰㣨»᠓Āam㣯㣲rò㢨l耻ü䃼angle;榧ހABDacdeflnoprsz㤜㤟㤩㤭㦵㦸㦽㧟㧤㧨㧳㧹㧽㨁㨠ròϷarĀ;v㤦㤧櫨;櫩asèϡĀnr㤲㤷grt;榜΀eknprst㓣㥆㥋㥒㥝㥤㦖appá␕othinçẖƀhir㓫⻈㥙opô⾵Ā;hᎷ㥢ïㆍĀiu㥩㥭gmá㎳Ābp㥲㦄setneqĀ;q㥽㦀쀀⊊︀;쀀⫋︀setneqĀ;q㦏㦒쀀⊋︀;쀀⫌︀Āhr㦛㦟etá㚜iangleĀlr㦪㦯eft»थight»ၑy;䐲ash»ံƀelr㧄㧒㧗ƀ;beⷪ㧋㧏ar;抻q;扚lip;拮Ābt㧜ᑨaòᑩr;쀀𝔳tré㦮suĀbp㧯㧱»ജ»൙pf;쀀𝕧roð໻tré㦴Ācu㨆㨋r;쀀𝓋Ābp㨐㨘nĀEe㦀㨖»㥾nĀEe㦒㨞»㦐igzag;榚΀cefoprs㨶㨻㩖㩛㩔㩡㩪irc;䅵Ādi㩀㩑Ābg㩅㩉ar;機eĀ;qᗺ㩏;扙erp;愘r;쀀𝔴pf;쀀𝕨Ā;eᑹ㩦atèᑹcr;쀀𝓌ૣណ㪇\0㪋\0㪐㪛\0\0㪝㪨㪫㪯\0\0㫃㫎\0㫘ៜ៟tré៑r;쀀𝔵ĀAa㪔㪗ròσrò৶;䎾ĀAa㪡㪤ròθrò৫að✓is;拻ƀdptឤ㪵㪾Āfl㪺ឩ;쀀𝕩imåឲĀAa㫇㫊ròώròਁĀcq㫒ីr;쀀𝓍Āpt៖㫜ré។Ѐacefiosu㫰㫽㬈㬌㬑㬕㬛㬡cĀuy㫶㫻te耻ý䃽;䑏Āiy㬂㬆rc;䅷;䑋n耻¥䂥r;쀀𝔶cy;䑗pf;쀀𝕪cr;쀀𝓎Ācm㬦㬩y;䑎l耻ÿ䃿Ԁacdefhiosw㭂㭈㭔㭘㭤㭩㭭㭴㭺㮀cute;䅺Āay㭍㭒ron;䅾;䐷ot;䅼Āet㭝㭡træᕟa;䎶r;쀀𝔷cy;䐶grarr;懝pf;쀀𝕫cr;쀀𝓏Ājn㮅㮇;怍j;怌".split("").map((c) => c.charCodeAt(0)));
 }));
 //#endregion
 //#region ../../node_modules/entities/dist/commonjs/generated/decode-data-xml.js
 var require_decode_data_xml$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.xmlDecodeTree = void 0;
-	exports.xmlDecodeTree = new Uint16Array(/* @__PURE__ */ "Ȁaglq	\x1Bɭ\0\0p;䀦os;䀧t;䀾t;䀼uot;䀢".split("").map((c) => c.charCodeAt(0)));
+	exports.xmlDecodeTree = new Uint16Array(/* #__PURE__ */ "Ȁaglq	\x1Bɭ\0\0p;䀦os;䀧t;䀾t;䀼uot;䀢".split("").map((c) => c.charCodeAt(0)));
 }));
 //#endregion
 //#region ../../node_modules/entities/dist/commonjs/decode-codepoint.js
@@ -131227,8 +131283,8 @@ var require_decode$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		}
 		return -1;
 	}
-	const htmlDecoder = /* @__PURE__ */ getDecoder(decode_data_html_js_1.htmlDecodeTree);
-	const xmlDecoder = /* @__PURE__ */ getDecoder(decode_data_xml_js_1.xmlDecodeTree);
+	const htmlDecoder = /* #__PURE__ */ getDecoder(decode_data_html_js_1.htmlDecodeTree);
+	const xmlDecoder = /* #__PURE__ */ getDecoder(decode_data_xml_js_1.xmlDecodeTree);
 	/**
 	* Decodes an HTML string.
 	*
@@ -137474,7 +137530,7 @@ var require_escape = /* @__PURE__ */ __commonJSMin(((exports) => {
 	*
 	* @param data String to escape.
 	*/
-	exports.escapeAttribute = /* @__PURE__ */ getEscaper(/["&\u00A0]/g, new Map([
+	exports.escapeAttribute = /* #__PURE__ */ getEscaper(/["&\u00A0]/g, new Map([
 		[34, "&quot;"],
 		[38, "&amp;"],
 		[160, "&nbsp;"]
@@ -137935,7 +137991,7 @@ var require_parser$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/w3c-xmlserializer/lib/constants.js
-var require_constants$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+var require_constants$4 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports.NAMESPACES = {
 		HTML: "http://www.w3.org/1999/xhtml",
 		XML: "http://www.w3.org/XML/1998/namespace",
@@ -137981,7 +138037,7 @@ var require_constants$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#region ../../node_modules/w3c-xmlserializer/lib/attributes.js
 var require_attributes = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	const xnv = require_xml_name_validator();
-	const { NAMESPACES } = require_constants$3();
+	const { NAMESPACES } = require_constants$4();
 	function generatePrefix(map, newNamespace, prefixIndex) {
 		const generatedPrefix = `ns${prefixIndex}`;
 		map[newNamespace] = [generatedPrefix];
@@ -138035,7 +138091,7 @@ var require_attributes = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 var require_serialize = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	const xnv = require_xml_name_validator();
 	const attributeUtils = require_attributes();
-	const { NAMESPACES, VOID_ELEMENTS, NODE_TYPES } = require_constants$3();
+	const { NAMESPACES, VOID_ELEMENTS, NODE_TYPES } = require_constants$4();
 	const XML_CHAR = /^(\x09|\x0A|\x0D|[\x20-\uD7FF]|[\uE000-\uFFFD]|[\u{10000}-\u{10FFFF}])*$/u;
 	const PUBID_CHAR = /^(\x20|\x0D|\x0A|[a-zA-Z0-9]|[-'()+,./:=?;!*#@$_%])*$/u;
 	function asciiCaseInsensitiveMatch(a, b) {
@@ -187290,8 +187346,8 @@ var require_parser$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#endregion
 //#region ../../node_modules/jsdom/lib/jsdom/living/helpers/agent-factory.js
 var require_agent_factory = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const http$3 = __require("http");
-	const https$2 = __require("https");
+	const http$5 = __require("http");
+	const https$3 = __require("https");
 	const { HttpProxyAgent } = require_dist$7();
 	const { HttpsProxyAgent } = require_dist$8();
 	module.exports = function agentFactory(proxy, rejectUnauthorized) {
@@ -187304,18 +187360,18 @@ var require_agent_factory = /* @__PURE__ */ __commonJSMin(((exports, module) => 
 			http: new HttpProxyAgent(proxy, agentOpts)
 		};
 		return {
-			http: new http$3.Agent(agentOpts),
-			https: new https$2.Agent(agentOpts)
+			http: new http$5.Agent(agentOpts),
+			https: new https$3.Agent(agentOpts)
 		};
 	};
 }));
 //#endregion
 //#region ../../node_modules/jsdom/lib/jsdom/living/helpers/http-request.js
 var require_http_request = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const http$2 = __require("http");
-	const https$1 = __require("https");
-	const { Writable: Writable$1 } = __require("stream");
-	const zlib$6 = __require("zlib");
+	const http$4 = __require("http");
+	const https$2 = __require("https");
+	const { Writable: Writable$2 } = __require("stream");
+	const zlib$7 = __require("zlib");
 	const ver = process.version.replace("v", "").split(".");
 	const majorNodeVersion = Number.parseInt(ver[0]);
 	function abortRequest(clientRequest) {
@@ -187323,7 +187379,7 @@ var require_http_request = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		clientRequest.removeAllListeners();
 		clientRequest.on("error", () => {});
 	}
-	module.exports = class Request extends Writable$1 {
+	module.exports = class Request extends Writable$2 {
 		constructor(url, clientOptions, requestOptions) {
 			super();
 			Object.assign(this, clientOptions);
@@ -187394,7 +187450,7 @@ var require_http_request = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 				port: urlOptions.port,
 				path: urlOptions.pathname + urlOptions.search
 			};
-			const { request } = scheme === "https:" ? https$1 : http$2;
+			const { request } = scheme === "https:" ? https$2 : http$4;
 			this._currentRequest = request(requestOptions, (response) => {
 				this._processResponse(response);
 			});
@@ -187478,15 +187534,15 @@ var require_http_request = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 				const acceptEncoding = this.headers["Accept-Encoding"];
 				if (typeof acceptEncoding === "string" && (acceptEncoding.includes("gzip") || acceptEncoding.includes("deflate")) && this._requestOptions.method !== "HEAD" && statusCode >= 200 && statusCode !== 204 && statusCode !== 304) {
 					const zlibOptions = {
-						flush: (zlib$6.constants ?? zlib$6).Z_SYNC_FLUSH,
-						finishFlush: (zlib$6.constants ?? zlib$6).Z_SYNC_FLUSH
+						flush: (zlib$7.constants ?? zlib$7).Z_SYNC_FLUSH,
+						finishFlush: (zlib$7.constants ?? zlib$7).Z_SYNC_FLUSH
 					};
 					const contentEncoding = (response.headers["content-encoding"] || "identity").trim().toLowerCase();
 					if (contentEncoding === "gzip") {
-						pipeline = zlib$6.createGunzip(zlibOptions);
+						pipeline = zlib$7.createGunzip(zlibOptions);
 						response.pipe(pipeline);
 					} else if (contentEncoding === "deflate") {
-						pipeline = zlib$6.createInflate(zlibOptions);
+						pipeline = zlib$7.createInflate(zlibOptions);
 						response.pipe(pipeline);
 					}
 				}
@@ -187517,7 +187573,7 @@ var require_http_request = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#region ../../node_modules/jsdom/lib/jsdom/living/xhr/xhr-utils.js
 var require_xhr_utils = /* @__PURE__ */ __commonJSMin(((exports) => {
 	const fs$4 = __require("fs");
-	const { EventEmitter: EventEmitter$4 } = __require("events");
+	const { EventEmitter: EventEmitter$6 } = __require("events");
 	const { URL } = require_whatwg_url();
 	const parseDataURL = require_parser$1();
 	const DOMException = require_DOMException();
@@ -187657,12 +187713,12 @@ var require_xhr_utils = /* @__PURE__ */ __commonJSMin(((exports) => {
 		const ucMethod = flag.method.toUpperCase();
 		const { requestManager } = flag;
 		if (urlObj.protocol === "file:") {
-			const response = new EventEmitter$4();
+			const response = new EventEmitter$6();
 			response.statusCode = 200;
 			response.rawHeaders = [];
 			response.headers = {};
 			const filePath = urlObj.pathname.replace(/^file:\/\//, "").replace(/^\/([a-z]):\//i, "$1:/").replace(/%20/g, " ");
-			const client = new EventEmitter$4();
+			const client = new EventEmitter$6();
 			const readableStream = fs$4.createReadStream(filePath, { encoding: null });
 			readableStream.on("data", (chunk) => {
 				response.emit("data", chunk);
@@ -187694,8 +187750,8 @@ var require_xhr_utils = /* @__PURE__ */ __commonJSMin(((exports) => {
 			return client;
 		}
 		if (urlObj.protocol === "data:") {
-			const response = new EventEmitter$4();
-			const client = new EventEmitter$4();
+			const response = new EventEmitter$6();
+			const client = new EventEmitter$6();
 			let buffer;
 			try {
 				const parsed = parseDataURL(uri);
@@ -187757,7 +187813,7 @@ var require_xhr_utils = /* @__PURE__ */ __commonJSMin(((exports) => {
 				if (hasBody) requestClient.write(body);
 				return requestClient;
 			} catch (e) {
-				const eventEmitterclient = new EventEmitter$4();
+				const eventEmitterclient = new EventEmitter$6();
 				process.nextTick(() => eventEmitterclient.emit("error", e));
 				eventEmitterclient.end = () => {};
 				eventEmitterclient.abort = () => {};
@@ -187767,7 +187823,7 @@ var require_xhr_utils = /* @__PURE__ */ __commonJSMin(((exports) => {
 		let client;
 		const nonSimpleHeaders = Object.keys(flag.requestHeaders).filter((header) => !simpleHeaders.has(header.toLowerCase()));
 		if (crossOrigin && (!simpleMethods.has(ucMethod) || nonSimpleHeaders.length > 0 || properties.uploadListener)) {
-			client = new EventEmitter$4();
+			client = new EventEmitter$6();
 			const preflightRequestHeaders = {};
 			for (const header in requestHeaders) {
 				const lcHeader = header.toLowerCase();
@@ -189072,7 +189128,7 @@ var require_BinaryType = /* @__PURE__ */ __commonJSMin(((exports) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/constants.js
-var require_constants$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+var require_constants$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	const BINARY_TYPES = [
 		"nodebuffer",
 		"arraybuffer",
@@ -189095,8 +189151,8 @@ var require_constants$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/buffer-util.js
-var require_buffer_util = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const { EMPTY_BUFFER } = require_constants$2();
+var require_buffer_util$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { EMPTY_BUFFER } = require_constants$3();
 	const FastBuffer = Buffer[Symbol.species];
 	/**
 	* Merges an array of buffers into a new buffer.
@@ -189195,7 +189251,7 @@ var require_buffer_util = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/limiter.js
-var require_limiter = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+var require_limiter$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	const kDone = Symbol("kDone");
 	const kRun = Symbol("kRun");
 	/**
@@ -189246,11 +189302,11 @@ var require_limiter = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/permessage-deflate.js
-var require_permessage_deflate = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const zlib$5 = __require("zlib");
-	const bufferUtil = require_buffer_util();
-	const Limiter = require_limiter();
-	const { kStatusCode } = require_constants$2();
+var require_permessage_deflate$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const zlib$6 = __require("zlib");
+	const bufferUtil = require_buffer_util$1();
+	const Limiter = require_limiter$1();
+	const { kStatusCode } = require_constants$3();
 	const FastBuffer = Buffer[Symbol.species];
 	const TRAILER = Buffer.from([
 		0,
@@ -189463,8 +189519,8 @@ var require_permessage_deflate = /* @__PURE__ */ __commonJSMin(((exports, module
 			const endpoint = this._isServer ? "client" : "server";
 			if (!this._inflate) {
 				const key = `${endpoint}_max_window_bits`;
-				const windowBits = typeof this.params[key] !== "number" ? zlib$5.Z_DEFAULT_WINDOWBITS : this.params[key];
-				this._inflate = zlib$5.createInflateRaw({
+				const windowBits = typeof this.params[key] !== "number" ? zlib$6.Z_DEFAULT_WINDOWBITS : this.params[key];
+				this._inflate = zlib$6.createInflateRaw({
 					...this._options.zlibInflateOptions,
 					windowBits
 				});
@@ -189509,8 +189565,8 @@ var require_permessage_deflate = /* @__PURE__ */ __commonJSMin(((exports, module
 			const endpoint = this._isServer ? "server" : "client";
 			if (!this._deflate) {
 				const key = `${endpoint}_max_window_bits`;
-				const windowBits = typeof this.params[key] !== "number" ? zlib$5.Z_DEFAULT_WINDOWBITS : this.params[key];
-				this._deflate = zlib$5.createDeflateRaw({
+				const windowBits = typeof this.params[key] !== "number" ? zlib$6.Z_DEFAULT_WINDOWBITS : this.params[key];
+				this._deflate = zlib$6.createDeflateRaw({
 					...this._options.zlibDeflateOptions,
 					windowBits
 				});
@@ -189520,7 +189576,7 @@ var require_permessage_deflate = /* @__PURE__ */ __commonJSMin(((exports, module
 			}
 			this._deflate[kCallback] = callback;
 			this._deflate.write(data);
-			this._deflate.flush(zlib$5.Z_SYNC_FLUSH, () => {
+			this._deflate.flush(zlib$6.Z_SYNC_FLUSH, () => {
 				if (!this._deflate) return;
 				let data = bufferUtil.concat(this._deflate[kBuffers], this._deflate[kTotalLength]);
 				if (fin) data = new FastBuffer(data.buffer, data.byteOffset, data.length - 4);
@@ -189579,9 +189635,9 @@ var require_permessage_deflate = /* @__PURE__ */ __commonJSMin(((exports, module
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/validation.js
-var require_validation = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const { isUtf8 } = __require("buffer");
-	const { hasBlob } = require_constants$2();
+var require_validation$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { isUtf8: isUtf8$1 } = __require("buffer");
+	const { hasBlob } = require_constants$3();
 	const tokenChars = [
 		0,
 		0,
@@ -189763,8 +189819,8 @@ var require_validation = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		isValidUTF8: _isValidUTF8,
 		tokenChars
 	};
-	if (isUtf8) module.exports.isValidUTF8 = function(buf) {
-		return buf.length < 24 ? _isValidUTF8(buf) : isUtf8(buf);
+	if (isUtf8$1) module.exports.isValidUTF8 = function(buf) {
+		return buf.length < 24 ? _isValidUTF8(buf) : isUtf8$1(buf);
 	};
 	else if (!process.env.WS_NO_UTF_8_VALIDATE) try {
 		const isValidUTF8 = __require("utf-8-validate");
@@ -189775,12 +189831,12 @@ var require_validation = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/receiver.js
-var require_receiver = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const { Writable } = __require("stream");
-	const PerMessageDeflate = require_permessage_deflate();
-	const { BINARY_TYPES, EMPTY_BUFFER, kStatusCode, kWebSocket } = require_constants$2();
-	const { concat, toArrayBuffer, unmask } = require_buffer_util();
-	const { isValidStatusCode, isValidUTF8 } = require_validation();
+var require_receiver$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { Writable: Writable$1 } = __require("stream");
+	const PerMessageDeflate = require_permessage_deflate$1();
+	const { BINARY_TYPES, EMPTY_BUFFER, kStatusCode, kWebSocket } = require_constants$3();
+	const { concat, toArrayBuffer, unmask } = require_buffer_util$1();
+	const { isValidStatusCode, isValidUTF8 } = require_validation$1();
 	const FastBuffer = Buffer[Symbol.species];
 	const GET_INFO = 0;
 	const GET_PAYLOAD_LENGTH_16 = 1;
@@ -189794,7 +189850,7 @@ var require_receiver = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	*
 	* @extends Writable
 	*/
-	var Receiver = class extends Writable {
+	var Receiver = class extends Writable$1 {
 		/**
 		* Creates a Receiver instance.
 		*
@@ -190222,14 +190278,14 @@ var require_receiver = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/sender.js
-var require_sender = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const { Duplex: Duplex$3 } = __require("stream");
-	const { randomFillSync } = __require("crypto");
+var require_sender$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { Duplex: Duplex$7 } = __require("stream");
+	const { randomFillSync: randomFillSync$1 } = __require("crypto");
 	const { types: { isUint8Array } } = __require("util");
-	const PerMessageDeflate = require_permessage_deflate();
-	const { EMPTY_BUFFER, kWebSocket, NOOP } = require_constants$2();
-	const { isBlob, isValidStatusCode } = require_validation();
-	const { mask: applyMask, toBuffer } = require_buffer_util();
+	const PerMessageDeflate = require_permessage_deflate$1();
+	const { EMPTY_BUFFER, kWebSocket, NOOP } = require_constants$3();
+	const { isBlob, isValidStatusCode } = require_validation$1();
+	const { mask: applyMask, toBuffer } = require_buffer_util$1();
 	const kByteLength = Symbol("kByteLength");
 	const maskBuffer = Buffer.alloc(4);
 	const RANDOM_POOL_SIZE = 8 * 1024;
@@ -190295,7 +190351,7 @@ var require_sender = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 					if (randomPoolPointer === RANDOM_POOL_SIZE) {
 						/* istanbul ignore else  */
 						if (randomPool === void 0) randomPool = Buffer.alloc(RANDOM_POOL_SIZE);
-						randomFillSync(randomPool, 0, RANDOM_POOL_SIZE);
+						randomFillSync$1(randomPool, 0, RANDOM_POOL_SIZE);
 						randomPoolPointer = 0;
 					}
 					mask[0] = randomPool[randomPoolPointer++];
@@ -190716,8 +190772,8 @@ var require_sender = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/event-target.js
-var require_event_target = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const { kForOnEventAttribute, kListener } = require_constants$2();
+var require_event_target$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { kForOnEventAttribute, kListener } = require_constants$3();
 	const kCode = Symbol("kCode");
 	const kData = Symbol("kData");
 	const kError = Symbol("kError");
@@ -190947,8 +191003,8 @@ var require_event_target = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/extension.js
-var require_extension = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const { tokenChars } = require_validation();
+var require_extension$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { tokenChars } = require_validation$1();
 	/**
 	* Adds an offer to the map of extension offers or a parameter to the map of
 	* parameters.
@@ -191090,23 +191146,23 @@ var require_extension = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/websocket.js
-var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const EventEmitter$3 = __require("events");
-	const https = __require("https");
-	const http$1 = __require("http");
-	const net = __require("net");
-	const tls = __require("tls");
-	const { randomBytes: randomBytes$1, createHash: createHash$1 } = __require("crypto");
-	const { Duplex: Duplex$2, Readable } = __require("stream");
-	const { URL: URL$2 } = __require("url");
-	const PerMessageDeflate = require_permessage_deflate();
-	const Receiver = require_receiver();
-	const Sender = require_sender();
-	const { isBlob } = require_validation();
-	const { BINARY_TYPES, CLOSE_TIMEOUT, EMPTY_BUFFER, GUID, kForOnEventAttribute, kListener, kStatusCode, kWebSocket, NOOP } = require_constants$2();
-	const { EventTarget: { addEventListener, removeEventListener } } = require_event_target();
-	const { format, parse } = require_extension();
-	const { toBuffer } = require_buffer_util();
+var require_websocket$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const EventEmitter$5 = __require("events");
+	const https$1 = __require("https");
+	const http$3 = __require("http");
+	const net$1 = __require("net");
+	const tls$1 = __require("tls");
+	const { randomBytes: randomBytes$2, createHash: createHash$3 } = __require("crypto");
+	const { Duplex: Duplex$6, Readable: Readable$1 } = __require("stream");
+	const { URL: URL$3 } = __require("url");
+	const PerMessageDeflate = require_permessage_deflate$1();
+	const Receiver = require_receiver$1();
+	const Sender = require_sender$1();
+	const { isBlob } = require_validation$1();
+	const { BINARY_TYPES, CLOSE_TIMEOUT, EMPTY_BUFFER, GUID, kForOnEventAttribute, kListener, kStatusCode, kWebSocket, NOOP } = require_constants$3();
+	const { EventTarget: { addEventListener, removeEventListener } } = require_event_target$1();
+	const { format, parse } = require_extension$1();
+	const { toBuffer } = require_buffer_util$1();
 	const kAborted = Symbol("kAborted");
 	const protocolVersions = [8, 13];
 	const readyStates = [
@@ -191121,7 +191177,7 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	*
 	* @extends EventEmitter
 	*/
-	var WebSocket = class WebSocket extends EventEmitter$3 {
+	var WebSocket = class WebSocket extends EventEmitter$5 {
 		/**
 		* Create a new `WebSocket`.
 		*
@@ -191627,9 +191683,9 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		websocket._closeTimeout = opts.closeTimeout;
 		if (!protocolVersions.includes(opts.protocolVersion)) throw new RangeError(`Unsupported protocol version: ${opts.protocolVersion} (supported versions: ${protocolVersions.join(", ")})`);
 		let parsedUrl;
-		if (address instanceof URL$2) parsedUrl = address;
+		if (address instanceof URL$3) parsedUrl = address;
 		else try {
-			parsedUrl = new URL$2(address);
+			parsedUrl = new URL$3(address);
 		} catch {
 			throw new SyntaxError(`Invalid URL: ${address}`);
 		}
@@ -191651,8 +191707,8 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 			}
 		}
 		const defaultPort = isSecure ? 443 : 80;
-		const key = randomBytes$1(16).toString("base64");
-		const request = isSecure ? https.request : http$1.request;
+		const key = randomBytes$2(16).toString("base64");
+		const request = isSecure ? https$1.request : http$3.request;
 		const protocolSet = /* @__PURE__ */ new Set();
 		let perMessageDeflate;
 		opts.createConnection = opts.createConnection || (isSecure ? tlsConnect : netConnect);
@@ -191735,7 +191791,7 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 				req.abort();
 				let addr;
 				try {
-					addr = new URL$2(location, address);
+					addr = new URL$3(location, address);
 				} catch (e) {
 					emitErrorAndClose(websocket, /* @__PURE__ */ new SyntaxError(`Invalid URL: ${location}`));
 					return;
@@ -191752,7 +191808,7 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 				abortHandshake(websocket, socket, "Invalid Upgrade header");
 				return;
 			}
-			const digest = createHash$1("sha1").update(key + GUID).digest("base64");
+			const digest = createHash$3("sha1").update(key + GUID).digest("base64");
 			if (res.headers["sec-websocket-accept"] !== digest) {
 				abortHandshake(websocket, socket, "Invalid Sec-WebSocket-Accept header");
 				return;
@@ -191826,7 +191882,7 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	*/
 	function netConnect(options) {
 		options.path = options.socketPath;
-		return net.connect(options);
+		return net$1.connect(options);
 	}
 	/**
 	* Create a `tls.TLSSocket` and initiate a connection.
@@ -191837,8 +191893,8 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	*/
 	function tlsConnect(options) {
 		options.path = void 0;
-		if (!options.servername && options.servername !== "") options.servername = net.isIP(options.host) ? "" : options.host;
-		return tls.connect(options);
+		if (!options.servername && options.servername !== "") options.servername = net$1.isIP(options.host) ? "" : options.host;
+		return tls$1.connect(options);
 	}
 	/**
 	* Abort the handshake and emit an error.
@@ -192065,9 +192121,9 @@ var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/stream.js
-var require_stream = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	require_websocket();
-	const { Duplex: Duplex$1 } = __require("stream");
+var require_stream$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	require_websocket$1();
+	const { Duplex: Duplex$5 } = __require("stream");
 	/**
 	* Emits the `'close'` event on a stream.
 	*
@@ -192106,7 +192162,7 @@ var require_stream = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	*/
 	function createWebSocketStream(ws, options) {
 		let terminateOnDestroy = true;
-		const duplex = new Duplex$1({
+		const duplex = new Duplex$5({
 			...options,
 			autoDestroy: false,
 			emitClose: false,
@@ -192181,8 +192237,8 @@ var require_stream = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/subprotocol.js
-var require_subprotocol = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const { tokenChars } = require_validation();
+var require_subprotocol$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { tokenChars } = require_validation$1();
 	/**
 	* Parses the `Sec-WebSocket-Protocol` header into a set of subprotocol names.
 	*
@@ -192220,16 +192276,16 @@ var require_subprotocol = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 }));
 //#endregion
 //#region ../../node_modules/ws/lib/websocket-server.js
-var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const EventEmitter$2 = __require("events");
-	const http = __require("http");
-	const { Duplex } = __require("stream");
-	const { createHash } = __require("crypto");
-	const extension = require_extension();
-	const PerMessageDeflate = require_permessage_deflate();
-	const subprotocol = require_subprotocol();
-	const WebSocket = require_websocket();
-	const { CLOSE_TIMEOUT, GUID, kWebSocket } = require_constants$2();
+var require_websocket_server$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const EventEmitter$4 = __require("events");
+	const http$2 = __require("http");
+	const { Duplex: Duplex$4 } = __require("stream");
+	const { createHash: createHash$2 } = __require("crypto");
+	const extension = require_extension$1();
+	const PerMessageDeflate = require_permessage_deflate$1();
+	const subprotocol = require_subprotocol$1();
+	const WebSocket = require_websocket$1();
+	const { CLOSE_TIMEOUT, GUID, kWebSocket } = require_constants$3();
 	const keyRegex = /^[+/0-9A-Za-z]{22}==$/;
 	const RUNNING = 0;
 	const CLOSING = 1;
@@ -192239,7 +192295,7 @@ var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) 
 	*
 	* @extends EventEmitter
 	*/
-	var WebSocketServer = class extends EventEmitter$2 {
+	var WebSocketServer = class extends EventEmitter$4 {
 		/**
 		* Create a `WebSocketServer` instance.
 		*
@@ -192297,8 +192353,8 @@ var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) 
 			};
 			if (options.port == null && !options.server && !options.noServer || options.port != null && (options.server || options.noServer) || options.server && options.noServer) throw new TypeError("One and only one of the \"port\", \"server\", or \"noServer\" options must be specified");
 			if (options.port != null) {
-				this._server = http.createServer((req, res) => {
-					const body = http.STATUS_CODES[426];
+				this._server = http$2.createServer((req, res) => {
+					const body = http$2.STATUS_CODES[426];
 					res.writeHead(426, {
 						"Content-Length": body.length,
 						"Content-Type": "text/plain"
@@ -192487,7 +192543,7 @@ var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) 
 				"HTTP/1.1 101 Switching Protocols",
 				"Upgrade: websocket",
 				"Connection: Upgrade",
-				`Sec-WebSocket-Accept: ${createHash("sha1").update(key + GUID).digest("base64")}`
+				`Sec-WebSocket-Accept: ${createHash$2("sha1").update(key + GUID).digest("base64")}`
 			];
 			const ws = new this.options.WebSocket(null, void 0, this.options);
 			if (protocols.size) {
@@ -192566,7 +192622,7 @@ var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) 
 	* @private
 	*/
 	function abortHandshake(socket, code, message, headers) {
-		message = message || http.STATUS_CODES[code];
+		message = message || http$2.STATUS_CODES[code];
 		headers = {
 			Connection: "close",
 			"Content-Type": "text/html",
@@ -192574,7 +192630,7 @@ var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) 
 			...headers
 		};
 		socket.once("finish", socket.destroy);
-		socket.end(`HTTP/1.1 ${code} ${http.STATUS_CODES[code]}\r\n` + Object.keys(headers).map((h) => `${h}: ${headers[h]}`).join("\r\n") + "\r\n\r\n" + message);
+		socket.end(`HTTP/1.1 ${code} ${http$2.STATUS_CODES[code]}\r\n` + Object.keys(headers).map((h) => `${h}: ${headers[h]}`).join("\r\n") + "\r\n\r\n" + message);
 	}
 	/**
 	* Emit a `'wsClientError'` event on a `WebSocketServer` if there is at least
@@ -192599,14 +192655,14 @@ var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) 
 //#endregion
 //#region ../../node_modules/ws/index.js
 var require_ws = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	const createWebSocketStream = require_stream();
-	const extension = require_extension();
-	const PerMessageDeflate = require_permessage_deflate();
-	const Receiver = require_receiver();
-	const Sender = require_sender();
-	const subprotocol = require_subprotocol();
-	const WebSocket = require_websocket();
-	const WebSocketServer = require_websocket_server();
+	const createWebSocketStream = require_stream$1();
+	const extension = require_extension$1();
+	const PerMessageDeflate = require_permessage_deflate$1();
+	const Receiver = require_receiver$1();
+	const Sender = require_sender$1();
+	const subprotocol = require_subprotocol$1();
+	const WebSocket = require_websocket$1();
+	const WebSocketServer = require_websocket_server$1();
 	WebSocket.createWebSocketStream = createWebSocketStream;
 	WebSocket.extension = extension;
 	WebSocket.PerMessageDeflate = PerMessageDeflate;
@@ -198721,7 +198777,7 @@ var require_regex = /* @__PURE__ */ __commonJSMin(((exports) => {
 	exports.NUMERIC = new RegExp(numeric, "g");
 	exports.ALPHANUMERIC = new RegExp(alphanumeric, "g");
 	const TEST_KANJI = new RegExp("^" + kanji + "$");
-	const TEST_NUMERIC = new RegExp("^" + numeric + "$");
+	const TEST_NUMERIC = /* @__PURE__ */ new RegExp("^[0-9]+$");
 	const TEST_ALPHANUMERIC = /* @__PURE__ */ new RegExp("^[A-Z0-9 $%*+\\-./:]+$");
 	exports.testKanji = function testKanji(str) {
 		return TEST_KANJI.test(str);
@@ -200220,7 +200276,7 @@ var require_filter_parse_async = /* @__PURE__ */ __commonJSMin(((exports, module
 }));
 //#endregion
 //#region ../../node_modules/qrcode/node_modules/pngjs/lib/constants.js
-var require_constants$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+var require_constants$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = {
 		PNG_SIGNATURE: [
 			137,
@@ -200285,7 +200341,7 @@ var require_crc = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#endregion
 //#region ../../node_modules/qrcode/node_modules/pngjs/lib/parser.js
 var require_parser = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	let constants = require_constants$1();
+	let constants = require_constants$2();
 	let CrcCalculator = require_crc();
 	let Parser = module.exports = function(options, dependencies) {
 		this._options = options;
@@ -200719,7 +200775,7 @@ var require_format_normaliser = /* @__PURE__ */ __commonJSMin(((exports, module)
 //#region ../../node_modules/qrcode/node_modules/pngjs/lib/parser-async.js
 var require_parser_async = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	let util$3 = __require("util");
-	let zlib$4 = __require("zlib");
+	let zlib$5 = __require("zlib");
 	let ChunkStream = require_chunkstream();
 	let FilterAsync = require_filter_parse_async();
 	let Parser = require_parser();
@@ -200757,14 +200813,14 @@ var require_parser_async = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	};
 	ParserAsync.prototype._inflateData = function(data) {
 		if (!this._inflate) if (this._bitmapInfo.interlace) {
-			this._inflate = zlib$4.createInflate();
+			this._inflate = zlib$5.createInflate();
 			this._inflate.on("error", this.emit.bind(this, "error"));
 			this._filter.on("complete", this._complete.bind(this));
 			this._inflate.pipe(this._filter);
 		} else {
 			let imageSize = ((this._bitmapInfo.width * this._bitmapInfo.bpp * this._bitmapInfo.depth + 7 >> 3) + 1) * this._bitmapInfo.height;
-			let chunkSize = Math.max(imageSize, zlib$4.Z_MIN_CHUNK);
-			this._inflate = zlib$4.createInflate({ chunkSize });
+			let chunkSize = Math.max(imageSize, zlib$5.Z_MIN_CHUNK);
+			this._inflate = zlib$5.createInflate({ chunkSize });
 			let leftToInflate = imageSize;
 			let emitError = this.emit.bind(this, "error");
 			this._inflate.on("error", function(err) {
@@ -200822,7 +200878,7 @@ var require_parser_async = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#endregion
 //#region ../../node_modules/qrcode/node_modules/pngjs/lib/bitpacker.js
 var require_bitpacker = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	let constants = require_constants$1();
+	let constants = require_constants$2();
 	module.exports = function(dataIn, width, height, options) {
 		let outHasAlpha = [constants.COLORTYPE_COLOR_ALPHA, constants.COLORTYPE_ALPHA].indexOf(options.colorType) !== -1;
 		if (options.colorType === options.inputColorType) {
@@ -201069,18 +201125,18 @@ var require_filter_pack = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#endregion
 //#region ../../node_modules/qrcode/node_modules/pngjs/lib/packer.js
 var require_packer = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	let constants = require_constants$1();
+	let constants = require_constants$2();
 	let CrcStream = require_crc();
 	let bitPacker = require_bitpacker();
 	let filter = require_filter_pack();
-	let zlib$3 = __require("zlib");
+	let zlib$4 = __require("zlib");
 	let Packer = module.exports = function(options) {
 		this._options = options;
 		options.deflateChunkSize = options.deflateChunkSize || 32 * 1024;
 		options.deflateLevel = options.deflateLevel != null ? options.deflateLevel : 9;
 		options.deflateStrategy = options.deflateStrategy != null ? options.deflateStrategy : 3;
 		options.inputHasAlpha = options.inputHasAlpha != null ? options.inputHasAlpha : true;
-		options.deflateFactory = options.deflateFactory || zlib$3.createDeflate;
+		options.deflateFactory = options.deflateFactory || zlib$4.createDeflate;
 		options.bitDepth = options.bitDepth || 8;
 		options.colorType = typeof options.colorType === "number" ? options.colorType : constants.COLORTYPE_COLOR_ALPHA;
 		options.inputColorType = typeof options.inputColorType === "number" ? options.inputColorType : constants.COLORTYPE_COLOR_ALPHA;
@@ -201150,7 +201206,7 @@ var require_packer = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 var require_packer_async = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	let util$2 = __require("util");
 	let Stream$1 = __require("stream");
-	let constants = require_constants$1();
+	let constants = require_constants$2();
 	let Packer = require_packer();
 	let PackerAsync = module.exports = function(opt) {
 		Stream$1.call(this);
@@ -201180,13 +201236,13 @@ var require_packer_async = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#region ../../node_modules/qrcode/node_modules/pngjs/lib/sync-inflate.js
 var require_sync_inflate = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	let assert = __require("assert").ok;
-	let zlib$2 = __require("zlib");
+	let zlib$3 = __require("zlib");
 	let util$1 = __require("util");
 	let kMaxLength = __require("buffer").kMaxLength;
 	function Inflate(opts) {
 		if (!(this instanceof Inflate)) return new Inflate(opts);
-		if (opts && opts.chunkSize < zlib$2.Z_MIN_CHUNK) opts.chunkSize = zlib$2.Z_MIN_CHUNK;
-		zlib$2.Inflate.call(this, opts);
+		if (opts && opts.chunkSize < zlib$3.Z_MIN_CHUNK) opts.chunkSize = zlib$3.Z_MIN_CHUNK;
+		zlib$3.Inflate.call(this, opts);
 		this._offset = this._offset === void 0 ? this._outOffset : this._offset;
 		this._buffer = this._buffer || this._outBuffer;
 		if (opts && opts.maxLength != null) this._maxLength = opts.maxLength;
@@ -201201,7 +201257,7 @@ var require_sync_inflate = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		engine._handle = null;
 	}
 	Inflate.prototype._processChunk = function(chunk, flushFlag, asyncCb) {
-		if (typeof asyncCb === "function") return zlib$2.Inflate._processChunk.call(this, chunk, flushFlag, asyncCb);
+		if (typeof asyncCb === "function") return zlib$3.Inflate._processChunk.call(this, chunk, flushFlag, asyncCb);
 		let self = this;
 		let availInBefore = chunk && chunk.length;
 		let availOutBefore = this._chunkSize - this._offset;
@@ -201253,12 +201309,12 @@ var require_sync_inflate = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		_close(this);
 		return buf;
 	};
-	util$1.inherits(Inflate, zlib$2.Inflate);
+	util$1.inherits(Inflate, zlib$3.Inflate);
 	function zlibBufferSync(engine, buffer) {
 		if (typeof buffer === "string") buffer = Buffer.from(buffer);
 		if (!(buffer instanceof Buffer)) throw new TypeError("Not a string or buffer");
 		let flushFlag = engine._finishFlushFlag;
-		if (flushFlag == null) flushFlag = zlib$2.Z_FINISH;
+		if (flushFlag == null) flushFlag = zlib$3.Z_FINISH;
 		return engine._processChunk(buffer, flushFlag);
 	}
 	function inflateSync(buffer, opts) {
@@ -201320,9 +201376,9 @@ var require_filter_parse_sync = /* @__PURE__ */ __commonJSMin(((exports) => {
 //#region ../../node_modules/qrcode/node_modules/pngjs/lib/parser-sync.js
 var require_parser_sync = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	let hasSyncZlib = true;
-	let zlib$1 = __require("zlib");
+	let zlib$2 = __require("zlib");
 	let inflateSync = require_sync_inflate();
-	if (!zlib$1.deflateSync) hasSyncZlib = false;
+	if (!zlib$2.deflateSync) hasSyncZlib = false;
 	let SyncReader = require_sync_reader();
 	let FilterSync = require_filter_parse_sync();
 	let Parser = require_parser();
@@ -201371,7 +201427,7 @@ var require_parser_sync = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		let inflateData = Buffer.concat(inflateDataList);
 		inflateDataList.length = 0;
 		let inflatedData;
-		if (metaData.interlace) inflatedData = zlib$1.inflateSync(inflateData);
+		if (metaData.interlace) inflatedData = zlib$2.inflateSync(inflateData);
 		else {
 			let imageSize = ((metaData.width * metaData.bpp * metaData.depth + 7 >> 3) + 1) * metaData.height;
 			inflatedData = inflateSync(inflateData, {
@@ -201395,9 +201451,9 @@ var require_parser_sync = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#region ../../node_modules/qrcode/node_modules/pngjs/lib/packer-sync.js
 var require_packer_sync = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	let hasSyncZlib = true;
-	let zlib = __require("zlib");
-	if (!zlib.deflateSync) hasSyncZlib = false;
-	let constants = require_constants$1();
+	let zlib$1 = __require("zlib");
+	if (!zlib$1.deflateSync) hasSyncZlib = false;
+	let constants = require_constants$2();
 	let Packer = require_packer();
 	module.exports = function(metaData, opt) {
 		if (!hasSyncZlib) throw new Error("To use the sync capability of this library in old node versions, please pin pngjs to v2.3.0");
@@ -201407,7 +201463,7 @@ var require_packer_sync = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		chunks.push(packer.packIHDR(metaData.width, metaData.height));
 		if (metaData.gamma) chunks.push(packer.packGAMA(metaData.gamma));
 		let filteredData = packer.filterData(metaData.data, metaData.width, metaData.height);
-		let compressedData = zlib.deflateSync(filteredData, packer.getDeflateOptions());
+		let compressedData = zlib$1.deflateSync(filteredData, packer.getDeflateOptions());
 		filteredData = null;
 		if (!compressedData || !compressedData.length) throw new Error("bad png - invalid compressed data response");
 		chunks.push(packer.packIDAT(compressedData));
@@ -201673,7 +201729,7 @@ var require_png = /* @__PURE__ */ __commonJSMin(((exports) => {
 }));
 //#endregion
 //#region ../../node_modules/qrcode/lib/renderer/utf8.js
-var require_utf8$2 = /* @__PURE__ */ __commonJSMin(((exports) => {
+var require_utf8$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	const Utils = require_utils();
 	const BLOCK_CHAR = {
 		WW: " ",
@@ -201752,16 +201808,14 @@ var require_terminal$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 //#endregion
 //#region ../../node_modules/qrcode/lib/renderer/terminal/terminal-small.js
 var require_terminal_small = /* @__PURE__ */ __commonJSMin(((exports) => {
-	const backgroundWhite = "\x1B[47m";
-	const backgroundBlack = "\x1B[40m";
 	const foregroundWhite = "\x1B[37m";
 	const foregroundBlack = "\x1B[30m";
 	const reset = "\x1B[0m";
-	const lineSetupNormal = backgroundWhite + foregroundBlack;
-	const lineSetupInverse = backgroundBlack + foregroundWhite;
+	const lineSetupNormal = "\x1B[47m\x1B[30m";
+	const lineSetupInverse = "\x1B[40m\x1B[37m";
 	const createPalette = function(lineSetup, foregroundWhite, foregroundBlack) {
 		return {
-			"00": reset + " " + lineSetup,
+			"00": "\x1B[0m " + lineSetup,
 			"01": reset + foregroundWhite + "▄" + lineSetup,
 			"02": reset + foregroundBlack + "▄" + lineSetup,
 			10: reset + foregroundWhite + "▀" + lineSetup,
@@ -201803,7 +201857,7 @@ var require_terminal_small = /* @__PURE__ */ __commonJSMin(((exports) => {
 		const inverse = !!(options && options.inverse);
 		const lineSetup = options && options.inverse ? lineSetupInverse : lineSetupNormal;
 		const palette = createPalette(lineSetup, inverse ? foregroundBlack : foregroundWhite, inverse ? foregroundWhite : foregroundBlack);
-		const newLine = reset + "\n" + lineSetup;
+		const newLine = "\x1B[0m\n" + lineSetup;
 		let output = lineSetup;
 		for (let y = -1; y < size + 1; y += 2) {
 			for (let x = -1; x < size; x++) output += palette[mkCode(data, size, x, y)];
@@ -202003,7 +202057,7 @@ var require_server = /* @__PURE__ */ __commonJSMin(((exports) => {
 	const canPromise = require_can_promise();
 	const QRCode = require_qrcode();
 	const PngRenderer = require_png();
-	const Utf8Renderer = require_utf8$2();
+	const Utf8Renderer = require_utf8$1();
 	const TerminalRenderer = require_terminal();
 	const SvgRenderer = require_svg();
 	function checkParams(text, opts, cb) {
@@ -202334,7 +202388,7 @@ var require_lib$4 = /* @__PURE__ */ __commonJSMin(((exports) => {
 			}
 		}
 		async initClient() {
-			const { wrapper } = await import("./dist-CVh07hl9.mjs").then((m) => /* @__PURE__ */ __toESM(m.default, 1));
+			const { wrapper } = await import("./dist-Dnv91WZh.mjs").then((m) => /* @__PURE__ */ __toESM(m.default, 1));
 			this.client = wrapper(axios.default.create({
 				jar: this.jar,
 				timeout: 2e4,
@@ -203555,6 +203609,9 @@ var require_lib$2 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	* the still-valid encrypted cookie on disk.
 	*/
 	var CookieStore = class {
+		cookiePath;
+		keyProvider;
+		logger;
 		key = null;
 		constructor(cookiePath, keyProvider, logger) {
 			this.cookiePath = cookiePath;
@@ -203621,6 +203678,8 @@ var require_lib$2 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		}
 	};
 	var KeyManager = class {
+		keyPath;
+		logger;
 		constructor(keyPath, logger) {
 			this.keyPath = keyPath;
 			this.logger = logger;
@@ -203664,17 +203723,29 @@ var require_lib$2 = /* @__PURE__ */ __commonJSMin(((exports) => {
 		resettable = true;
 		protected = false;
 		km;
+		keyPromise = null;
 		constructor(keyPath, logger) {
 			this.km = new KeyManager(keyPath, logger);
 		}
 		getKey() {
-			return this.km.loadOrCreate();
+			if (this.keyPromise) return this.keyPromise;
+			return this.cache(this.km.loadOrCreate());
 		}
 		resetKey() {
-			return this.km.createNew();
+			return this.cache(this.km.createNew());
+		}
+		cache(p) {
+			this.keyPromise = p;
+			p.catch(() => {
+				if (this.keyPromise === p) this.keyPromise = null;
+			});
+			return p;
 		}
 	};
 	var PassphraseKeyProvider = class {
+		passphrase;
+		saltPath;
+		logger;
 		resettable = false;
 		protected = true;
 		cached = null;
@@ -204615,7 +204686,7 @@ function isAlreadyExists(error) {
 	return Boolean(error && typeof error === "object" && "code" in error && error.code === "EEXIST");
 }
 //#endregion
-//#region ../../node_modules/cron/node_modules/luxon/build/node/luxon.js
+//#region ../../packages/dynamic/node_modules/cron/node_modules/luxon/build/node/luxon.js
 var require_luxon = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	/**
@@ -209212,7 +209283,7 @@ var require_luxon = /* @__PURE__ */ __commonJSMin(((exports) => {
 		*/
 		static fromMillis(milliseconds, options = {}) {
 			if (!isNumber(milliseconds)) throw new InvalidArgumentError(`fromMillis requires a numerical input, but received a ${typeof milliseconds} with value ${milliseconds}`);
-			else if (milliseconds < -MAX_DATE || milliseconds > MAX_DATE) return DateTime.invalid("Timestamp out of range");
+			else if (milliseconds < -864e13 || milliseconds > MAX_DATE) return DateTime.invalid("Timestamp out of range");
 			else return new DateTime({
 				ts: milliseconds,
 				zone: normalizeZone(options.zone, Settings.defaultZone),
@@ -210697,8 +210768,8 @@ var require_luxon = /* @__PURE__ */ __commonJSMin(((exports) => {
 	exports.Zone = Zone;
 }));
 //#endregion
-//#region ../../node_modules/cron/dist/constants.js
-var require_constants = /* @__PURE__ */ __commonJSMin(((exports) => {
+//#region ../../packages/dynamic/node_modules/cron/dist/constants.js
+var require_constants$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.RE_RANGE = exports.RE_WILDCARDS = exports.PRESETS = exports.TIME_UNITS_LEN = exports.TIME_UNITS = exports.TIME_UNITS_MAP = exports.ALIASES = exports.PARSE_DEFAULTS = exports.CONSTRAINTS = void 0;
 	exports.CONSTRAINTS = Object.freeze({
@@ -210763,7 +210834,7 @@ var require_constants = /* @__PURE__ */ __commonJSMin(((exports) => {
 	exports.RE_RANGE = /^(\d+)(?:-(\d+))?(?:\/(\d+))?$/g;
 }));
 //#endregion
-//#region ../../node_modules/cron/dist/errors.js
+//#region ../../packages/dynamic/node_modules/cron/dist/errors.js
 var require_errors = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.ExclusiveParametersError = exports.CronError = void 0;
@@ -210777,12 +210848,12 @@ var require_errors = /* @__PURE__ */ __commonJSMin(((exports) => {
 	exports.ExclusiveParametersError = ExclusiveParametersError;
 }));
 //#endregion
-//#region ../../node_modules/cron/dist/time.js
+//#region ../../packages/dynamic/node_modules/cron/dist/time.js
 var require_time = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.CronTime = void 0;
 	const luxon_1 = require_luxon();
-	const constants_1 = require_constants();
+	const constants_1 = require_constants$1();
 	const errors_1 = require_errors();
 	var CronTime = class {
 		constructor(source, timeZone, utcOffset) {
@@ -211099,7 +211170,7 @@ var require_time = /* @__PURE__ */ __commonJSMin(((exports) => {
 	exports.CronTime = CronTime;
 }));
 //#endregion
-//#region ../../node_modules/cron/dist/job.js
+//#region ../../packages/dynamic/node_modules/cron/dist/job.js
 var require_job = /* @__PURE__ */ __commonJSMin(((exports) => {
 	var __awaiter = exports && exports.__awaiter || function(thisArg, _arguments, P, generator) {
 		function adopt(value) {
@@ -216010,7 +216081,7 @@ var DateTime = class DateTime {
 	*/
 	static fromMillis(milliseconds, options = {}) {
 		if (!isNumber(milliseconds)) throw new InvalidArgumentError(`fromMillis requires a numerical input, but received a ${typeof milliseconds} with value ${milliseconds}`);
-		else if (milliseconds < -MAX_DATE || milliseconds > MAX_DATE) return DateTime.invalid("Timestamp out of range");
+		else if (milliseconds < -864e13 || milliseconds > MAX_DATE) return DateTime.invalid("Timestamp out of range");
 		else return new DateTime({
 			ts: milliseconds,
 			zone: normalizeZone(options.zone, Settings.defaultZone),
@@ -218023,8 +218094,8 @@ var DynamicEngine = class {
 					this.imageFailureNotified = false;
 				}
 				const isVideo = item.type === "DYNAMIC_TYPE_AV";
-				let url = "";
-				if (this.config.dynamicUrl) if (isVideo) {
+				let url;
+				if (isVideo) {
 					const jumpUrl = item.modules.module_dynamic.major?.archive?.jump_url ?? "";
 					if (this.config.dynamicVideoUrlToBV) {
 						const bvMatch = jumpUrl.match(/BV[0-9A-Za-z]+/);
@@ -218067,15 +218138,23 @@ var DynamicEngine = class {
 				const subForImgs = this.dynamicSubManager.get(uid);
 				if ((subForImgs?.imageGroupEnable ?? this.config.imageGroup.enable) && item.type === "DYNAMIC_TYPE_DRAW") {
 					const major = item.modules?.module_dynamic?.major;
-					const urls = [];
-					for (const it of major?.draw?.items ?? []) if (it.src) urls.push(it.src);
-					for (const pic of major?.opus?.pics ?? []) if (pic.url) urls.push(pic.url);
-					if (urls.length) {
-						const forward = (subForImgs?.imageGroupForward ?? this.config.imageGroup.forward) && urls.length > 1;
+					const images = [];
+					for (const it of major?.draw?.items ?? []) if (it.src) images.push({
+						url: it.src,
+						width: it.width,
+						height: it.height
+					});
+					for (const pic of major?.opus?.pics ?? []) if (pic.url) images.push({
+						url: pic.url,
+						width: pic.width,
+						height: pic.height
+					});
+					if (images.length) {
+						const forward = (subForImgs?.imageGroupForward ?? this.config.imageGroup.forward) && images.length > 1;
 						await this.push.broadcastDynamic(uid, [{
 							type: "image-group",
 							forward,
-							urls
+							images
 						}], "dynamic-images");
 					}
 				}
@@ -218156,7 +218235,7 @@ var DynamicEngine = class {
 **/
 var require_shared_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function makeMap(str) {
 		const map = /* @__PURE__ */ Object.create(null);
 		for (const key of str.split(",")) map[key] = 1;
@@ -218642,7 +218721,7 @@ var require_shared_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 **/
 var require_shared_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function makeMap(str) {
 		const map = /* @__PURE__ */ Object.create(null);
 		for (const key of str.split(",")) map[key] = 1;
@@ -219639,8 +219718,8 @@ var require_decode = /* @__PURE__ */ __commonJSMin(((exports) => {
 		}
 		return -1;
 	}
-	const htmlDecoder = /* @__PURE__ */ getDecoder(decode_data_html_js_1.htmlDecodeTree);
-	const xmlDecoder = /* @__PURE__ */ getDecoder(decode_data_xml_js_1.xmlDecodeTree);
+	const htmlDecoder = /* #__PURE__ */ getDecoder(decode_data_html_js_1.htmlDecodeTree);
+	const xmlDecoder = /* #__PURE__ */ getDecoder(decode_data_xml_js_1.xmlDecodeTree);
 	/**
 	* Decodes an HTML string.
 	*
@@ -232306,7 +232385,7 @@ var require_lib = /* @__PURE__ */ __commonJSMin(((exports) => {
 var require_estree_walker = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	(function(global, factory) {
 		typeof exports === "object" && typeof module !== "undefined" ? factory(exports) : typeof define === "function" && define.amd ? define(["exports"], factory) : (global = global || self, factory(global.estreeWalker = {}));
-	})(exports, (function(exports$3) {
+	})(exports, (function(exports$2) {
 		"use strict";
 		/** @typedef { import('estree').BaseNode} BaseNode */
 		/** @typedef {{
@@ -232542,14 +232621,14 @@ var require_estree_walker = /* @__PURE__ */ __commonJSMin(((exports, module) => 
 		async function asyncWalk(ast, { enter, leave }) {
 			return await new AsyncWalker(enter, leave).visit(ast, null);
 		}
-		exports$3.asyncWalk = asyncWalk;
-		exports$3.walk = walk;
-		Object.defineProperty(exports$3, "__esModule", { value: true });
+		exports$2.asyncWalk = asyncWalk;
+		exports$2.walk = walk;
+		Object.defineProperty(exports$2, "__esModule", { value: true });
 	}));
 }));
 //#endregion
 //#region ../../node_modules/source-map-js/lib/base64.js
-var require_base64$2 = /* @__PURE__ */ __commonJSMin(((exports) => {
+var require_base64$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	var intToCharMap = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".split("");
 	/**
 	* Encode an integer in the range of 0 to 63 to a single base 64 digit.
@@ -232584,7 +232663,7 @@ var require_base64$2 = /* @__PURE__ */ __commonJSMin(((exports) => {
 //#endregion
 //#region ../../node_modules/source-map-js/lib/base64-vlq.js
 var require_base64_vlq = /* @__PURE__ */ __commonJSMin(((exports) => {
-	var base64 = require_base64$2();
+	var base64 = require_base64$1();
 	var VLQ_BASE_SHIFT = 5;
 	var VLQ_BASE = 1 << VLQ_BASE_SHIFT;
 	var VLQ_BASE_MASK = VLQ_BASE - 1;
@@ -246346,20 +246425,20 @@ var require_reactivity_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 	function getTargetType(value) {
 		return value["__v_skip"] || !Object.isExtensible(value) ? 0 : targetTypeMap(shared.toRawType(value));
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function reactive(target) {
 		if (/* @__PURE__ */ isReadonly(target)) return target;
 		return createReactiveObject(target, false, mutableHandlers, mutableCollectionHandlers, reactiveMap);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function shallowReactive(target) {
 		return createReactiveObject(target, false, shallowReactiveHandlers, shallowCollectionHandlers, shallowReactiveMap);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function readonly(target) {
 		return createReactiveObject(target, true, readonlyHandlers, readonlyCollectionHandlers, readonlyMap);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function shallowReadonly(target) {
 		return createReactiveObject(target, true, shallowReadonlyHandlers, shallowReadonlyCollectionHandlers, shallowReadonlyMap);
 	}
@@ -246374,24 +246453,24 @@ var require_reactivity_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 		proxyMap.set(target, proxy);
 		return proxy;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isReactive(value) {
 		if (/* @__PURE__ */ isReadonly(value)) return /* @__PURE__ */ isReactive(value["__v_raw"]);
 		return !!(value && value["__v_isReactive"]);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isReadonly(value) {
 		return !!(value && value["__v_isReadonly"]);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isShallow(value) {
 		return !!(value && value["__v_isShallow"]);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isProxy(value) {
 		return value ? !!value["__v_raw"] : false;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function toRaw(observed) {
 		const raw = observed && observed["__v_raw"];
 		return raw ? /* @__PURE__ */ toRaw(raw) : observed;
@@ -246402,15 +246481,15 @@ var require_reactivity_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 	}
 	const toReactive = (value) => shared.isObject(value) ? /* @__PURE__ */ reactive(value) : value;
 	const toReadonly = (value) => shared.isObject(value) ? /* @__PURE__ */ readonly(value) : value;
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isRef(r) {
 		return r ? r["__v_isRef"] === true : false;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function ref(value) {
 		return createRef(value, false);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function shallowRef(value) {
 		return createRef(value, true);
 	}
@@ -246483,7 +246562,7 @@ var require_reactivity_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 	function customRef(factory) {
 		return new CustomRefImpl(factory);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function toRefs(object) {
 		const ret = shared.isArray(object) ? new Array(object.length) : {};
 		for (const key in object) ret[key] = propertyToRef(object, key);
@@ -246534,7 +246613,7 @@ var require_reactivity_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 			return this._value = this._getter();
 		}
 	};
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function toRef(source, key, defaultValue) {
 		if (/* @__PURE__ */ isRef(source)) return source;
 		else if (shared.isFunction(source)) return new GetterRefImpl(source);
@@ -246604,7 +246683,7 @@ var require_reactivity_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 			if (this.setter) this.setter(newValue);
 		}
 	};
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function computed(getterOrOptions, debugOptions, isSSR = false) {
 		let getter;
 		let setter;
@@ -247893,20 +247972,20 @@ var require_reactivity_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 	function getTargetType(value) {
 		return value["__v_skip"] || !Object.isExtensible(value) ? 0 : targetTypeMap(shared.toRawType(value));
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function reactive(target) {
 		if (/* @__PURE__ */ isReadonly(target)) return target;
 		return createReactiveObject(target, false, mutableHandlers, mutableCollectionHandlers, reactiveMap);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function shallowReactive(target) {
 		return createReactiveObject(target, false, shallowReactiveHandlers, shallowCollectionHandlers, shallowReactiveMap);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function readonly(target) {
 		return createReactiveObject(target, true, readonlyHandlers, readonlyCollectionHandlers, readonlyMap);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function shallowReadonly(target) {
 		return createReactiveObject(target, true, shallowReadonlyHandlers, shallowReadonlyCollectionHandlers, shallowReadonlyMap);
 	}
@@ -247924,24 +248003,24 @@ var require_reactivity_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 		proxyMap.set(target, proxy);
 		return proxy;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isReactive(value) {
 		if (/* @__PURE__ */ isReadonly(value)) return /* @__PURE__ */ isReactive(value["__v_raw"]);
 		return !!(value && value["__v_isReactive"]);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isReadonly(value) {
 		return !!(value && value["__v_isReadonly"]);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isShallow(value) {
 		return !!(value && value["__v_isShallow"]);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isProxy(value) {
 		return value ? !!value["__v_raw"] : false;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function toRaw(observed) {
 		const raw = observed && observed["__v_raw"];
 		return raw ? /* @__PURE__ */ toRaw(raw) : observed;
@@ -247952,15 +248031,15 @@ var require_reactivity_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 	}
 	const toReactive = (value) => shared.isObject(value) ? /* @__PURE__ */ reactive(value) : value;
 	const toReadonly = (value) => shared.isObject(value) ? /* @__PURE__ */ readonly(value) : value;
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isRef(r) {
 		return r ? r["__v_isRef"] === true : false;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function ref(value) {
 		return createRef(value, false);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function shallowRef(value) {
 		return createRef(value, true);
 	}
@@ -248048,7 +248127,7 @@ var require_reactivity_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 	function customRef(factory) {
 		return new CustomRefImpl(factory);
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function toRefs(object) {
 		if (!/* @__PURE__ */ isProxy(object)) warn(`toRefs() expects a reactive object but received a plain one.`);
 		const ret = shared.isArray(object) ? new Array(object.length) : {};
@@ -248100,7 +248179,7 @@ var require_reactivity_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 			return this._value = this._getter();
 		}
 	};
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function toRef(source, key, defaultValue) {
 		if (/* @__PURE__ */ isRef(source)) return source;
 		else if (shared.isFunction(source)) return new GetterRefImpl(source);
@@ -248175,7 +248254,7 @@ var require_reactivity_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 			else warn("Write operation failed: computed value is readonly");
 		}
 	};
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function computed(getterOrOptions, debugOptions, isSSR = false) {
 		let getter;
 		let setter;
@@ -249261,9 +249340,9 @@ var require_runtime_core_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => 
 		if (keyedFragmentCount > 1) for (let i = 0; i < ret.length; i++) ret[i].patchFlag = -2;
 		return ret;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function defineComponent(options, extraOptions) {
-		return shared.isFunction(options) ? shared.extend({ name: options.name }, extraOptions, { setup: options }) : options;
+		return shared.isFunction(options) ? /* @__PURE__ */ (() => shared.extend({ name: options.name }, extraOptions, { setup: options }))() : options;
 	}
 	function useId() {
 		const i = getCurrentInstance();
@@ -249716,7 +249795,7 @@ var require_runtime_core_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => 
 		} else cb(node);
 	}
 	const isAsyncWrapper = (i) => !!i.type.__asyncLoader;
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function defineAsyncComponent(source) {
 		if (shared.isFunction(source)) source = { loader: source };
 		const { loader, loadingComponent, errorComponent, delay = 200, hydrate: hydrateStrategy, timeout, suspensible = true, onError: userOnError } = source;
@@ -253232,7 +253311,7 @@ var require_runtime_core_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 	const devtoolsComponentRemoved = (component) => {
 		if (devtools$1 && typeof devtools$1.cleanupBuffer === "function" && !devtools$1.cleanupBuffer(component)) _devtoolsComponentRemoved(component);
 	};
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function createDevtoolsComponentHook(hook) {
 		return (component) => {
 			emit$1(hook, component.appContext.app, component.uid, component.parent ? component.parent.uid : void 0, component);
@@ -253898,9 +253977,9 @@ var require_runtime_core_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 		if (keyedFragmentCount > 1) for (let i = 0; i < ret.length; i++) ret[i].patchFlag = -2;
 		return ret;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function defineComponent(options, extraOptions) {
-		return shared.isFunction(options) ? shared.extend({ name: options.name }, extraOptions, { setup: options }) : options;
+		return shared.isFunction(options) ? /* @__PURE__ */ (() => shared.extend({ name: options.name }, extraOptions, { setup: options }))() : options;
 	}
 	function useId() {
 		const i = getCurrentInstance();
@@ -254489,7 +254568,7 @@ Server rendered element contains fewer child nodes than client vdom.`);
 		} else cb(node);
 	}
 	const isAsyncWrapper = (i) => !!i.type.__asyncLoader;
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function defineAsyncComponent(source) {
 		if (shared.isFunction(source)) source = { loader: source };
 		const { loader, loadingComponent, errorComponent, delay = 200, hydrate: hydrateStrategy, timeout, suspensible = true, onError: userOnError } = source;
@@ -258787,7 +258866,7 @@ var require_runtime_dom_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 		return Array.isArray(props) ? props.some((prop) => shared.camelize(prop) === camelKey) : Object.keys(props).some((prop) => shared.camelize(prop) === camelKey);
 	}
 	const REMOVAL = {};
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function defineCustomElement(options, extraOptions, _createApp) {
 		let Comp = runtimeCore.defineComponent(options, extraOptions);
 		if (shared.isPlainObject(Comp)) Comp = shared.extend({}, Comp, extraOptions);
@@ -260148,7 +260227,7 @@ Expected function or array of functions, received type ${typeof value}.`);
 		return Array.isArray(props) ? props.some((prop) => shared.camelize(prop) === camelKey) : Object.keys(props).some((prop) => shared.camelize(prop) === camelKey);
 	}
 	const REMOVAL = {};
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function defineCustomElement(options, extraOptions, _createApp) {
 		let Comp = runtimeCore.defineComponent(options, extraOptions);
 		if (shared.isPlainObject(Comp)) Comp = shared.extend({}, Comp, extraOptions);
@@ -261078,7 +261157,7 @@ var require_vue_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) => {
 		n.default = e;
 		return Object.freeze(n);
 	}
-	var runtimeDom__namespace = /* @__PURE__ */ _interopNamespaceDefault(runtimeDom);
+	var runtimeDom__namespace = /*#__PURE__*/ _interopNamespaceDefault(runtimeDom);
 	const compileCache = /* @__PURE__ */ Object.create(null);
 	function compileToFunction(template, options) {
 		if (!shared.isString(template)) if (template.nodeType) template = template.innerHTML;
@@ -261125,7 +261204,7 @@ var require_vue_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 		n.default = e;
 		return Object.freeze(n);
 	}
-	var runtimeDom__namespace = /* @__PURE__ */ _interopNamespaceDefault(runtimeDom);
+	var runtimeDom__namespace = /*#__PURE__*/ _interopNamespaceDefault(runtimeDom);
 	const compileCache = /* @__PURE__ */ Object.create(null);
 	function compileToFunction(template, options) {
 		if (!shared.isString(template)) if (template.nodeType) template = template.innerHTML;
@@ -261174,8397 +261253,15 @@ var require_vue = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 //#region ../../node_modules/vue/index.mjs
 var vue_exports = /* @__PURE__ */ __exportAll({});
 __reExport(vue_exports, /* @__PURE__ */ __toESM(require_vue(), 1));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/aspromise.js
-var require_aspromise$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = asPromise;
-	/**
-	* Callback as used by {@link util.asPromise}.
-	* @typedef asPromiseCallback
-	* @type {function}
-	* @param {Error|null} error Error, if any
-	* @param {...*} params Additional arguments
-	* @returns {undefined}
-	*/
-	/**
-	* Returns a promise from a node-style callback function.
-	* @memberof util
-	* @param {asPromiseCallback} fn Function to call
-	* @param {*} ctx Function context
-	* @param {...*} params Function arguments
-	* @returns {Promise<*>} Promisified function
-	*/
-	function asPromise(fn, ctx) {
-		var params = new Array(arguments.length - 1), offset = 0, index = 2, pending = true;
-		while (index < arguments.length) params[offset++] = arguments[index++];
-		return new Promise(function executor(resolve, reject) {
-			params[offset] = function callback(err) {
-				if (pending) {
-					pending = false;
-					if (err) reject(err);
-					else {
-						var params = new Array(arguments.length - 1), offset = 0;
-						while (offset < params.length) params[offset++] = arguments[offset];
-						resolve.apply(null, params);
-					}
-				}
-			};
-			try {
-				fn.apply(ctx || null, params);
-			} catch (err) {
-				if (pending) {
-					pending = false;
-					reject(err);
-				}
-			}
-		});
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/base64.js
-var require_base64$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	/**
-	* A minimal base64 implementation for number arrays.
-	* @memberof util
-	* @namespace
-	*/
-	var base64 = exports;
-	/**
-	* Calculates the byte length of a base64 encoded string.
-	* @param {string} string Base64 encoded string
-	* @returns {number} Byte length
-	*/
-	base64.length = function length(string) {
-		var p = string.length;
-		if (!p) return 0;
-		var n = 0;
-		while (--p % 4 > 1 && string.charAt(p) === "=") ++n;
-		return Math.ceil(string.length * 3) / 4 - n;
-	};
-	var b64 = new Array(64);
-	var s64 = new Array(123);
-	for (var i = 0; i < 64;) s64[b64[i] = i < 26 ? i + 65 : i < 52 ? i + 71 : i < 62 ? i - 4 : i - 59 | 43] = i++;
-	/**
-	* Encodes a buffer to a base64 encoded string.
-	* @param {Uint8Array} buffer Source buffer
-	* @param {number} start Source start
-	* @param {number} end Source end
-	* @returns {string} Base64 encoded string
-	*/
-	base64.encode = function encode(buffer, start, end) {
-		var parts = null, chunk = [];
-		var i = 0, j = 0, t;
-		while (start < end) {
-			var b = buffer[start++];
-			switch (j) {
-				case 0:
-					chunk[i++] = b64[b >> 2];
-					t = (b & 3) << 4;
-					j = 1;
-					break;
-				case 1:
-					chunk[i++] = b64[t | b >> 4];
-					t = (b & 15) << 2;
-					j = 2;
-					break;
-				case 2:
-					chunk[i++] = b64[t | b >> 6];
-					chunk[i++] = b64[b & 63];
-					j = 0;
-					break;
-			}
-			if (i > 8191) {
-				(parts || (parts = [])).push(String.fromCharCode.apply(String, chunk));
-				i = 0;
-			}
-		}
-		if (j) {
-			chunk[i++] = b64[t];
-			chunk[i++] = 61;
-			if (j === 1) chunk[i++] = 61;
-		}
-		if (parts) {
-			if (i) parts.push(String.fromCharCode.apply(String, chunk.slice(0, i)));
-			return parts.join("");
-		}
-		return String.fromCharCode.apply(String, chunk.slice(0, i));
-	};
-	var invalidEncoding = "invalid encoding";
-	/**
-	* Decodes a base64 encoded string to a buffer.
-	* @param {string} string Source string
-	* @param {Uint8Array} buffer Destination buffer
-	* @param {number} offset Destination offset
-	* @returns {number} Number of bytes written
-	* @throws {Error} If encoding is invalid
-	*/
-	base64.decode = function decode(string, buffer, offset) {
-		var start = offset;
-		var j = 0, t;
-		for (var i = 0; i < string.length;) {
-			var c = string.charCodeAt(i++);
-			if (c === 61 && j > 1) break;
-			if ((c = s64[c]) === void 0) throw Error(invalidEncoding);
-			switch (j) {
-				case 0:
-					t = c;
-					j = 1;
-					break;
-				case 1:
-					buffer[offset++] = t << 2 | (c & 48) >> 4;
-					t = c;
-					j = 2;
-					break;
-				case 2:
-					buffer[offset++] = (t & 15) << 4 | (c & 60) >> 2;
-					t = c;
-					j = 3;
-					break;
-				case 3:
-					buffer[offset++] = (t & 3) << 6 | c;
-					j = 0;
-					break;
-			}
-		}
-		if (j === 1) throw Error(invalidEncoding);
-		return offset - start;
-	};
-	/**
-	* Tests if the specified string appears to be base64 encoded.
-	* @param {string} string String to test
-	* @returns {boolean} `true` if probably base64 encoded, otherwise false
-	*/
-	base64.test = function test(string) {
-		return /^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$/.test(string);
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/eventemitter.js
-var require_eventemitter$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = EventEmitter;
-	/**
-	* Constructs a new event emitter instance.
-	* @classdesc A minimal event emitter.
-	* @memberof util
-	* @constructor
-	*/
-	function EventEmitter() {
-		/**
-		* Registered listeners.
-		* @type {Object.<string,*>}
-		* @private
-		*/
-		this._listeners = {};
-	}
-	/**
-	* Event listener as used by {@link util.EventEmitter}.
-	* @typedef EventEmitterListener
-	* @type {function}
-	* @param {...*} args Arguments
-	* @returns {undefined}
-	*/
-	/**
-	* Registers an event listener.
-	* @param {string} evt Event name
-	* @param {EventEmitterListener} fn Listener
-	* @param {*} [ctx] Listener context
-	* @returns {this} `this`
-	*/
-	EventEmitter.prototype.on = function on(evt, fn, ctx) {
-		(this._listeners[evt] || (this._listeners[evt] = [])).push({
-			fn,
-			ctx: ctx || this
-		});
-		return this;
-	};
-	/**
-	* Removes an event listener or any matching listeners if arguments are omitted.
-	* @param {string} [evt] Event name. Removes all listeners if omitted.
-	* @param {EventEmitterListener} [fn] Listener to remove. Removes all listeners of `evt` if omitted.
-	* @returns {this} `this`
-	*/
-	EventEmitter.prototype.off = function off(evt, fn) {
-		if (evt === void 0) this._listeners = {};
-		else if (fn === void 0) this._listeners[evt] = [];
-		else {
-			var listeners = this._listeners[evt];
-			for (var i = 0; i < listeners.length;) if (listeners[i].fn === fn) listeners.splice(i, 1);
-			else ++i;
-		}
-		return this;
-	};
-	/**
-	* Emits an event by calling its listeners with the specified arguments.
-	* @param {string} evt Event name
-	* @param {...*} args Arguments
-	* @returns {this} `this`
-	*/
-	EventEmitter.prototype.emit = function emit(evt) {
-		var listeners = this._listeners[evt];
-		if (listeners) {
-			var args = [], i = 1;
-			for (; i < arguments.length;) args.push(arguments[i++]);
-			for (i = 0; i < listeners.length;) listeners[i].fn.apply(listeners[i++].ctx, args);
-		}
-		return this;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/float.js
-var require_float$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = factory(factory);
-	/**
-	* Reads / writes floats / doubles from / to buffers.
-	* @name util.float
-	* @namespace
-	*/
-	/**
-	* Writes a 32 bit float to a buffer using little endian byte order.
-	* @name util.float.writeFloatLE
-	* @function
-	* @param {number} val Value to write
-	* @param {Uint8Array} buf Target buffer
-	* @param {number} pos Target buffer offset
-	* @returns {undefined}
-	*/
-	/**
-	* Writes a 32 bit float to a buffer using big endian byte order.
-	* @name util.float.writeFloatBE
-	* @function
-	* @param {number} val Value to write
-	* @param {Uint8Array} buf Target buffer
-	* @param {number} pos Target buffer offset
-	* @returns {undefined}
-	*/
-	/**
-	* Reads a 32 bit float from a buffer using little endian byte order.
-	* @name util.float.readFloatLE
-	* @function
-	* @param {Uint8Array} buf Source buffer
-	* @param {number} pos Source buffer offset
-	* @returns {number} Value read
-	*/
-	/**
-	* Reads a 32 bit float from a buffer using big endian byte order.
-	* @name util.float.readFloatBE
-	* @function
-	* @param {Uint8Array} buf Source buffer
-	* @param {number} pos Source buffer offset
-	* @returns {number} Value read
-	*/
-	/**
-	* Writes a 64 bit double to a buffer using little endian byte order.
-	* @name util.float.writeDoubleLE
-	* @function
-	* @param {number} val Value to write
-	* @param {Uint8Array} buf Target buffer
-	* @param {number} pos Target buffer offset
-	* @returns {undefined}
-	*/
-	/**
-	* Writes a 64 bit double to a buffer using big endian byte order.
-	* @name util.float.writeDoubleBE
-	* @function
-	* @param {number} val Value to write
-	* @param {Uint8Array} buf Target buffer
-	* @param {number} pos Target buffer offset
-	* @returns {undefined}
-	*/
-	/**
-	* Reads a 64 bit double from a buffer using little endian byte order.
-	* @name util.float.readDoubleLE
-	* @function
-	* @param {Uint8Array} buf Source buffer
-	* @param {number} pos Source buffer offset
-	* @returns {number} Value read
-	*/
-	/**
-	* Reads a 64 bit double from a buffer using big endian byte order.
-	* @name util.float.readDoubleBE
-	* @function
-	* @param {Uint8Array} buf Source buffer
-	* @param {number} pos Source buffer offset
-	* @returns {number} Value read
-	*/
-	function factory(exports$2) {
-		if (typeof Float32Array !== "undefined") (function() {
-			var f32 = new Float32Array([-0]), f8b = new Uint8Array(f32.buffer), le = f8b[3] === 128;
-			function writeFloat_f32_cpy(val, buf, pos) {
-				f32[0] = val;
-				buf[pos] = f8b[0];
-				buf[pos + 1] = f8b[1];
-				buf[pos + 2] = f8b[2];
-				buf[pos + 3] = f8b[3];
-			}
-			function writeFloat_f32_rev(val, buf, pos) {
-				f32[0] = val;
-				buf[pos] = f8b[3];
-				buf[pos + 1] = f8b[2];
-				buf[pos + 2] = f8b[1];
-				buf[pos + 3] = f8b[0];
-			}
-			/* istanbul ignore next */
-			exports$2.writeFloatLE = le ? writeFloat_f32_cpy : writeFloat_f32_rev;
-			/* istanbul ignore next */
-			exports$2.writeFloatBE = le ? writeFloat_f32_rev : writeFloat_f32_cpy;
-			function readFloat_f32_cpy(buf, pos) {
-				f8b[0] = buf[pos];
-				f8b[1] = buf[pos + 1];
-				f8b[2] = buf[pos + 2];
-				f8b[3] = buf[pos + 3];
-				return f32[0];
-			}
-			function readFloat_f32_rev(buf, pos) {
-				f8b[3] = buf[pos];
-				f8b[2] = buf[pos + 1];
-				f8b[1] = buf[pos + 2];
-				f8b[0] = buf[pos + 3];
-				return f32[0];
-			}
-			/* istanbul ignore next */
-			exports$2.readFloatLE = le ? readFloat_f32_cpy : readFloat_f32_rev;
-			/* istanbul ignore next */
-			exports$2.readFloatBE = le ? readFloat_f32_rev : readFloat_f32_cpy;
-		})();
-		else (function() {
-			function writeFloat_ieee754(writeUint, val, buf, pos) {
-				var sign = val < 0 ? 1 : 0;
-				if (sign) val = -val;
-				if (val === 0) writeUint(1 / val > 0 ? 0 : 2147483648, buf, pos);
-				else if (isNaN(val)) writeUint(2143289344, buf, pos);
-				else if (val > 34028234663852886e22) writeUint((sign << 31 | 2139095040) >>> 0, buf, pos);
-				else if (val < 11754943508222875e-54) writeUint((sign << 31 | Math.round(val / 1401298464324817e-60)) >>> 0, buf, pos);
-				else {
-					var exponent = Math.floor(Math.log(val) / Math.LN2), mantissa = Math.round(val * Math.pow(2, -exponent) * 8388608) & 8388607;
-					writeUint((sign << 31 | exponent + 127 << 23 | mantissa) >>> 0, buf, pos);
-				}
-			}
-			exports$2.writeFloatLE = writeFloat_ieee754.bind(null, writeUintLE);
-			exports$2.writeFloatBE = writeFloat_ieee754.bind(null, writeUintBE);
-			function readFloat_ieee754(readUint, buf, pos) {
-				var uint = readUint(buf, pos), sign = (uint >> 31) * 2 + 1, exponent = uint >>> 23 & 255, mantissa = uint & 8388607;
-				return exponent === 255 ? mantissa ? NaN : sign * Infinity : exponent === 0 ? sign * 1401298464324817e-60 * mantissa : sign * Math.pow(2, exponent - 150) * (mantissa + 8388608);
-			}
-			exports$2.readFloatLE = readFloat_ieee754.bind(null, readUintLE);
-			exports$2.readFloatBE = readFloat_ieee754.bind(null, readUintBE);
-		})();
-		if (typeof Float64Array !== "undefined") (function() {
-			var f64 = new Float64Array([-0]), f8b = new Uint8Array(f64.buffer), le = f8b[7] === 128;
-			function writeDouble_f64_cpy(val, buf, pos) {
-				f64[0] = val;
-				buf[pos] = f8b[0];
-				buf[pos + 1] = f8b[1];
-				buf[pos + 2] = f8b[2];
-				buf[pos + 3] = f8b[3];
-				buf[pos + 4] = f8b[4];
-				buf[pos + 5] = f8b[5];
-				buf[pos + 6] = f8b[6];
-				buf[pos + 7] = f8b[7];
-			}
-			function writeDouble_f64_rev(val, buf, pos) {
-				f64[0] = val;
-				buf[pos] = f8b[7];
-				buf[pos + 1] = f8b[6];
-				buf[pos + 2] = f8b[5];
-				buf[pos + 3] = f8b[4];
-				buf[pos + 4] = f8b[3];
-				buf[pos + 5] = f8b[2];
-				buf[pos + 6] = f8b[1];
-				buf[pos + 7] = f8b[0];
-			}
-			/* istanbul ignore next */
-			exports$2.writeDoubleLE = le ? writeDouble_f64_cpy : writeDouble_f64_rev;
-			/* istanbul ignore next */
-			exports$2.writeDoubleBE = le ? writeDouble_f64_rev : writeDouble_f64_cpy;
-			function readDouble_f64_cpy(buf, pos) {
-				f8b[0] = buf[pos];
-				f8b[1] = buf[pos + 1];
-				f8b[2] = buf[pos + 2];
-				f8b[3] = buf[pos + 3];
-				f8b[4] = buf[pos + 4];
-				f8b[5] = buf[pos + 5];
-				f8b[6] = buf[pos + 6];
-				f8b[7] = buf[pos + 7];
-				return f64[0];
-			}
-			function readDouble_f64_rev(buf, pos) {
-				f8b[7] = buf[pos];
-				f8b[6] = buf[pos + 1];
-				f8b[5] = buf[pos + 2];
-				f8b[4] = buf[pos + 3];
-				f8b[3] = buf[pos + 4];
-				f8b[2] = buf[pos + 5];
-				f8b[1] = buf[pos + 6];
-				f8b[0] = buf[pos + 7];
-				return f64[0];
-			}
-			/* istanbul ignore next */
-			exports$2.readDoubleLE = le ? readDouble_f64_cpy : readDouble_f64_rev;
-			/* istanbul ignore next */
-			exports$2.readDoubleBE = le ? readDouble_f64_rev : readDouble_f64_cpy;
-		})();
-		else (function() {
-			function writeDouble_ieee754(writeUint, off0, off1, val, buf, pos) {
-				var sign = val < 0 ? 1 : 0;
-				if (sign) val = -val;
-				if (val === 0) {
-					writeUint(0, buf, pos + off0);
-					writeUint(1 / val > 0 ? 0 : 2147483648, buf, pos + off1);
-				} else if (isNaN(val)) {
-					writeUint(0, buf, pos + off0);
-					writeUint(2146959360, buf, pos + off1);
-				} else if (val > 17976931348623157e292) {
-					writeUint(0, buf, pos + off0);
-					writeUint((sign << 31 | 2146435072) >>> 0, buf, pos + off1);
-				} else {
-					var mantissa;
-					if (val < 22250738585072014e-324) {
-						mantissa = val / 5e-324;
-						writeUint(mantissa >>> 0, buf, pos + off0);
-						writeUint((sign << 31 | mantissa / 4294967296) >>> 0, buf, pos + off1);
-					} else {
-						var exponent = Math.floor(Math.log(val) / Math.LN2);
-						if (exponent === 1024) exponent = 1023;
-						mantissa = val * Math.pow(2, -exponent);
-						writeUint(mantissa * 4503599627370496 >>> 0, buf, pos + off0);
-						writeUint((sign << 31 | exponent + 1023 << 20 | mantissa * 1048576 & 1048575) >>> 0, buf, pos + off1);
-					}
-				}
-			}
-			exports$2.writeDoubleLE = writeDouble_ieee754.bind(null, writeUintLE, 0, 4);
-			exports$2.writeDoubleBE = writeDouble_ieee754.bind(null, writeUintBE, 4, 0);
-			function readDouble_ieee754(readUint, off0, off1, buf, pos) {
-				var lo = readUint(buf, pos + off0), hi = readUint(buf, pos + off1);
-				var sign = (hi >> 31) * 2 + 1, exponent = hi >>> 20 & 2047, mantissa = 4294967296 * (hi & 1048575) + lo;
-				return exponent === 2047 ? mantissa ? NaN : sign * Infinity : exponent === 0 ? sign * 5e-324 * mantissa : sign * Math.pow(2, exponent - 1075) * (mantissa + 4503599627370496);
-			}
-			exports$2.readDoubleLE = readDouble_ieee754.bind(null, readUintLE, 0, 4);
-			exports$2.readDoubleBE = readDouble_ieee754.bind(null, readUintBE, 4, 0);
-		})();
-		return exports$2;
-	}
-	function writeUintLE(val, buf, pos) {
-		buf[pos] = val & 255;
-		buf[pos + 1] = val >>> 8 & 255;
-		buf[pos + 2] = val >>> 16 & 255;
-		buf[pos + 3] = val >>> 24;
-	}
-	function writeUintBE(val, buf, pos) {
-		buf[pos] = val >>> 24;
-		buf[pos + 1] = val >>> 16 & 255;
-		buf[pos + 2] = val >>> 8 & 255;
-		buf[pos + 3] = val & 255;
-	}
-	function readUintLE(buf, pos) {
-		return (buf[pos] | buf[pos + 1] << 8 | buf[pos + 2] << 16 | buf[pos + 3] << 24) >>> 0;
-	}
-	function readUintBE(buf, pos) {
-		return (buf[pos] << 24 | buf[pos + 1] << 16 | buf[pos + 2] << 8 | buf[pos + 3]) >>> 0;
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/inquire.js
-var require_inquire$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = inquire;
-	/**
-	* Requires a module only if available.
-	* @memberof util
-	* @param {string} moduleName Module to require
-	* @returns {?Object} Required module if available and not empty, otherwise `null`
-	*/
-	function inquire(moduleName) {
-		try {
-			if (typeof __require !== "function") return null;
-			var mod = __require(moduleName);
-			if (mod && (mod.length || Object.keys(mod).length)) return mod;
-			return null;
-		} catch (err) {
-			return null;
-		}
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/utf8.js
-var require_utf8$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	/**
-	* A minimal UTF8 implementation for number arrays.
-	* @memberof util
-	* @namespace
-	*/
-	var utf8 = exports, replacementChar = "�";
-	/**
-	* Calculates the UTF8 byte length of a string.
-	* @param {string} string String
-	* @returns {number} Byte length
-	*/
-	utf8.length = function utf8_length(string) {
-		var len = 0, c = 0;
-		for (var i = 0; i < string.length; ++i) {
-			c = string.charCodeAt(i);
-			if (c < 128) len += 1;
-			else if (c < 2048) len += 2;
-			else if ((c & 64512) === 55296 && (string.charCodeAt(i + 1) & 64512) === 56320) {
-				++i;
-				len += 4;
-			} else len += 3;
-		}
-		return len;
-	};
-	/**
-	* Reads UTF8 bytes as a string.
-	* @param {Uint8Array} buffer Source buffer
-	* @param {number} start Source start
-	* @param {number} end Source end
-	* @returns {string} String read
-	*/
-	utf8.read = function utf8_read(buffer, start, end) {
-		if (end - start < 1) return "";
-		var str = "";
-		for (var i = start; i < end;) {
-			var t = buffer[i++];
-			if (t <= 127) str += String.fromCharCode(t);
-			else if (t >= 192 && t < 224) {
-				var c2 = (t & 31) << 6 | buffer[i++] & 63;
-				str += c2 >= 128 ? String.fromCharCode(c2) : replacementChar;
-			} else if (t >= 224 && t < 240) {
-				var c3 = (t & 15) << 12 | (buffer[i++] & 63) << 6 | buffer[i++] & 63;
-				str += c3 >= 2048 ? String.fromCharCode(c3) : replacementChar;
-			} else if (t >= 240) {
-				var t2 = (t & 7) << 18 | (buffer[i++] & 63) << 12 | (buffer[i++] & 63) << 6 | buffer[i++] & 63;
-				if (t2 < 65536 || t2 > 1114111) str += replacementChar;
-				else {
-					t2 -= 65536;
-					str += String.fromCharCode(55296 + (t2 >> 10));
-					str += String.fromCharCode(56320 + (t2 & 1023));
-				}
-			}
-		}
-		return str;
-	};
-	/**
-	* Writes a string as UTF8 bytes.
-	* @param {string} string Source string
-	* @param {Uint8Array} buffer Destination buffer
-	* @param {number} offset Destination offset
-	* @returns {number} Bytes written
-	*/
-	utf8.write = function utf8_write(string, buffer, offset) {
-		var start = offset, c1, c2;
-		for (var i = 0; i < string.length; ++i) {
-			c1 = string.charCodeAt(i);
-			if (c1 < 128) buffer[offset++] = c1;
-			else if (c1 < 2048) {
-				buffer[offset++] = c1 >> 6 | 192;
-				buffer[offset++] = c1 & 63 | 128;
-			} else if ((c1 & 64512) === 55296 && ((c2 = string.charCodeAt(i + 1)) & 64512) === 56320) {
-				c1 = 65536 + ((c1 & 1023) << 10) + (c2 & 1023);
-				++i;
-				buffer[offset++] = c1 >> 18 | 240;
-				buffer[offset++] = c1 >> 12 & 63 | 128;
-				buffer[offset++] = c1 >> 6 & 63 | 128;
-				buffer[offset++] = c1 & 63 | 128;
-			} else {
-				buffer[offset++] = c1 >> 12 | 224;
-				buffer[offset++] = c1 >> 6 & 63 | 128;
-				buffer[offset++] = c1 & 63 | 128;
-			}
-		}
-		return offset - start;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/pool.js
-var require_pool$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = pool;
-	/**
-	* An allocator as used by {@link util.pool}.
-	* @typedef PoolAllocator
-	* @type {function}
-	* @param {number} size Buffer size
-	* @returns {Uint8Array} Buffer
-	*/
-	/**
-	* A slicer as used by {@link util.pool}.
-	* @typedef PoolSlicer
-	* @type {function}
-	* @param {number} start Start offset
-	* @param {number} end End offset
-	* @returns {Uint8Array} Buffer slice
-	* @this {Uint8Array}
-	*/
-	/**
-	* A general purpose buffer pool.
-	* @memberof util
-	* @function
-	* @param {PoolAllocator} alloc Allocator
-	* @param {PoolSlicer} slice Slicer
-	* @param {number} [size=8192] Slab size
-	* @returns {PoolAllocator} Pooled allocator
-	*/
-	function pool(alloc, slice, size) {
-		var SIZE = size || 8192;
-		var MAX = SIZE >>> 1;
-		var slab = null;
-		var offset = SIZE;
-		return function pool_alloc(size) {
-			if (size < 1 || size > MAX) return alloc(size);
-			if (offset + size > SIZE) {
-				slab = alloc(SIZE);
-				offset = 0;
-			}
-			var buf = slice.call(slab, offset, offset += size);
-			if (offset & 7) offset = (offset | 7) + 1;
-			return buf;
-		};
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/longbits.js
-var require_longbits$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = LongBits;
-	var util = require_minimal$1();
-	/**
-	* Constructs new long bits.
-	* @classdesc Helper class for working with the low and high bits of a 64 bit value.
-	* @memberof util
-	* @constructor
-	* @param {number} lo Low 32 bits, unsigned
-	* @param {number} hi High 32 bits, unsigned
-	*/
-	function LongBits(lo, hi) {
-		/**
-		* Low bits.
-		* @type {number}
-		*/
-		this.lo = lo >>> 0;
-		/**
-		* High bits.
-		* @type {number}
-		*/
-		this.hi = hi >>> 0;
-	}
-	/**
-	* Zero bits.
-	* @memberof util.LongBits
-	* @type {util.LongBits}
-	*/
-	var zero = LongBits.zero = new LongBits(0, 0);
-	zero.toNumber = function() {
-		return 0;
-	};
-	zero.zzEncode = zero.zzDecode = function() {
-		return this;
-	};
-	zero.length = function() {
-		return 1;
-	};
-	/**
-	* Zero hash.
-	* @memberof util.LongBits
-	* @type {string}
-	*/
-	var zeroHash = LongBits.zeroHash = "\0\0\0\0\0\0\0\0";
-	/**
-	* Constructs new long bits from the specified number.
-	* @param {number} value Value
-	* @returns {util.LongBits} Instance
-	*/
-	LongBits.fromNumber = function fromNumber(value) {
-		if (value === 0) return zero;
-		var sign = value < 0;
-		if (sign) value = -value;
-		var lo = value >>> 0, hi = (value - lo) / 4294967296 >>> 0;
-		if (sign) {
-			hi = ~hi >>> 0;
-			lo = ~lo >>> 0;
-			if (++lo > 4294967295) {
-				lo = 0;
-				if (++hi > 4294967295) hi = 0;
-			}
-		}
-		return new LongBits(lo, hi);
-	};
-	/**
-	* Constructs new long bits from a number, long or string.
-	* @param {Long|number|string} value Value
-	* @returns {util.LongBits} Instance
-	*/
-	LongBits.from = function from(value) {
-		if (typeof value === "number") return LongBits.fromNumber(value);
-		if (util.isString(value))
- /* istanbul ignore else */
-		if (util.Long) value = util.Long.fromString(value);
-		else return LongBits.fromNumber(parseInt(value, 10));
-		return value.low || value.high ? new LongBits(value.low >>> 0, value.high >>> 0) : zero;
-	};
-	/**
-	* Converts this long bits to a possibly unsafe JavaScript number.
-	* @param {boolean} [unsigned=false] Whether unsigned or not
-	* @returns {number} Possibly unsafe number
-	*/
-	LongBits.prototype.toNumber = function toNumber(unsigned) {
-		if (!unsigned && this.hi >>> 31) {
-			var lo = ~this.lo + 1 >>> 0, hi = ~this.hi >>> 0;
-			if (!lo) hi = hi + 1 >>> 0;
-			return -(lo + hi * 4294967296);
-		}
-		return this.lo + this.hi * 4294967296;
-	};
-	/**
-	* Converts this long bits to a long.
-	* @param {boolean} [unsigned=false] Whether unsigned or not
-	* @returns {Long} Long
-	*/
-	LongBits.prototype.toLong = function toLong(unsigned) {
-		return util.Long ? new util.Long(this.lo | 0, this.hi | 0, Boolean(unsigned)) : {
-			low: this.lo | 0,
-			high: this.hi | 0,
-			unsigned: Boolean(unsigned)
-		};
-	};
-	var charCodeAt = String.prototype.charCodeAt;
-	/**
-	* Constructs new long bits from the specified 8 characters long hash.
-	* @param {string} hash Hash
-	* @returns {util.LongBits} Bits
-	*/
-	LongBits.fromHash = function fromHash(hash) {
-		if (hash === zeroHash) return zero;
-		return new LongBits((charCodeAt.call(hash, 0) | charCodeAt.call(hash, 1) << 8 | charCodeAt.call(hash, 2) << 16 | charCodeAt.call(hash, 3) << 24) >>> 0, (charCodeAt.call(hash, 4) | charCodeAt.call(hash, 5) << 8 | charCodeAt.call(hash, 6) << 16 | charCodeAt.call(hash, 7) << 24) >>> 0);
-	};
-	/**
-	* Converts this long bits to a 8 characters long hash.
-	* @returns {string} Hash
-	*/
-	LongBits.prototype.toHash = function toHash() {
-		return String.fromCharCode(this.lo & 255, this.lo >>> 8 & 255, this.lo >>> 16 & 255, this.lo >>> 24, this.hi & 255, this.hi >>> 8 & 255, this.hi >>> 16 & 255, this.hi >>> 24);
-	};
-	/**
-	* Zig-zag encodes this long bits.
-	* @returns {util.LongBits} `this`
-	*/
-	LongBits.prototype.zzEncode = function zzEncode() {
-		var mask = this.hi >> 31;
-		this.hi = ((this.hi << 1 | this.lo >>> 31) ^ mask) >>> 0;
-		this.lo = (this.lo << 1 ^ mask) >>> 0;
-		return this;
-	};
-	/**
-	* Zig-zag decodes this long bits.
-	* @returns {util.LongBits} `this`
-	*/
-	LongBits.prototype.zzDecode = function zzDecode() {
-		var mask = -(this.lo & 1);
-		this.lo = ((this.lo >>> 1 | this.hi << 31) ^ mask) >>> 0;
-		this.hi = (this.hi >>> 1 ^ mask) >>> 0;
-		return this;
-	};
-	/**
-	* Calculates the length of this longbits when encoded as a varint.
-	* @returns {number} Length
-	*/
-	LongBits.prototype.length = function length() {
-		var part0 = this.lo, part1 = (this.lo >>> 28 | this.hi << 4) >>> 0, part2 = this.hi >>> 24;
-		return part2 === 0 ? part1 === 0 ? part0 < 16384 ? part0 < 128 ? 1 : 2 : part0 < 2097152 ? 3 : 4 : part1 < 16384 ? part1 < 128 ? 5 : 6 : part1 < 2097152 ? 7 : 8 : part2 < 128 ? 9 : 10;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/minimal.js
-var require_minimal$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	var util = exports;
-	util.asPromise = require_aspromise$1();
-	util.base64 = require_base64$1();
-	util.EventEmitter = require_eventemitter$1();
-	util.float = require_float$1();
-	util.inquire = require_inquire$1();
-	util.utf8 = require_utf8$1();
-	util.pool = require_pool$1();
-	util.LongBits = require_longbits$1();
-	/**
-	* Whether running within node or not.
-	* @memberof util
-	* @type {boolean}
-	*/
-	util.isNode = Boolean(typeof global !== "undefined" && global && global.process && global.process.versions && global.process.versions.node);
-	/**
-	* Global object reference.
-	* @memberof util
-	* @type {Object}
-	*/
-	util.global = util.isNode && global || typeof window !== "undefined" && window || typeof self !== "undefined" && self || exports;
-	/**
-	* An immuable empty array.
-	* @memberof util
-	* @type {Array.<*>}
-	* @const
-	*/
-	util.emptyArray = Object.freeze ? Object.freeze([]) : 	/* istanbul ignore next */ [];
-	/**
-	* An immutable empty object.
-	* @type {Object}
-	* @const
-	*/
-	util.emptyObject = Object.freeze ? Object.freeze({}) : 	/* istanbul ignore next */ {};
-	/**
-	* Tests if the specified value is an integer.
-	* @function
-	* @param {*} value Value to test
-	* @returns {boolean} `true` if the value is an integer
-	*/
-	util.isInteger = Number.isInteger || function isInteger(value) {
-		return typeof value === "number" && isFinite(value) && Math.floor(value) === value;
-	};
-	/**
-	* Tests if the specified value is a string.
-	* @param {*} value Value to test
-	* @returns {boolean} `true` if the value is a string
-	*/
-	util.isString = function isString(value) {
-		return typeof value === "string" || value instanceof String;
-	};
-	/**
-	* Tests if the specified value is a non-null object.
-	* @param {*} value Value to test
-	* @returns {boolean} `true` if the value is a non-null object
-	*/
-	util.isObject = function isObject(value) {
-		return value && typeof value === "object";
-	};
-	/**
-	* Checks if a property on a message is considered to be present.
-	* This is an alias of {@link util.isSet}.
-	* @function
-	* @param {Object} obj Plain object or message instance
-	* @param {string} prop Property name
-	* @returns {boolean} `true` if considered to be present, otherwise `false`
-	*/
-	util.isset = util.isSet = function isSet(obj, prop) {
-		var value = obj[prop];
-		if (value != null && obj.hasOwnProperty(prop)) return typeof value !== "object" || (Array.isArray(value) ? value.length : Object.keys(value).length) > 0;
-		return false;
-	};
-	/**
-	* Any compatible Buffer instance.
-	* This is a minimal stand-alone definition of a Buffer instance. The actual type is that exported by node's typings.
-	* @interface Buffer
-	* @extends Uint8Array
-	*/
-	/**
-	* Node's Buffer class if available.
-	* @type {Constructor<Buffer>}
-	*/
-	util.Buffer = (function() {
-		try {
-			var Buffer = util.inquire("buffer").Buffer;
-			return Buffer.prototype.utf8Write ? Buffer : 			/* istanbul ignore next */ null;
-		} catch (e) {
-			/* istanbul ignore next */
-			return null;
-		}
-	})();
-	util._Buffer_from = null;
-	util._Buffer_allocUnsafe = null;
-	/**
-	* Creates a new buffer of whatever type supported by the environment.
-	* @param {number|number[]} [sizeOrArray=0] Buffer size or number array
-	* @returns {Uint8Array|Buffer} Buffer
-	*/
-	util.newBuffer = function newBuffer(sizeOrArray) {
-		/* istanbul ignore next */
-		return typeof sizeOrArray === "number" ? util.Buffer ? util._Buffer_allocUnsafe(sizeOrArray) : new util.Array(sizeOrArray) : util.Buffer ? util._Buffer_from(sizeOrArray) : typeof Uint8Array === "undefined" ? sizeOrArray : new Uint8Array(sizeOrArray);
-	};
-	/**
-	* Array implementation used in the browser. `Uint8Array` if supported, otherwise `Array`.
-	* @type {Constructor<Uint8Array>}
-	*/
-	util.Array = typeof Uint8Array !== "undefined" ? Uint8Array : Array;
-	/**
-	* Any compatible Long instance.
-	* This is a minimal stand-alone definition of a Long instance. The actual type is that exported by long.js.
-	* @interface Long
-	* @property {number} low Low bits
-	* @property {number} high High bits
-	* @property {boolean} unsigned Whether unsigned or not
-	*/
-	/**
-	* Long.js's Long class if available.
-	* @type {Constructor<Long>}
-	*/
-	util.Long = util.global.dcodeIO && util.global.dcodeIO.Long || util.global.Long || util.inquire("long");
-	/**
-	* Regular expression used to verify 2 bit (`bool`) map keys.
-	* @type {RegExp}
-	* @const
-	*/
-	util.key2Re = /^true|false|0|1$/;
-	/**
-	* Regular expression used to verify 32 bit (`int32` etc.) map keys.
-	* @type {RegExp}
-	* @const
-	*/
-	util.key32Re = /^-?(?:0|[1-9][0-9]*)$/;
-	/**
-	* Regular expression used to verify 64 bit (`int64` etc.) map keys.
-	* @type {RegExp}
-	* @const
-	*/
-	util.key64Re = /^(?:[\\x00-\\xff]{8}|-?(?:0|[1-9][0-9]*))$/;
-	/**
-	* Converts a number or long to an 8 characters long hash string.
-	* @param {Long|number} value Value to convert
-	* @returns {string} Hash
-	*/
-	util.longToHash = function longToHash(value) {
-		return value ? util.LongBits.from(value).toHash() : util.LongBits.zeroHash;
-	};
-	/**
-	* Converts an 8 characters long hash string to a long or number.
-	* @param {string} hash Hash
-	* @param {boolean} [unsigned=false] Whether unsigned or not
-	* @returns {Long|number} Original value
-	*/
-	util.longFromHash = function longFromHash(hash, unsigned) {
-		var bits = util.LongBits.fromHash(hash);
-		if (util.Long) return util.Long.fromBits(bits.lo, bits.hi, unsigned);
-		return bits.toNumber(Boolean(unsigned));
-	};
-	/**
-	* Merges the properties of the source object into the destination object.
-	* @memberof util
-	* @param {Object.<string,*>} dst Destination object
-	* @param {Object.<string,*>} src Source object
-	* @param {boolean} [ifNotSet=false] Merges only if the key is not already set
-	* @returns {Object.<string,*>} Destination object
-	*/
-	function merge(dst, src, ifNotSet) {
-		for (var keys = Object.keys(src), i = 0; i < keys.length; ++i) if (dst[keys[i]] === void 0 || !ifNotSet) {
-			if (keys[i] !== "__proto__") dst[keys[i]] = src[keys[i]];
-		}
-		return dst;
-	}
-	util.merge = merge;
-	/**
-	* Recursion limit.
-	* @memberof util
-	* @type {number}
-	*/
-	util.recursionLimit = 100;
-	/**
-	* Makes a property safe for assignment as an own property.
-	* @memberof util
-	* @param {Object.<string,*>} obj Object
-	* @param {string} key Property key
-	* @returns {undefined}
-	*/
-	util.makeProp = function makeProp(obj, key) {
-		Object.defineProperty(obj, key, {
-			enumerable: true,
-			configurable: true,
-			writable: true
-		});
-	};
-	/**
-	* Converts the first character of a string to lower case.
-	* @param {string} str String to convert
-	* @returns {string} Converted string
-	*/
-	util.lcFirst = function lcFirst(str) {
-		return str.charAt(0).toLowerCase() + str.substring(1);
-	};
-	/**
-	* Creates a custom error constructor.
-	* @memberof util
-	* @param {string} name Error name
-	* @returns {Constructor<Error>} Custom error constructor
-	*/
-	function newError(name) {
-		function CustomError(message, properties) {
-			if (!(this instanceof CustomError)) return new CustomError(message, properties);
-			Object.defineProperty(this, "message", { get: function() {
-				return message;
-			} });
-			/* istanbul ignore next */
-			if (Error.captureStackTrace) Error.captureStackTrace(this, CustomError);
-			else Object.defineProperty(this, "stack", { value: (/* @__PURE__ */ new Error()).stack || "" });
-			if (properties) merge(this, properties);
-		}
-		CustomError.prototype = Object.create(Error.prototype, {
-			constructor: {
-				value: CustomError,
-				writable: true,
-				enumerable: false,
-				configurable: true
-			},
-			name: {
-				get: function get() {
-					return name;
-				},
-				set: void 0,
-				enumerable: false,
-				configurable: true
-			},
-			toString: {
-				value: function value() {
-					return this.name + ": " + this.message;
-				},
-				writable: true,
-				enumerable: false,
-				configurable: true
-			}
-		});
-		return CustomError;
-	}
-	util.newError = newError;
-	/**
-	* Constructs a new protocol error.
-	* @classdesc Error subclass indicating a protocol specifc error.
-	* @memberof util
-	* @extends Error
-	* @template T extends Message<T>
-	* @constructor
-	* @param {string} message Error message
-	* @param {Object.<string,*>} [properties] Additional properties
-	* @example
-	* try {
-	*     MyMessage.decode(someBuffer); // throws if required fields are missing
-	* } catch (e) {
-	*     if (e instanceof ProtocolError && e.instance)
-	*         console.log("decoded so far: " + JSON.stringify(e.instance));
-	* }
-	*/
-	util.ProtocolError = newError("ProtocolError");
-	/**
-	* So far decoded message instance.
-	* @name util.ProtocolError#instance
-	* @type {Message<T>}
-	*/
-	/**
-	* A OneOf getter as returned by {@link util.oneOfGetter}.
-	* @typedef OneOfGetter
-	* @type {function}
-	* @returns {string|undefined} Set field name, if any
-	*/
-	/**
-	* Builds a getter for a oneof's present field name.
-	* @param {string[]} fieldNames Field names
-	* @returns {OneOfGetter} Unbound getter
-	*/
-	util.oneOfGetter = function getOneOf(fieldNames) {
-		var fieldMap = {};
-		for (var i = 0; i < fieldNames.length; ++i) fieldMap[fieldNames[i]] = 1;
-		/**
-		* @returns {string|undefined} Set field name, if any
-		* @this Object
-		* @ignore
-		*/
-		return function() {
-			for (var keys = Object.keys(this), i = keys.length - 1; i > -1; --i) if (fieldMap[keys[i]] === 1 && this[keys[i]] !== void 0 && this[keys[i]] !== null) return keys[i];
-		};
-	};
-	/**
-	* A OneOf setter as returned by {@link util.oneOfSetter}.
-	* @typedef OneOfSetter
-	* @type {function}
-	* @param {string|undefined} value Field name
-	* @returns {undefined}
-	*/
-	/**
-	* Builds a setter for a oneof's present field name.
-	* @param {string[]} fieldNames Field names
-	* @returns {OneOfSetter} Unbound setter
-	*/
-	util.oneOfSetter = function setOneOf(fieldNames) {
-		/**
-		* @param {string} name Field name
-		* @returns {undefined}
-		* @this Object
-		* @ignore
-		*/
-		return function(name) {
-			for (var i = 0; i < fieldNames.length; ++i) if (fieldNames[i] !== name) delete this[fieldNames[i]];
-		};
-	};
-	/**
-	* Default conversion options used for {@link Message#toJSON} implementations.
-	*
-	* These options are close to proto3's JSON mapping with the exception that internal types like Any are handled just like messages. More precisely:
-	*
-	* - Longs become strings
-	* - Enums become string keys
-	* - Bytes become base64 encoded strings
-	* - (Sub-)Messages become plain objects
-	* - Maps become plain objects with all string keys
-	* - Repeated fields become arrays
-	* - NaN and Infinity for float and double fields become strings
-	*
-	* @type {IConversionOptions}
-	* @see https://developers.google.com/protocol-buffers/docs/proto3?hl=en#json
-	*/
-	util.toJSONOptions = {
-		longs: String,
-		enums: String,
-		bytes: String,
-		json: true
-	};
-	util._configure = function() {
-		var Buffer = util.Buffer;
-		/* istanbul ignore if */
-		if (!Buffer) {
-			util._Buffer_from = util._Buffer_allocUnsafe = null;
-			return;
-		}
-		util._Buffer_from = Buffer.from !== Uint8Array.from && Buffer.from || function Buffer_from(value, encoding) {
-			return new Buffer(value, encoding);
-		};
-		util._Buffer_allocUnsafe = Buffer.allocUnsafe || function Buffer_allocUnsafe(size) {
-			return new Buffer(size);
-		};
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/writer.js
-var require_writer$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Writer;
-	var util = require_minimal$1();
-	var BufferWriter;
-	var LongBits = util.LongBits, base64 = util.base64, utf8 = util.utf8;
-	/**
-	* Constructs a new writer operation instance.
-	* @classdesc Scheduled writer operation.
-	* @constructor
-	* @param {function(*, Uint8Array, number)} fn Function to call
-	* @param {number} len Value byte length
-	* @param {*} val Value to write
-	* @ignore
-	*/
-	function Op(fn, len, val) {
-		/**
-		* Function to call.
-		* @type {function(Uint8Array, number, *)}
-		*/
-		this.fn = fn;
-		/**
-		* Value byte length.
-		* @type {number}
-		*/
-		this.len = len;
-		/**
-		* Next operation.
-		* @type {Writer.Op|undefined}
-		*/
-		this.next = void 0;
-		/**
-		* Value to write.
-		* @type {*}
-		*/
-		this.val = val;
-	}
-	/* istanbul ignore next */
-	function noop() {}
-	/**
-	* Constructs a new writer state instance.
-	* @classdesc Copied writer state.
-	* @memberof Writer
-	* @constructor
-	* @param {Writer} writer Writer to copy state from
-	* @ignore
-	*/
-	function State(writer) {
-		/**
-		* Current head.
-		* @type {Writer.Op}
-		*/
-		this.head = writer.head;
-		/**
-		* Current tail.
-		* @type {Writer.Op}
-		*/
-		this.tail = writer.tail;
-		/**
-		* Current buffer length.
-		* @type {number}
-		*/
-		this.len = writer.len;
-		/**
-		* Next state.
-		* @type {State|null}
-		*/
-		this.next = writer.states;
-	}
-	/**
-	* Constructs a new writer instance.
-	* @classdesc Wire format writer using `Uint8Array` if available, otherwise `Array`.
-	* @constructor
-	*/
-	function Writer() {
-		/**
-		* Current length.
-		* @type {number}
-		*/
-		this.len = 0;
-		/**
-		* Operations head.
-		* @type {Object}
-		*/
-		this.head = new Op(noop, 0, 0);
-		/**
-		* Operations tail
-		* @type {Object}
-		*/
-		this.tail = this.head;
-		/**
-		* Linked forked states.
-		* @type {Object|null}
-		*/
-		this.states = null;
-	}
-	var create = function create() {
-		return util.Buffer ? function create_buffer_setup() {
-			return (Writer.create = function create_buffer() {
-				return new BufferWriter();
-			})();
-		} : function create_array() {
-			return new Writer();
-		};
-	};
-	/**
-	* Creates a new writer.
-	* @function
-	* @returns {BufferWriter|Writer} A {@link BufferWriter} when Buffers are supported, otherwise a {@link Writer}
-	*/
-	Writer.create = create();
-	/**
-	* Allocates a buffer of the specified size.
-	* @param {number} size Buffer size
-	* @returns {Uint8Array} Buffer
-	*/
-	Writer.alloc = function alloc(size) {
-		return new util.Array(size);
-	};
-	/* istanbul ignore else */
-	if (util.Array !== Array) Writer.alloc = util.pool(Writer.alloc, util.Array.prototype.subarray);
-	/**
-	* Pushes a new operation to the queue.
-	* @param {function(Uint8Array, number, *)} fn Function to call
-	* @param {number} len Value byte length
-	* @param {number} val Value to write
-	* @returns {Writer} `this`
-	* @private
-	*/
-	Writer.prototype._push = function push(fn, len, val) {
-		this.tail = this.tail.next = new Op(fn, len, val);
-		this.len += len;
-		return this;
-	};
-	function writeByte(val, buf, pos) {
-		buf[pos] = val & 255;
-	}
-	function writeVarint32(val, buf, pos) {
-		while (val > 127) {
-			buf[pos++] = val & 127 | 128;
-			val >>>= 7;
-		}
-		buf[pos] = val;
-	}
-	/**
-	* Constructs a new varint writer operation instance.
-	* @classdesc Scheduled varint writer operation.
-	* @extends Op
-	* @constructor
-	* @param {number} len Value byte length
-	* @param {number} val Value to write
-	* @ignore
-	*/
-	function VarintOp(len, val) {
-		this.len = len;
-		this.next = void 0;
-		this.val = val;
-	}
-	VarintOp.prototype = Object.create(Op.prototype);
-	VarintOp.prototype.fn = writeVarint32;
-	/**
-	* Writes an unsigned 32 bit value as a varint.
-	* @param {number} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.uint32 = function write_uint32(value) {
-		this.len += (this.tail = this.tail.next = new VarintOp((value = value >>> 0) < 128 ? 1 : value < 16384 ? 2 : value < 2097152 ? 3 : value < 268435456 ? 4 : 5, value)).len;
-		return this;
-	};
-	/**
-	* Writes a signed 32 bit value as a varint.
-	* @function
-	* @param {number} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.int32 = function write_int32(value) {
-		return value < 0 ? this._push(writeVarint64, 10, LongBits.fromNumber(value)) : this.uint32(value);
-	};
-	/**
-	* Writes a 32 bit value as a varint, zig-zag encoded.
-	* @param {number} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.sint32 = function write_sint32(value) {
-		return this.uint32((value << 1 ^ value >> 31) >>> 0);
-	};
-	function writeVarint64(val, buf, pos) {
-		while (val.hi) {
-			buf[pos++] = val.lo & 127 | 128;
-			val.lo = (val.lo >>> 7 | val.hi << 25) >>> 0;
-			val.hi >>>= 7;
-		}
-		while (val.lo > 127) {
-			buf[pos++] = val.lo & 127 | 128;
-			val.lo = val.lo >>> 7;
-		}
-		buf[pos++] = val.lo;
-	}
-	/**
-	* Writes an unsigned 64 bit value as a varint.
-	* @param {Long|number|string} value Value to write
-	* @returns {Writer} `this`
-	* @throws {TypeError} If `value` is a string and no long library is present.
-	*/
-	Writer.prototype.uint64 = function write_uint64(value) {
-		var bits = LongBits.from(value);
-		return this._push(writeVarint64, bits.length(), bits);
-	};
-	/**
-	* Writes a signed 64 bit value as a varint.
-	* @function
-	* @param {Long|number|string} value Value to write
-	* @returns {Writer} `this`
-	* @throws {TypeError} If `value` is a string and no long library is present.
-	*/
-	Writer.prototype.int64 = Writer.prototype.uint64;
-	/**
-	* Writes a signed 64 bit value as a varint, zig-zag encoded.
-	* @param {Long|number|string} value Value to write
-	* @returns {Writer} `this`
-	* @throws {TypeError} If `value` is a string and no long library is present.
-	*/
-	Writer.prototype.sint64 = function write_sint64(value) {
-		var bits = LongBits.from(value).zzEncode();
-		return this._push(writeVarint64, bits.length(), bits);
-	};
-	/**
-	* Writes a boolish value as a varint.
-	* @param {boolean} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.bool = function write_bool(value) {
-		return this._push(writeByte, 1, value ? 1 : 0);
-	};
-	function writeFixed32(val, buf, pos) {
-		buf[pos] = val & 255;
-		buf[pos + 1] = val >>> 8 & 255;
-		buf[pos + 2] = val >>> 16 & 255;
-		buf[pos + 3] = val >>> 24;
-	}
-	/**
-	* Writes an unsigned 32 bit value as fixed 32 bits.
-	* @param {number} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.fixed32 = function write_fixed32(value) {
-		return this._push(writeFixed32, 4, value >>> 0);
-	};
-	/**
-	* Writes a signed 32 bit value as fixed 32 bits.
-	* @function
-	* @param {number} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.sfixed32 = Writer.prototype.fixed32;
-	/**
-	* Writes an unsigned 64 bit value as fixed 64 bits.
-	* @param {Long|number|string} value Value to write
-	* @returns {Writer} `this`
-	* @throws {TypeError} If `value` is a string and no long library is present.
-	*/
-	Writer.prototype.fixed64 = function write_fixed64(value) {
-		var bits = LongBits.from(value);
-		return this._push(writeFixed32, 4, bits.lo)._push(writeFixed32, 4, bits.hi);
-	};
-	/**
-	* Writes a signed 64 bit value as fixed 64 bits.
-	* @function
-	* @param {Long|number|string} value Value to write
-	* @returns {Writer} `this`
-	* @throws {TypeError} If `value` is a string and no long library is present.
-	*/
-	Writer.prototype.sfixed64 = Writer.prototype.fixed64;
-	/**
-	* Writes a float (32 bit).
-	* @function
-	* @param {number} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.float = function write_float(value) {
-		return this._push(util.float.writeFloatLE, 4, value);
-	};
-	/**
-	* Writes a double (64 bit float).
-	* @function
-	* @param {number} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.double = function write_double(value) {
-		return this._push(util.float.writeDoubleLE, 8, value);
-	};
-	var writeBytes = util.Array.prototype.set ? function writeBytes_set(val, buf, pos) {
-		buf.set(val, pos);
-	} : function writeBytes_for(val, buf, pos) {
-		for (var i = 0; i < val.length; ++i) buf[pos + i] = val[i];
-	};
-	/**
-	* Writes a sequence of bytes.
-	* @param {Uint8Array|string} value Buffer or base64 encoded string to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.bytes = function write_bytes(value) {
-		var len = value.length >>> 0;
-		if (!len) return this._push(writeByte, 1, 0);
-		if (util.isString(value)) {
-			var buf = Writer.alloc(len = base64.length(value));
-			base64.decode(value, buf, 0);
-			value = buf;
-		}
-		return this.uint32(len)._push(writeBytes, len, value);
-	};
-	/**
-	* Writes a string.
-	* @param {string} value Value to write
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.string = function write_string(value) {
-		var len = utf8.length(value);
-		return len ? this.uint32(len)._push(utf8.write, len, value) : this._push(writeByte, 1, 0);
-	};
-	/**
-	* Forks this writer's state by pushing it to a stack.
-	* Calling {@link Writer#reset|reset} or {@link Writer#ldelim|ldelim} resets the writer to the previous state.
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.fork = function fork() {
-		this.states = new State(this);
-		this.head = this.tail = new Op(noop, 0, 0);
-		this.len = 0;
-		return this;
-	};
-	/**
-	* Resets this instance to the last state.
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.reset = function reset() {
-		if (this.states) {
-			this.head = this.states.head;
-			this.tail = this.states.tail;
-			this.len = this.states.len;
-			this.states = this.states.next;
-		} else {
-			this.head = this.tail = new Op(noop, 0, 0);
-			this.len = 0;
-		}
-		return this;
-	};
-	/**
-	* Resets to the last state and appends the fork state's current write length as a varint followed by its operations.
-	* @returns {Writer} `this`
-	*/
-	Writer.prototype.ldelim = function ldelim() {
-		var head = this.head, tail = this.tail, len = this.len;
-		this.reset().uint32(len);
-		if (len) {
-			this.tail.next = head.next;
-			this.tail = tail;
-			this.len += len;
-		}
-		return this;
-	};
-	/**
-	* Finishes the write operation.
-	* @returns {Uint8Array} Finished buffer
-	*/
-	Writer.prototype.finish = function finish() {
-		var head = this.head.next, buf = this.constructor.alloc(this.len), pos = 0;
-		while (head) {
-			head.fn(head.val, buf, pos);
-			pos += head.len;
-			head = head.next;
-		}
-		return buf;
-	};
-	Writer._configure = function(BufferWriter_) {
-		BufferWriter = BufferWriter_;
-		Writer.create = create();
-		BufferWriter._configure();
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/writer_buffer.js
-var require_writer_buffer$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = BufferWriter;
-	var Writer = require_writer$1();
-	(BufferWriter.prototype = Object.create(Writer.prototype)).constructor = BufferWriter;
-	var util = require_minimal$1();
-	/**
-	* Constructs a new buffer writer instance.
-	* @classdesc Wire format writer using node buffers.
-	* @extends Writer
-	* @constructor
-	*/
-	function BufferWriter() {
-		Writer.call(this);
-	}
-	BufferWriter._configure = function() {
-		/**
-		* Allocates a buffer of the specified size.
-		* @function
-		* @param {number} size Buffer size
-		* @returns {Buffer} Buffer
-		*/
-		BufferWriter.alloc = util._Buffer_allocUnsafe;
-		BufferWriter.writeBytesBuffer = util.Buffer && util.Buffer.prototype instanceof Uint8Array && util.Buffer.prototype.set.name === "set" ? function writeBytesBuffer_set(val, buf, pos) {
-			buf.set(val, pos);
-		} : function writeBytesBuffer_copy(val, buf, pos) {
-			if (val.copy) val.copy(buf, pos, 0, val.length);
-			else for (var i = 0; i < val.length;) buf[pos++] = val[i++];
-		};
-	};
-	/**
-	* @override
-	*/
-	BufferWriter.prototype.bytes = function write_bytes_buffer(value) {
-		if (util.isString(value)) value = util._Buffer_from(value, "base64");
-		var len = value.length >>> 0;
-		this.uint32(len);
-		if (len) this._push(BufferWriter.writeBytesBuffer, len, value);
-		return this;
-	};
-	function writeStringBuffer(val, buf, pos) {
-		if (val.length < 40) util.utf8.write(val, buf, pos);
-		else if (buf.utf8Write) buf.utf8Write(val, pos);
-		else buf.write(val, pos);
-	}
-	/**
-	* @override
-	*/
-	BufferWriter.prototype.string = function write_string_buffer(value) {
-		var len = util.Buffer.byteLength(value);
-		this.uint32(len);
-		if (len) this._push(writeStringBuffer, len, value);
-		return this;
-	};
-	/**
-	* Finishes the write operation.
-	* @name BufferWriter#finish
-	* @function
-	* @returns {Buffer} Finished buffer
-	*/
-	BufferWriter._configure();
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/reader.js
-var require_reader$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Reader;
-	var util = require_minimal$1();
-	var BufferReader;
-	var LongBits = util.LongBits, utf8 = util.utf8;
-	/* istanbul ignore next */
-	function indexOutOfRange(reader, writeLength) {
-		return RangeError("index out of range: " + reader.pos + " + " + (writeLength || 1) + " > " + reader.len);
-	}
-	/**
-	* Constructs a new reader instance using the specified buffer.
-	* @classdesc Wire format reader using `Uint8Array` if available, otherwise `Array`.
-	* @constructor
-	* @param {Uint8Array} buffer Buffer to read from
-	*/
-	function Reader(buffer) {
-		/**
-		* Read buffer.
-		* @type {Uint8Array}
-		*/
-		this.buf = buffer;
-		/**
-		* Read buffer position.
-		* @type {number}
-		*/
-		this.pos = 0;
-		/**
-		* Read buffer length.
-		* @type {number}
-		*/
-		this.len = buffer.length;
-	}
-	var create_array = typeof Uint8Array !== "undefined" ? function create_typed_array(buffer) {
-		if (buffer instanceof Uint8Array || Array.isArray(buffer)) return new Reader(buffer);
-		throw Error("illegal buffer");
-	} : function create_array(buffer) {
-		if (Array.isArray(buffer)) return new Reader(buffer);
-		throw Error("illegal buffer");
-	};
-	var create = function create() {
-		return util.Buffer ? function create_buffer_setup(buffer) {
-			return (Reader.create = function create_buffer(buffer) {
-				return util.Buffer.isBuffer(buffer) ? new BufferReader(buffer) : create_array(buffer);
-			})(buffer);
-		} : create_array;
-	};
-	/**
-	* Creates a new reader using the specified buffer.
-	* @function
-	* @param {Uint8Array|Buffer} buffer Buffer to read from
-	* @returns {Reader|BufferReader} A {@link BufferReader} if `buffer` is a Buffer, otherwise a {@link Reader}
-	* @throws {Error} If `buffer` is not a valid buffer
-	*/
-	Reader.create = create();
-	Reader.prototype._slice = util.Array.prototype.subarray || util.Array.prototype.slice;
-	/**
-	* Reads a varint as an unsigned 32 bit value.
-	* @function
-	* @returns {number} Value read
-	*/
-	Reader.prototype.uint32 = (function read_uint32_setup() {
-		var value = 4294967295;
-		return function read_uint32() {
-			value = (this.buf[this.pos] & 127) >>> 0;
-			if (this.buf[this.pos++] < 128) return value;
-			value = (value | (this.buf[this.pos] & 127) << 7) >>> 0;
-			if (this.buf[this.pos++] < 128) return value;
-			value = (value | (this.buf[this.pos] & 127) << 14) >>> 0;
-			if (this.buf[this.pos++] < 128) return value;
-			value = (value | (this.buf[this.pos] & 127) << 21) >>> 0;
-			if (this.buf[this.pos++] < 128) return value;
-			value = (value | (this.buf[this.pos] & 15) << 28) >>> 0;
-			if (this.buf[this.pos++] < 128) return value;
-			/* istanbul ignore if */
-			if ((this.pos += 5) > this.len) {
-				this.pos = this.len;
-				throw indexOutOfRange(this, 10);
-			}
-			return value;
-		};
-	})();
-	/**
-	* Reads a varint as a signed 32 bit value.
-	* @returns {number} Value read
-	*/
-	Reader.prototype.int32 = function read_int32() {
-		return this.uint32() | 0;
-	};
-	/**
-	* Reads a zig-zag encoded varint as a signed 32 bit value.
-	* @returns {number} Value read
-	*/
-	Reader.prototype.sint32 = function read_sint32() {
-		var value = this.uint32();
-		return value >>> 1 ^ -(value & 1) | 0;
-	};
-	function readLongVarint() {
-		var bits = new LongBits(0, 0);
-		var i = 0;
-		if (this.len - this.pos > 4) {
-			for (; i < 4; ++i) {
-				bits.lo = (bits.lo | (this.buf[this.pos] & 127) << i * 7) >>> 0;
-				if (this.buf[this.pos++] < 128) return bits;
-			}
-			bits.lo = (bits.lo | (this.buf[this.pos] & 127) << 28) >>> 0;
-			bits.hi = (bits.hi | (this.buf[this.pos] & 127) >> 4) >>> 0;
-			if (this.buf[this.pos++] < 128) return bits;
-			i = 0;
-		} else {
-			for (; i < 3; ++i) {
-				/* istanbul ignore if */
-				if (this.pos >= this.len) throw indexOutOfRange(this);
-				bits.lo = (bits.lo | (this.buf[this.pos] & 127) << i * 7) >>> 0;
-				if (this.buf[this.pos++] < 128) return bits;
-			}
-			bits.lo = (bits.lo | (this.buf[this.pos++] & 127) << i * 7) >>> 0;
-			return bits;
-		}
-		if (this.len - this.pos > 4) for (; i < 5; ++i) {
-			bits.hi = (bits.hi | (this.buf[this.pos] & 127) << i * 7 + 3) >>> 0;
-			if (this.buf[this.pos++] < 128) return bits;
-		}
-		else for (; i < 5; ++i) {
-			/* istanbul ignore if */
-			if (this.pos >= this.len) throw indexOutOfRange(this);
-			bits.hi = (bits.hi | (this.buf[this.pos] & 127) << i * 7 + 3) >>> 0;
-			if (this.buf[this.pos++] < 128) return bits;
-		}
-		/* istanbul ignore next */
-		throw Error("invalid varint encoding");
-	}
-	/**
-	* Reads a varint as a signed 64 bit value.
-	* @name Reader#int64
-	* @function
-	* @returns {Long} Value read
-	*/
-	/**
-	* Reads a varint as an unsigned 64 bit value.
-	* @name Reader#uint64
-	* @function
-	* @returns {Long} Value read
-	*/
-	/**
-	* Reads a zig-zag encoded varint as a signed 64 bit value.
-	* @name Reader#sint64
-	* @function
-	* @returns {Long} Value read
-	*/
-	/**
-	* Reads a varint as a boolean.
-	* @returns {boolean} Value read
-	*/
-	Reader.prototype.bool = function read_bool() {
-		return this.uint32() !== 0;
-	};
-	function readFixed32_end(buf, end) {
-		return (buf[end - 4] | buf[end - 3] << 8 | buf[end - 2] << 16 | buf[end - 1] << 24) >>> 0;
-	}
-	/**
-	* Reads fixed 32 bits as an unsigned 32 bit integer.
-	* @returns {number} Value read
-	*/
-	Reader.prototype.fixed32 = function read_fixed32() {
-		/* istanbul ignore if */
-		if (this.pos + 4 > this.len) throw indexOutOfRange(this, 4);
-		return readFixed32_end(this.buf, this.pos += 4);
-	};
-	/**
-	* Reads fixed 32 bits as a signed 32 bit integer.
-	* @returns {number} Value read
-	*/
-	Reader.prototype.sfixed32 = function read_sfixed32() {
-		/* istanbul ignore if */
-		if (this.pos + 4 > this.len) throw indexOutOfRange(this, 4);
-		return readFixed32_end(this.buf, this.pos += 4) | 0;
-	};
-	function readFixed64() {
-		/* istanbul ignore if */
-		if (this.pos + 8 > this.len) throw indexOutOfRange(this, 8);
-		return new LongBits(readFixed32_end(this.buf, this.pos += 4), readFixed32_end(this.buf, this.pos += 4));
-	}
-	/**
-	* Reads fixed 64 bits.
-	* @name Reader#fixed64
-	* @function
-	* @returns {Long} Value read
-	*/
-	/**
-	* Reads zig-zag encoded fixed 64 bits.
-	* @name Reader#sfixed64
-	* @function
-	* @returns {Long} Value read
-	*/
-	/**
-	* Reads a float (32 bit) as a number.
-	* @function
-	* @returns {number} Value read
-	*/
-	Reader.prototype.float = function read_float() {
-		/* istanbul ignore if */
-		if (this.pos + 4 > this.len) throw indexOutOfRange(this, 4);
-		var value = util.float.readFloatLE(this.buf, this.pos);
-		this.pos += 4;
-		return value;
-	};
-	/**
-	* Reads a double (64 bit float) as a number.
-	* @function
-	* @returns {number} Value read
-	*/
-	Reader.prototype.double = function read_double() {
-		/* istanbul ignore if */
-		if (this.pos + 8 > this.len) throw indexOutOfRange(this, 4);
-		var value = util.float.readDoubleLE(this.buf, this.pos);
-		this.pos += 8;
-		return value;
-	};
-	/**
-	* Reads a sequence of bytes preceeded by its length as a varint.
-	* @returns {Uint8Array} Value read
-	*/
-	Reader.prototype.bytes = function read_bytes() {
-		var length = this.uint32(), start = this.pos, end = this.pos + length;
-		/* istanbul ignore if */
-		if (end > this.len) throw indexOutOfRange(this, length);
-		this.pos += length;
-		if (Array.isArray(this.buf)) return this.buf.slice(start, end);
-		if (start === end) {
-			var nativeBuffer = util.Buffer;
-			return nativeBuffer ? nativeBuffer.alloc(0) : new this.buf.constructor(0);
-		}
-		return this._slice.call(this.buf, start, end);
-	};
-	/**
-	* Reads a string preceeded by its byte length as a varint.
-	* @returns {string} Value read
-	*/
-	Reader.prototype.string = function read_string() {
-		var bytes = this.bytes();
-		return utf8.read(bytes, 0, bytes.length);
-	};
-	/**
-	* Skips the specified number of bytes if specified, otherwise skips a varint.
-	* @param {number} [length] Length if known, otherwise a varint is assumed
-	* @returns {Reader} `this`
-	*/
-	Reader.prototype.skip = function skip(length) {
-		if (typeof length === "number") {
-			/* istanbul ignore if */
-			if (this.pos + length > this.len) throw indexOutOfRange(this, length);
-			this.pos += length;
-		} else do
-			/* istanbul ignore if */
-			if (this.pos >= this.len) throw indexOutOfRange(this);
-		while (this.buf[this.pos++] & 128);
-		return this;
-	};
-	/**
-	* Recursion limit.
-	* @type {number}
-	*/
-	Reader.recursionLimit = util.recursionLimit;
-	/**
-	* Skips the next element of the specified wire type.
-	* @param {number} wireType Wire type received
-	* @param {number} [depth] Depth of recursion to control nested calls; 0 if omitted
-	* @returns {Reader} `this`
-	*/
-	Reader.prototype.skipType = function(wireType, depth) {
-		if (depth === void 0) depth = 0;
-		if (depth > Reader.recursionLimit) throw Error("maximum nesting depth exceeded");
-		switch (wireType) {
-			case 0:
-				this.skip();
-				break;
-			case 1:
-				this.skip(8);
-				break;
-			case 2:
-				this.skip(this.uint32());
-				break;
-			case 3:
-				while ((wireType = this.uint32() & 7) !== 4) this.skipType(wireType, depth + 1);
-				break;
-			case 5:
-				this.skip(4);
-				break;
-			/* istanbul ignore next */
-			default: throw Error("invalid wire type " + wireType + " at offset " + this.pos);
-		}
-		return this;
-	};
-	Reader._configure = function(BufferReader_) {
-		BufferReader = BufferReader_;
-		Reader.create = create();
-		BufferReader._configure();
-		var fn = util.Long ? "toLong" : 		/* istanbul ignore next */ "toNumber";
-		util.merge(Reader.prototype, {
-			int64: function read_int64() {
-				return readLongVarint.call(this)[fn](false);
-			},
-			uint64: function read_uint64() {
-				return readLongVarint.call(this)[fn](true);
-			},
-			sint64: function read_sint64() {
-				return readLongVarint.call(this).zzDecode()[fn](false);
-			},
-			fixed64: function read_fixed64() {
-				return readFixed64.call(this)[fn](true);
-			},
-			sfixed64: function read_sfixed64() {
-				return readFixed64.call(this)[fn](false);
-			}
-		});
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/reader_buffer.js
-var require_reader_buffer$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = BufferReader;
-	var Reader = require_reader$1();
-	(BufferReader.prototype = Object.create(Reader.prototype)).constructor = BufferReader;
-	var util = require_minimal$1();
-	/**
-	* Constructs a new buffer reader instance.
-	* @classdesc Wire format reader using node buffers.
-	* @extends Reader
-	* @constructor
-	* @param {Buffer} buffer Buffer to read from
-	*/
-	function BufferReader(buffer) {
-		Reader.call(this, buffer);
-		/**
-		* Read buffer.
-		* @name BufferReader#buf
-		* @type {Buffer}
-		*/
-	}
-	BufferReader._configure = function() {
-		/* istanbul ignore else */
-		if (util.Buffer) BufferReader.prototype._slice = util.Buffer.prototype.slice;
-	};
-	/**
-	* @override
-	*/
-	BufferReader.prototype.string = function read_string_buffer() {
-		var len = this.uint32();
-		return this.buf.utf8Slice ? this.buf.utf8Slice(this.pos, this.pos = Math.min(this.pos + len, this.len)) : this.buf.toString("utf-8", this.pos, this.pos = Math.min(this.pos + len, this.len));
-	};
-	/**
-	* Reads a sequence of bytes preceeded by its length as a varint.
-	* @name BufferReader#bytes
-	* @function
-	* @returns {Buffer} Value read
-	*/
-	BufferReader._configure();
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/rpc/service.js
-var require_service$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Service;
-	var util = require_minimal$1();
-	(Service.prototype = Object.create(util.EventEmitter.prototype)).constructor = Service;
-	/**
-	* A service method callback as used by {@link rpc.ServiceMethod|ServiceMethod}.
-	*
-	* Differs from {@link RPCImplCallback} in that it is an actual callback of a service method which may not return `response = null`.
-	* @typedef rpc.ServiceMethodCallback
-	* @template TRes extends Message<TRes>
-	* @type {function}
-	* @param {Error|null} error Error, if any
-	* @param {TRes} [response] Response message
-	* @returns {undefined}
-	*/
-	/**
-	* A service method part of a {@link rpc.Service} as created by {@link Service.create}.
-	* @typedef rpc.ServiceMethod
-	* @template TReq extends Message<TReq>
-	* @template TRes extends Message<TRes>
-	* @type {function}
-	* @param {TReq|Properties<TReq>} request Request message or plain object
-	* @param {rpc.ServiceMethodCallback<TRes>} [callback] Node-style callback called with the error, if any, and the response message
-	* @returns {Promise<Message<TRes>>} Promise if `callback` has been omitted, otherwise `undefined`
-	*/
-	/**
-	* Constructs a new RPC service instance.
-	* @classdesc An RPC service as returned by {@link Service#create}.
-	* @exports rpc.Service
-	* @extends util.EventEmitter
-	* @constructor
-	* @param {RPCImpl} rpcImpl RPC implementation
-	* @param {boolean} [requestDelimited=false] Whether requests are length-delimited
-	* @param {boolean} [responseDelimited=false] Whether responses are length-delimited
-	*/
-	function Service(rpcImpl, requestDelimited, responseDelimited) {
-		if (typeof rpcImpl !== "function") throw TypeError("rpcImpl must be a function");
-		util.EventEmitter.call(this);
-		/**
-		* RPC implementation. Becomes `null` once the service is ended.
-		* @type {RPCImpl|null}
-		*/
-		this.rpcImpl = rpcImpl;
-		/**
-		* Whether requests are length-delimited.
-		* @type {boolean}
-		*/
-		this.requestDelimited = Boolean(requestDelimited);
-		/**
-		* Whether responses are length-delimited.
-		* @type {boolean}
-		*/
-		this.responseDelimited = Boolean(responseDelimited);
-	}
-	/**
-	* Calls a service method through {@link rpc.Service#rpcImpl|rpcImpl}.
-	* @param {Method|rpc.ServiceMethod<TReq,TRes>} method Reflected or static method
-	* @param {Constructor<TReq>} requestCtor Request constructor
-	* @param {Constructor<TRes>} responseCtor Response constructor
-	* @param {TReq|Properties<TReq>} request Request message or plain object
-	* @param {rpc.ServiceMethodCallback<TRes>} callback Service callback
-	* @returns {undefined}
-	* @template TReq extends Message<TReq>
-	* @template TRes extends Message<TRes>
-	*/
-	Service.prototype.rpcCall = function rpcCall(method, requestCtor, responseCtor, request, callback) {
-		if (!request) throw TypeError("request must be specified");
-		var self = this;
-		if (!callback) return util.asPromise(rpcCall, self, method, requestCtor, responseCtor, request);
-		if (!self.rpcImpl) {
-			setTimeout(function() {
-				callback(Error("already ended"));
-			}, 0);
-			return;
-		}
-		try {
-			return self.rpcImpl(method, requestCtor[self.requestDelimited ? "encodeDelimited" : "encode"](request).finish(), function rpcCallback(err, response) {
-				if (err) {
-					self.emit("error", err, method);
-					return callback(err);
-				}
-				if (response === null) {
-					self.end(true);
-					return;
-				}
-				if (!(response instanceof responseCtor)) try {
-					response = responseCtor[self.responseDelimited ? "decodeDelimited" : "decode"](response);
-				} catch (err) {
-					self.emit("error", err, method);
-					return callback(err);
-				}
-				self.emit("data", response, method);
-				return callback(null, response);
-			});
-		} catch (err) {
-			self.emit("error", err, method);
-			setTimeout(function() {
-				callback(err);
-			}, 0);
-			return;
-		}
-	};
-	/**
-	* Ends this service and emits the `end` event.
-	* @param {boolean} [endedByRPC=false] Whether the service has been ended by the RPC implementation.
-	* @returns {rpc.Service} `this`
-	*/
-	Service.prototype.end = function end(endedByRPC) {
-		if (this.rpcImpl) {
-			if (!endedByRPC) this.rpcImpl(null, null, null);
-			this.rpcImpl = null;
-			this.emit("end").off();
-		}
-		return this;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/rpc.js
-var require_rpc$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	/**
-	* Streaming RPC helpers.
-	* @namespace
-	*/
-	var rpc = exports;
-	/**
-	* RPC implementation passed to {@link Service#create} performing a service request on network level, i.e. by utilizing http requests or websockets.
-	* @typedef RPCImpl
-	* @type {function}
-	* @param {Method|rpc.ServiceMethod<Message<{}>,Message<{}>>} method Reflected or static method being called
-	* @param {Uint8Array} requestData Request data
-	* @param {RPCImplCallback} callback Callback function
-	* @returns {undefined}
-	* @example
-	* function rpcImpl(method, requestData, callback) {
-	*     if (protobuf.util.lcFirst(method.name) !== "myMethod") // compatible with static code
-	*         throw Error("no such method");
-	*     asynchronouslyObtainAResponse(requestData, function(err, responseData) {
-	*         callback(err, responseData);
-	*     });
-	* }
-	*/
-	/**
-	* Node-style callback as used by {@link RPCImpl}.
-	* @typedef RPCImplCallback
-	* @type {function}
-	* @param {Error|null} error Error, if any, otherwise `null`
-	* @param {Uint8Array|null} [response] Response data or `null` to signal end of stream, if there hasn't been an error
-	* @returns {undefined}
-	*/
-	rpc.Service = require_service$3();
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/roots.js
-var require_roots$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = {};
-}));
-/**
-* Named roots.
-* This is where pbjs stores generated structures (the option `-r, --root` specifies a name).
-* Can also be used manually to make roots available across modules.
-* @name roots
-* @type {Object.<string,Root>}
-* @example
-* // pbjs -r myroot -o compiled.js ...
-*
-* // in another module:
-* require("./compiled.js");
-*
-* // in any subsequent module:
-* var root = protobuf.roots["myroot"];
-*/
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/index-minimal.js
-var require_index_minimal$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	var protobuf = exports;
-	/**
-	* Build type, one of `"full"`, `"light"` or `"minimal"`.
-	* @name build
-	* @type {string}
-	* @const
-	*/
-	protobuf.build = "minimal";
-	protobuf.Writer = require_writer$1();
-	protobuf.BufferWriter = require_writer_buffer$1();
-	protobuf.Reader = require_reader$1();
-	protobuf.BufferReader = require_reader_buffer$1();
-	protobuf.util = require_minimal$1();
-	protobuf.rpc = require_rpc$1();
-	protobuf.roots = require_roots$1();
-	protobuf.configure = configure;
-	/* istanbul ignore next */
-	/**
-	* Reconfigures the library according to the environment.
-	* @returns {undefined}
-	*/
-	function configure() {
-		protobuf.util._configure();
-		protobuf.Writer._configure(protobuf.BufferWriter);
-		protobuf.Reader._configure(protobuf.BufferReader);
-	}
-	configure();
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/patterns.js
-var require_patterns$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	var patterns = exports;
-	patterns.numberRe = /^(?![eE])[0-9]*(?:\.[0-9]*)?(?:[eE][+-]?[0-9]+)?$/;
-	patterns.typeRefRe = /^(?:\.?[a-zA-Z_][a-zA-Z_0-9]*)(?:\.[a-zA-Z_][a-zA-Z_0-9]*)*$/;
-	patterns.reservedRe = /^(?:do|if|in|for|let|new|try|var|case|else|enum|eval|false|null|this|true|void|with|break|catch|class|const|super|throw|while|yield|delete|export|import|public|return|static|switch|typeof|default|extends|finally|package|private|continue|debugger|function|arguments|interface|protected|implements|instanceof)$/;
-	patterns.unsafePropertyRe = /^(?:__proto__|prototype|constructor)$/;
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/codegen.js
-var require_codegen$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = codegen;
-	var reservedRe = require_patterns$1().reservedRe;
-	/**
-	* Begins generating a function.
-	* @memberof util
-	* @param {string[]} functionParams Function parameter names
-	* @param {string} [functionName] Function name if not anonymous
-	* @returns {Codegen} Appender that appends code to the function's body
-	*/
-	function codegen(functionParams, functionName) {
-		/* istanbul ignore if */
-		if (typeof functionParams === "string") {
-			functionName = functionParams;
-			functionParams = void 0;
-		}
-		var body = [];
-		/**
-		* Appends code to the function's body or finishes generation.
-		* @typedef Codegen
-		* @type {function}
-		* @param {string|Object.<string,*>} [formatStringOrScope] Format string or, to finish the function, an object of additional scope variables, if any
-		* @param {...*} [formatParams] Format parameters
-		* @returns {Codegen|Function} Itself or the generated function if finished
-		* @throws {Error} If format parameter counts do not match
-		*/
-		function Codegen(formatStringOrScope) {
-			if (typeof formatStringOrScope !== "string") {
-				var source = toString();
-				if (codegen.verbose) console.log("codegen: " + source);
-				source = "return " + source;
-				if (formatStringOrScope) {
-					var scopeKeys = Object.keys(formatStringOrScope), scopeParams = new Array(scopeKeys.length + 1), scopeValues = new Array(scopeKeys.length), scopeOffset = 0;
-					while (scopeOffset < scopeKeys.length) {
-						scopeParams[scopeOffset] = scopeKeys[scopeOffset];
-						scopeValues[scopeOffset] = formatStringOrScope[scopeKeys[scopeOffset++]];
-					}
-					scopeParams[scopeOffset] = source;
-					return Function.apply(null, scopeParams).apply(null, scopeValues);
-				}
-				return Function(source)();
-			}
-			var formatParams = new Array(arguments.length - 1), formatOffset = 0;
-			while (formatOffset < formatParams.length) formatParams[formatOffset] = arguments[++formatOffset];
-			formatOffset = 0;
-			formatStringOrScope = formatStringOrScope.replace(/%([%dfijs])/g, function replace($0, $1) {
-				var value = formatParams[formatOffset++];
-				switch ($1) {
-					case "d":
-					case "f": return String(Number(value));
-					case "i": return String(Math.floor(value));
-					case "j": return JSON.stringify(value);
-					case "s": return String(value);
-				}
-				return "%";
-			});
-			if (formatOffset !== formatParams.length) throw Error("parameter count mismatch");
-			body.push(formatStringOrScope);
-			return Codegen;
-		}
-		function toString(functionNameOverride) {
-			return "function " + safeFunctionName(functionNameOverride || functionName) + "(" + (functionParams && functionParams.join(",") || "") + "){\n  " + body.join("\n  ") + "\n}";
-		}
-		Codegen.toString = toString;
-		return Codegen;
-	}
-	/**
-	* Begins generating a function.
-	* @memberof util
-	* @function codegen
-	* @param {string} [functionName] Function name if not anonymous
-	* @returns {Codegen} Appender that appends code to the function's body
-	* @variation 2
-	*/
-	/**
-	* When set to `true`, codegen will log generated code to console. Useful for debugging.
-	* @name util.codegen.verbose
-	* @type {boolean}
-	*/
-	codegen.verbose = false;
-	function safeFunctionName(name) {
-		if (!name) return "";
-		name = String(name).replace(/[^\w$]/g, "");
-		if (!name) return "";
-		if (/^\d/.test(name)) name = "_" + name;
-		return reservedRe.test(name) ? name + "_" : name;
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/fetch.js
-var require_fetch$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = fetch;
-	var asPromise = require_aspromise$1();
-	var fs = require_inquire$1()("fs");
-	/**
-	* Node-style callback as used by {@link util.fetch}.
-	* @typedef FetchCallback
-	* @type {function}
-	* @param {?Error} error Error, if any, otherwise `null`
-	* @param {string} [contents] File contents, if there hasn't been an error
-	* @returns {undefined}
-	*/
-	/**
-	* Options as used by {@link util.fetch}.
-	* @interface IFetchOptions
-	* @property {boolean} [binary=false] Whether expecting a binary response
-	* @property {boolean} [xhr=false] If `true`, forces the use of XMLHttpRequest
-	*/
-	/**
-	* Fetches the contents of a file.
-	* @memberof util
-	* @param {string} filename File path or url
-	* @param {IFetchOptions} options Fetch options
-	* @param {FetchCallback} callback Callback function
-	* @returns {undefined}
-	*/
-	function fetch(filename, options, callback) {
-		if (typeof options === "function") {
-			callback = options;
-			options = {};
-		} else if (!options) options = {};
-		if (!callback) return asPromise(fetch, this, filename, options);
-		if (!options.xhr && fs && fs.readFile) return fs.readFile(filename, function fetchReadFileCallback(err, contents) {
-			return err && typeof XMLHttpRequest !== "undefined" ? fetch.xhr(filename, options, callback) : err ? callback(err) : callback(null, options.binary ? contents : contents.toString("utf8"));
-		});
-		return fetch.xhr(filename, options, callback);
-	}
-	/**
-	* Fetches the contents of a file.
-	* @name util.fetch
-	* @function
-	* @param {string} path File path or url
-	* @param {FetchCallback} callback Callback function
-	* @returns {undefined}
-	* @variation 2
-	*/
-	/**
-	* Fetches the contents of a file.
-	* @name util.fetch
-	* @function
-	* @param {string} path File path or url
-	* @param {IFetchOptions} [options] Fetch options
-	* @returns {Promise<string|Uint8Array>} Promise
-	* @variation 3
-	*/
-	fetch.xhr = function fetch_xhr(filename, options, callback) {
-		var xhr = new XMLHttpRequest();
-		xhr.onreadystatechange = function fetchOnReadyStateChange() {
-			if (xhr.readyState !== 4) return void 0;
-			if (xhr.status !== 0 && xhr.status !== 200) return callback(Error("status " + xhr.status));
-			if (options.binary) {
-				var buffer = xhr.response;
-				if (!buffer) {
-					buffer = [];
-					for (var i = 0; i < xhr.responseText.length; ++i) buffer.push(xhr.responseText.charCodeAt(i) & 255);
-				}
-				return callback(null, typeof Uint8Array !== "undefined" ? new Uint8Array(buffer) : buffer);
-			}
-			return callback(null, xhr.responseText);
-		};
-		if (options.binary) {
-			if ("overrideMimeType" in xhr) xhr.overrideMimeType("text/plain; charset=x-user-defined");
-			xhr.responseType = "arraybuffer";
-		}
-		xhr.open("GET", filename);
-		xhr.send();
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util/path.js
-var require_path$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	/**
-	* A minimal path module to resolve Unix, Windows and URL paths alike.
-	* @memberof util
-	* @namespace
-	*/
-	var path = exports;
-	var isAbsolute = path.isAbsolute = function isAbsolute(path) {
-		return /^(?:\/|\w+:|\\\\\w+)/.test(path);
-	};
-	var normalize = path.normalize = function normalize(path) {
-		var firstTwoCharacters = path.substring(0, 2);
-		var uncPrefix = "";
-		if (firstTwoCharacters === "\\\\") {
-			uncPrefix = firstTwoCharacters;
-			path = path.substring(2);
-		}
-		path = path.replace(/\\/g, "/").replace(/\/{2,}/g, "/");
-		var parts = path.split("/"), absolute = isAbsolute(path), prefix = "";
-		if (absolute) prefix = parts.shift() + "/";
-		for (var i = 0; i < parts.length;) if (parts[i] === "..") if (i > 0 && parts[i - 1] !== "..") parts.splice(--i, 2);
-		else if (absolute) parts.splice(i, 1);
-		else ++i;
-		else if (parts[i] === ".") parts.splice(i, 1);
-		else ++i;
-		return uncPrefix + prefix + parts.join("/");
-	};
-	/**
-	* Resolves the specified include path against the specified origin path.
-	* @param {string} originPath Path to the origin file
-	* @param {string} includePath Include path relative to origin path
-	* @param {boolean} [alreadyNormalized=false] `true` if both paths are already known to be normalized
-	* @returns {string} Path to the include file
-	*/
-	path.resolve = function resolve(originPath, includePath, alreadyNormalized) {
-		if (!alreadyNormalized) includePath = normalize(includePath);
-		if (isAbsolute(includePath)) return includePath;
-		if (!alreadyNormalized) originPath = normalize(originPath);
-		return (originPath = originPath.replace(/(?:\/|^)[^/]+$/, "")).length ? normalize(originPath + "/" + includePath) : includePath;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/namespace.js
-var require_namespace$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Namespace;
-	var ReflectionObject = require_object$1();
-	((Namespace.prototype = Object.create(ReflectionObject.prototype)).constructor = Namespace).className = "Namespace";
-	var Field = require_field$1(), util = require_util$1(), OneOf = require_oneof$1();
-	var Type, Service, Enum;
-	/**
-	* Constructs a new namespace instance.
-	* @name Namespace
-	* @classdesc Reflected namespace.
-	* @extends NamespaceBase
-	* @constructor
-	* @param {string} name Namespace name
-	* @param {Object.<string,*>} [options] Declared options
-	*/
-	/**
-	* Constructs a namespace from JSON.
-	* @memberof Namespace
-	* @function
-	* @param {string} name Namespace name
-	* @param {Object.<string,*>} json JSON object
-	* @returns {Namespace} Created namespace
-	* @throws {TypeError} If arguments are invalid
-	*/
-	Namespace.fromJSON = function fromJSON(name, json) {
-		return new Namespace(name, json.options).addJSON(json.nested);
-	};
-	/**
-	* Converts an array of reflection objects to JSON.
-	* @memberof Namespace
-	* @param {ReflectionObject[]} array Object array
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {Object.<string,*>|undefined} JSON object or `undefined` when array is empty
-	*/
-	function arrayToJSON(array, toJSONOptions) {
-		if (!(array && array.length)) return void 0;
-		var obj = {};
-		for (var i = 0; i < array.length; ++i) obj[array[i].name] = array[i].toJSON(toJSONOptions);
-		return obj;
-	}
-	Namespace.arrayToJSON = arrayToJSON;
-	/**
-	* Tests if the specified id is reserved.
-	* @param {Array.<number[]|string>|undefined} reserved Array of reserved ranges and names
-	* @param {number} id Id to test
-	* @returns {boolean} `true` if reserved, otherwise `false`
-	*/
-	Namespace.isReservedId = function isReservedId(reserved, id) {
-		if (reserved) {
-			for (var i = 0; i < reserved.length; ++i) if (typeof reserved[i] !== "string" && reserved[i][0] <= id && reserved[i][1] > id) return true;
-		}
-		return false;
-	};
-	/**
-	* Tests if the specified name is reserved.
-	* @param {Array.<number[]|string>|undefined} reserved Array of reserved ranges and names
-	* @param {string} name Name to test
-	* @returns {boolean} `true` if reserved, otherwise `false`
-	*/
-	Namespace.isReservedName = function isReservedName(reserved, name) {
-		if (reserved) {
-			for (var i = 0; i < reserved.length; ++i) if (reserved[i] === name) return true;
-		}
-		return false;
-	};
-	/**
-	* Not an actual constructor. Use {@link Namespace} instead.
-	* @classdesc Base class of all reflection objects containing nested objects. This is not an actual class but here for the sake of having consistent type definitions.
-	* @exports NamespaceBase
-	* @extends ReflectionObject
-	* @abstract
-	* @constructor
-	* @param {string} name Namespace name
-	* @param {Object.<string,*>} [options] Declared options
-	* @see {@link Namespace}
-	*/
-	function Namespace(name, options) {
-		ReflectionObject.call(this, name, options);
-		/**
-		* Nested objects by name.
-		* @type {Object.<string,ReflectionObject>|undefined}
-		*/
-		this.nested = void 0;
-		/**
-		* Cached nested objects as an array.
-		* @type {ReflectionObject[]|null}
-		* @private
-		*/
-		this._nestedArray = null;
-		/**
-		* Cache lookup calls for any objects contains anywhere under this namespace.
-		* This drastically speeds up resolve for large cross-linked protos where the same
-		* types are looked up repeatedly.
-		* @type {Object.<string,ReflectionObject|null>}
-		* @private
-		*/
-		this._lookupCache = Object.create(null);
-		/**
-		* Whether or not objects contained in this namespace need feature resolution.
-		* @type {boolean}
-		* @protected
-		*/
-		this._needsRecursiveFeatureResolution = true;
-		/**
-		* Whether or not objects contained in this namespace need a resolve.
-		* @type {boolean}
-		* @protected
-		*/
-		this._needsRecursiveResolve = true;
-	}
-	function clearCache(namespace) {
-		namespace._nestedArray = null;
-		namespace._lookupCache = Object.create(null);
-		var parent = namespace;
-		while (parent = parent.parent) parent._lookupCache = Object.create(null);
-		return namespace;
-	}
-	/**
-	* Nested objects of this namespace as an array for iteration.
-	* @name NamespaceBase#nestedArray
-	* @type {ReflectionObject[]}
-	* @readonly
-	*/
-	Object.defineProperty(Namespace.prototype, "nestedArray", { get: function() {
-		return this._nestedArray || (this._nestedArray = util.toArray(this.nested));
-	} });
-	/**
-	* Namespace descriptor.
-	* @interface INamespace
-	* @property {Object.<string,*>} [options] Namespace options
-	* @property {Object.<string,AnyNestedObject>} [nested] Nested object descriptors
-	*/
-	/**
-	* Any extension field descriptor.
-	* @typedef AnyExtensionField
-	* @type {IExtensionField|IExtensionMapField}
-	*/
-	/**
-	* Any nested object descriptor.
-	* @typedef AnyNestedObject
-	* @type {IEnum|IType|IService|AnyExtensionField|INamespace|IOneOf}
-	*/
-	/**
-	* Converts this namespace to a namespace descriptor.
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {INamespace} Namespace descriptor
-	*/
-	Namespace.prototype.toJSON = function toJSON(toJSONOptions) {
-		return util.toObject([
-			"options",
-			this.options,
-			"nested",
-			arrayToJSON(this.nestedArray, toJSONOptions)
-		]);
-	};
-	/**
-	* Adds nested objects to this namespace from nested object descriptors.
-	* @param {Object.<string,AnyNestedObject>} nestedJson Any nested object descriptors
-	* @returns {Namespace} `this`
-	*/
-	Namespace.prototype.addJSON = function addJSON(nestedJson) {
-		var ns = this;
-		/* istanbul ignore else */
-		if (nestedJson) for (var names = Object.keys(nestedJson), i = 0, nested; i < names.length; ++i) {
-			nested = nestedJson[names[i]];
-			ns.add((nested.fields !== void 0 ? Type.fromJSON : nested.values !== void 0 ? Enum.fromJSON : nested.methods !== void 0 ? Service.fromJSON : nested.id !== void 0 ? Field.fromJSON : Namespace.fromJSON)(names[i], nested));
-		}
-		return this;
-	};
-	/**
-	* Gets the nested object of the specified name.
-	* @param {string} name Nested object name
-	* @returns {ReflectionObject|null} The reflection object or `null` if it doesn't exist
-	*/
-	Namespace.prototype.get = function get(name) {
-		return this.nested && Object.prototype.hasOwnProperty.call(this.nested, name) ? this.nested[name] : null;
-	};
-	/**
-	* Gets the values of the nested {@link Enum|enum} of the specified name.
-	* This methods differs from {@link Namespace#get|get} in that it returns an enum's values directly and throws instead of returning `null`.
-	* @param {string} name Nested enum name
-	* @returns {Object.<string,number>} Enum values
-	* @throws {Error} If there is no such enum
-	*/
-	Namespace.prototype.getEnum = function getEnum(name) {
-		if (this.nested && Object.prototype.hasOwnProperty.call(this.nested, name) && this.nested[name] instanceof Enum) return this.nested[name].values;
-		throw Error("no such enum: " + name);
-	};
-	/**
-	* Adds a nested object to this namespace.
-	* @param {ReflectionObject} object Nested object to add
-	* @returns {Namespace} `this`
-	* @throws {TypeError} If arguments are invalid
-	* @throws {Error} If there is already a nested object with this name
-	*/
-	Namespace.prototype.add = function add(object) {
-		if (!(object instanceof Field && object.extend !== void 0 || object instanceof Type || object instanceof OneOf || object instanceof Enum || object instanceof Service || object instanceof Namespace)) throw TypeError("object must be a valid nested object");
-		if (object.name === "__proto__") return this;
-		if (!this.nested) this.nested = {};
-		else {
-			var prev = this.get(object.name);
-			if (prev) if (prev instanceof Namespace && object instanceof Namespace && !(prev instanceof Type || prev instanceof Service)) {
-				var nested = prev.nestedArray;
-				for (var i = 0; i < nested.length; ++i) object.add(nested[i]);
-				this.remove(prev);
-				if (!this.nested) this.nested = {};
-				object.setOptions(prev.options, true);
-			} else throw Error("duplicate name '" + object.name + "' in " + this);
-		}
-		this.nested[object.name] = object;
-		if (!(this instanceof Type || this instanceof Service || this instanceof Enum || this instanceof Field)) {
-			if (!object._edition) object._edition = object._defaultEdition;
-		}
-		this._needsRecursiveFeatureResolution = true;
-		this._needsRecursiveResolve = true;
-		var parent = this;
-		while (parent = parent.parent) {
-			parent._needsRecursiveFeatureResolution = true;
-			parent._needsRecursiveResolve = true;
-		}
-		object.onAdd(this);
-		return clearCache(this);
-	};
-	/**
-	* Removes a nested object from this namespace.
-	* @param {ReflectionObject} object Nested object to remove
-	* @returns {Namespace} `this`
-	* @throws {TypeError} If arguments are invalid
-	* @throws {Error} If `object` is not a member of this namespace
-	*/
-	Namespace.prototype.remove = function remove(object) {
-		if (!(object instanceof ReflectionObject)) throw TypeError("object must be a ReflectionObject");
-		if (object.parent !== this) throw Error(object + " is not a member of " + this);
-		delete this.nested[object.name];
-		if (!Object.keys(this.nested).length) this.nested = void 0;
-		object.onRemove(this);
-		return clearCache(this);
-	};
-	/**
-	* Defines additial namespaces within this one if not yet existing.
-	* @param {string|string[]} path Path to create
-	* @param {*} [json] Nested types to create from JSON
-	* @returns {Namespace} Pointer to the last namespace created or `this` if path is empty
-	*/
-	Namespace.prototype.define = function define(path, json) {
-		if (util.isString(path)) path = path.split(".");
-		else if (!Array.isArray(path)) throw TypeError("illegal path");
-		if (path && path.length && path[0] === "") throw Error("path must be relative");
-		var ptr = this;
-		while (path.length > 0) {
-			var part = path.shift();
-			if (ptr.nested && ptr.nested[part]) {
-				ptr = ptr.nested[part];
-				if (!(ptr instanceof Namespace)) throw Error("path conflicts with non-namespace objects");
-			} else ptr.add(ptr = new Namespace(part));
-		}
-		if (json) ptr.addJSON(json);
-		return ptr;
-	};
-	/**
-	* Resolves this namespace's and all its nested objects' type references. Useful to validate a reflection tree, but comes at a cost.
-	* @returns {Namespace} `this`
-	*/
-	Namespace.prototype.resolveAll = function resolveAll() {
-		if (!this._needsRecursiveResolve) return this;
-		this._resolveFeaturesRecursive(this._edition);
-		var nested = this.nestedArray, i = 0;
-		this.resolve();
-		while (i < nested.length) if (nested[i] instanceof Namespace) nested[i++].resolveAll();
-		else nested[i++].resolve();
-		this._needsRecursiveResolve = false;
-		return this;
-	};
-	/**
-	* @override
-	*/
-	Namespace.prototype._resolveFeaturesRecursive = function _resolveFeaturesRecursive(edition) {
-		if (!this._needsRecursiveFeatureResolution) return this;
-		this._needsRecursiveFeatureResolution = false;
-		edition = this._edition || edition;
-		ReflectionObject.prototype._resolveFeaturesRecursive.call(this, edition);
-		this.nestedArray.forEach((nested) => {
-			nested._resolveFeaturesRecursive(edition);
-		});
-		return this;
-	};
-	/**
-	* Recursively looks up the reflection object matching the specified path in the scope of this namespace.
-	* @param {string|string[]} path Path to look up
-	* @param {*|Array.<*>} filterTypes Filter types, any combination of the constructors of `protobuf.Type`, `protobuf.Enum`, `protobuf.Service` etc.
-	* @param {boolean} [parentAlreadyChecked=false] If known, whether the parent has already been checked
-	* @returns {ReflectionObject|null} Looked up object or `null` if none could be found
-	*/
-	Namespace.prototype.lookup = function lookup(path, filterTypes, parentAlreadyChecked) {
-		/* istanbul ignore next */
-		if (typeof filterTypes === "boolean") {
-			parentAlreadyChecked = filterTypes;
-			filterTypes = void 0;
-		} else if (filterTypes && !Array.isArray(filterTypes)) filterTypes = [filterTypes];
-		if (util.isString(path) && path.length) {
-			if (path === ".") return this.root;
-			path = path.split(".");
-		} else if (!path.length) return this;
-		var flatPath = path.join(".");
-		if (path[0] === "") return this.root.lookup(path.slice(1), filterTypes);
-		var found = this.root._fullyQualifiedObjects && this.root._fullyQualifiedObjects["." + flatPath];
-		if (found && (!filterTypes || filterTypes.indexOf(found.constructor) > -1)) return found;
-		found = this._lookupImpl(path, flatPath);
-		if (found && (!filterTypes || filterTypes.indexOf(found.constructor) > -1)) return found;
-		if (parentAlreadyChecked) return null;
-		var current = this;
-		while (current.parent) {
-			found = current.parent._lookupImpl(path, flatPath);
-			if (found && (!filterTypes || filterTypes.indexOf(found.constructor) > -1)) return found;
-			current = current.parent;
-		}
-		return null;
-	};
-	/**
-	* Internal helper for lookup that handles searching just at this namespace and below along with caching.
-	* @param {string[]} path Path to look up
-	* @param {string} flatPath Flattened version of the path to use as a cache key
-	* @returns {ReflectionObject|null} Looked up object or `null` if none could be found
-	* @private
-	*/
-	Namespace.prototype._lookupImpl = function lookup(path, flatPath) {
-		if (Object.prototype.hasOwnProperty.call(this._lookupCache, flatPath)) return this._lookupCache[flatPath];
-		var found = this.get(path[0]);
-		var exact = null;
-		if (found) {
-			if (path.length === 1) exact = found;
-			else if (found instanceof Namespace) {
-				path = path.slice(1);
-				exact = found._lookupImpl(path, path.join("."));
-			}
-		} else for (var i = 0; i < this.nestedArray.length; ++i) if (this._nestedArray[i] instanceof Namespace && (found = this._nestedArray[i]._lookupImpl(path, flatPath))) exact = found;
-		this._lookupCache[flatPath] = exact;
-		return exact;
-	};
-	/**
-	* Looks up the reflection object at the specified path, relative to this namespace.
-	* @name NamespaceBase#lookup
-	* @function
-	* @param {string|string[]} path Path to look up
-	* @param {boolean} [parentAlreadyChecked=false] Whether the parent has already been checked
-	* @returns {ReflectionObject|null} Looked up object or `null` if none could be found
-	* @variation 2
-	*/
-	/**
-	* Looks up the {@link Type|type} at the specified path, relative to this namespace.
-	* Besides its signature, this methods differs from {@link Namespace#lookup|lookup} in that it throws instead of returning `null`.
-	* @param {string|string[]} path Path to look up
-	* @returns {Type} Looked up type
-	* @throws {Error} If `path` does not point to a type
-	*/
-	Namespace.prototype.lookupType = function lookupType(path) {
-		var found = this.lookup(path, [Type]);
-		if (!found) throw Error("no such type: " + path);
-		return found;
-	};
-	/**
-	* Looks up the values of the {@link Enum|enum} at the specified path, relative to this namespace.
-	* Besides its signature, this methods differs from {@link Namespace#lookup|lookup} in that it throws instead of returning `null`.
-	* @param {string|string[]} path Path to look up
-	* @returns {Enum} Looked up enum
-	* @throws {Error} If `path` does not point to an enum
-	*/
-	Namespace.prototype.lookupEnum = function lookupEnum(path) {
-		var found = this.lookup(path, [Enum]);
-		if (!found) throw Error("no such Enum '" + path + "' in " + this);
-		return found;
-	};
-	/**
-	* Looks up the {@link Type|type} or {@link Enum|enum} at the specified path, relative to this namespace.
-	* Besides its signature, this methods differs from {@link Namespace#lookup|lookup} in that it throws instead of returning `null`.
-	* @param {string|string[]} path Path to look up
-	* @returns {Type} Looked up type or enum
-	* @throws {Error} If `path` does not point to a type or enum
-	*/
-	Namespace.prototype.lookupTypeOrEnum = function lookupTypeOrEnum(path) {
-		var found = this.lookup(path, [Type, Enum]);
-		if (!found) throw Error("no such Type or Enum '" + path + "' in " + this);
-		return found;
-	};
-	/**
-	* Looks up the {@link Service|service} at the specified path, relative to this namespace.
-	* Besides its signature, this methods differs from {@link Namespace#lookup|lookup} in that it throws instead of returning `null`.
-	* @param {string|string[]} path Path to look up
-	* @returns {Service} Looked up service
-	* @throws {Error} If `path` does not point to a service
-	*/
-	Namespace.prototype.lookupService = function lookupService(path) {
-		var found = this.lookup(path, [Service]);
-		if (!found) throw Error("no such Service '" + path + "' in " + this);
-		return found;
-	};
-	Namespace._configure = function(Type_, Service_, Enum_) {
-		Type = Type_;
-		Service = Service_;
-		Enum = Enum_;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/mapfield.js
-var require_mapfield$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = MapField;
-	var Field = require_field$1();
-	((MapField.prototype = Object.create(Field.prototype)).constructor = MapField).className = "MapField";
-	var types = require_types$1(), util = require_util$1();
-	/**
-	* Constructs a new map field instance.
-	* @classdesc Reflected map field.
-	* @extends FieldBase
-	* @constructor
-	* @param {string} name Unique name within its namespace
-	* @param {number} id Unique id within its namespace
-	* @param {string} keyType Key type
-	* @param {string} type Value type
-	* @param {Object.<string,*>} [options] Declared options
-	* @param {string} [comment] Comment associated with this field
-	*/
-	function MapField(name, id, keyType, type, options, comment) {
-		Field.call(this, name, id, type, void 0, void 0, options, comment);
-		/* istanbul ignore if */
-		if (!util.isString(keyType)) throw TypeError("keyType must be a string");
-		/**
-		* Key type.
-		* @type {string}
-		*/
-		this.keyType = keyType;
-		/**
-		* Resolved key type if not a basic type.
-		* @type {ReflectionObject|null}
-		*/
-		this.resolvedKeyType = null;
-		this.map = true;
-	}
-	/**
-	* Map field descriptor.
-	* @interface IMapField
-	* @extends {IField}
-	* @property {string} keyType Key type
-	*/
-	/**
-	* Extension map field descriptor.
-	* @interface IExtensionMapField
-	* @extends IMapField
-	* @property {string} extend Extended type
-	*/
-	/**
-	* Constructs a map field from a map field descriptor.
-	* @param {string} name Field name
-	* @param {IMapField} json Map field descriptor
-	* @returns {MapField} Created map field
-	* @throws {TypeError} If arguments are invalid
-	*/
-	MapField.fromJSON = function fromJSON(name, json) {
-		return new MapField(name, json.id, json.keyType, json.type, json.options, json.comment);
-	};
-	/**
-	* Converts this map field to a map field descriptor.
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {IMapField} Map field descriptor
-	*/
-	MapField.prototype.toJSON = function toJSON(toJSONOptions) {
-		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
-		return util.toObject([
-			"keyType",
-			this.keyType,
-			"type",
-			this.type,
-			"id",
-			this.id,
-			"extend",
-			this.extend,
-			"options",
-			this.options,
-			"comment",
-			keepComments ? this.comment : void 0
-		]);
-	};
-	/**
-	* @override
-	*/
-	MapField.prototype.resolve = function resolve() {
-		if (this.resolved) return this;
-		if (types.mapKey[this.keyType] === void 0) throw Error("invalid key type: " + this.keyType);
-		return Field.prototype.resolve.call(this);
-	};
-	/**
-	* Map field decorator (TypeScript).
-	* @name MapField.d
-	* @function
-	* @param {number} fieldId Field id
-	* @param {"int32"|"uint32"|"sint32"|"fixed32"|"sfixed32"|"int64"|"uint64"|"sint64"|"fixed64"|"sfixed64"|"bool"|"string"} fieldKeyType Field key type
-	* @param {"double"|"float"|"int32"|"uint32"|"sint32"|"fixed32"|"sfixed32"|"int64"|"uint64"|"sint64"|"fixed64"|"sfixed64"|"bool"|"string"|"bytes"|Object|Constructor<{}>} fieldValueType Field value type
-	* @returns {FieldDecorator} Decorator function
-	* @template T extends { [key: string]: number | Long | string | boolean | Uint8Array | Buffer | number[] | Message<{}> }
-	*/
-	MapField.d = function decorateMapField(fieldId, fieldKeyType, fieldValueType) {
-		if (typeof fieldValueType === "function") fieldValueType = util.decorateType(fieldValueType).name;
-		else if (fieldValueType && typeof fieldValueType === "object") fieldValueType = util.decorateEnum(fieldValueType).name;
-		return function mapFieldDecorator(prototype, fieldName) {
-			util.decorateType(prototype.constructor).add(new MapField(fieldName, fieldId, fieldKeyType, fieldValueType));
-		};
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/method.js
-var require_method$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Method;
-	var ReflectionObject = require_object$1();
-	((Method.prototype = Object.create(ReflectionObject.prototype)).constructor = Method).className = "Method";
-	var util = require_util$1();
-	/**
-	* Constructs a new service method instance.
-	* @classdesc Reflected service method.
-	* @extends ReflectionObject
-	* @constructor
-	* @param {string} name Method name
-	* @param {string|undefined} type Method type, usually `"rpc"`
-	* @param {string} requestType Request message type
-	* @param {string} responseType Response message type
-	* @param {boolean|Object.<string,*>} [requestStream] Whether the request is streamed
-	* @param {boolean|Object.<string,*>} [responseStream] Whether the response is streamed
-	* @param {Object.<string,*>} [options] Declared options
-	* @param {string} [comment] The comment for this method
-	* @param {Object.<string,*>} [parsedOptions] Declared options, properly parsed into an object
-	*/
-	function Method(name, type, requestType, responseType, requestStream, responseStream, options, comment, parsedOptions) {
-		/* istanbul ignore next */
-		if (util.isObject(requestStream)) {
-			options = requestStream;
-			requestStream = responseStream = void 0;
-		} else if (util.isObject(responseStream)) {
-			options = responseStream;
-			responseStream = void 0;
-		}
-		/* istanbul ignore if */
-		if (!(type === void 0 || util.isString(type))) throw TypeError("type must be a string");
-		/* istanbul ignore if */
-		if (!util.isString(requestType)) throw TypeError("requestType must be a string");
-		/* istanbul ignore if */
-		if (!util.isString(responseType)) throw TypeError("responseType must be a string");
-		ReflectionObject.call(this, name, options);
-		/**
-		* Method type.
-		* @type {string}
-		*/
-		this.type = type || "rpc";
-		/**
-		* Request type.
-		* @type {string}
-		*/
-		this.requestType = requestType;
-		/**
-		* Whether requests are streamed or not.
-		* @type {boolean|undefined}
-		*/
-		this.requestStream = requestStream ? true : void 0;
-		/**
-		* Response type.
-		* @type {string}
-		*/
-		this.responseType = responseType;
-		/**
-		* Whether responses are streamed or not.
-		* @type {boolean|undefined}
-		*/
-		this.responseStream = responseStream ? true : void 0;
-		/**
-		* Resolved request type.
-		* @type {Type|null}
-		*/
-		this.resolvedRequestType = null;
-		/**
-		* Resolved response type.
-		* @type {Type|null}
-		*/
-		this.resolvedResponseType = null;
-		/**
-		* Comment for this method
-		* @type {string|null}
-		*/
-		this.comment = comment;
-		/**
-		* Options properly parsed into an object
-		*/
-		this.parsedOptions = parsedOptions;
-	}
-	/**
-	* Method descriptor.
-	* @interface IMethod
-	* @property {string} [type="rpc"] Method type
-	* @property {string} requestType Request type
-	* @property {string} responseType Response type
-	* @property {boolean} [requestStream=false] Whether requests are streamed
-	* @property {boolean} [responseStream=false] Whether responses are streamed
-	* @property {Object.<string,*>} [options] Method options
-	* @property {string} comment Method comments
-	* @property {Object.<string,*>} [parsedOptions] Method options properly parsed into an object
-	*/
-	/**
-	* Constructs a method from a method descriptor.
-	* @param {string} name Method name
-	* @param {IMethod} json Method descriptor
-	* @returns {Method} Created method
-	* @throws {TypeError} If arguments are invalid
-	*/
-	Method.fromJSON = function fromJSON(name, json) {
-		return new Method(name, json.type, json.requestType, json.responseType, json.requestStream, json.responseStream, json.options, json.comment, json.parsedOptions);
-	};
-	/**
-	* Converts this method to a method descriptor.
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {IMethod} Method descriptor
-	*/
-	Method.prototype.toJSON = function toJSON(toJSONOptions) {
-		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
-		return util.toObject([
-			"type",
-			this.type !== "rpc" && this.type || void 0,
-			"requestType",
-			this.requestType,
-			"requestStream",
-			this.requestStream,
-			"responseType",
-			this.responseType,
-			"responseStream",
-			this.responseStream,
-			"options",
-			this.options,
-			"comment",
-			keepComments ? this.comment : void 0,
-			"parsedOptions",
-			this.parsedOptions
-		]);
-	};
-	/**
-	* @override
-	*/
-	Method.prototype.resolve = function resolve() {
-		/* istanbul ignore if */
-		if (this.resolved) return this;
-		this.resolvedRequestType = this.parent.lookupType(this.requestType);
-		this.resolvedResponseType = this.parent.lookupType(this.responseType);
-		return ReflectionObject.prototype.resolve.call(this);
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/service.js
-var require_service$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Service;
-	var Namespace = require_namespace$1();
-	((Service.prototype = Object.create(Namespace.prototype)).constructor = Service).className = "Service";
-	var Method = require_method$1(), util = require_util$1(), rpc = require_rpc$1();
-	var reservedRe = util.patterns.reservedRe;
-	/**
-	* Constructs a new service instance.
-	* @classdesc Reflected service.
-	* @extends NamespaceBase
-	* @constructor
-	* @param {string} name Service name
-	* @param {Object.<string,*>} [options] Service options
-	* @throws {TypeError} If arguments are invalid
-	*/
-	function Service(name, options) {
-		Namespace.call(this, name, options);
-		/**
-		* Service methods.
-		* @type {Object.<string,Method>}
-		*/
-		this.methods = {};
-		/**
-		* Cached methods as an array.
-		* @type {Method[]|null}
-		* @private
-		*/
-		this._methodsArray = null;
-	}
-	/**
-	* Service descriptor.
-	* @interface IService
-	* @extends INamespace
-	* @property {Object.<string,IMethod>} methods Method descriptors
-	*/
-	/**
-	* Constructs a service from a service descriptor.
-	* @param {string} name Service name
-	* @param {IService} json Service descriptor
-	* @returns {Service} Created service
-	* @throws {TypeError} If arguments are invalid
-	*/
-	Service.fromJSON = function fromJSON(name, json) {
-		var service = new Service(name, json.options);
-		/* istanbul ignore else */
-		if (json.methods) for (var names = Object.keys(json.methods), i = 0; i < names.length; ++i) service.add(Method.fromJSON(names[i], json.methods[names[i]]));
-		if (json.nested) service.addJSON(json.nested);
-		if (json.edition) service._edition = json.edition;
-		service.comment = json.comment;
-		service._defaultEdition = "proto3";
-		return service;
-	};
-	/**
-	* Converts this service to a service descriptor.
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {IService} Service descriptor
-	*/
-	Service.prototype.toJSON = function toJSON(toJSONOptions) {
-		var inherited = Namespace.prototype.toJSON.call(this, toJSONOptions);
-		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
-		return util.toObject([
-			"edition",
-			this._editionToJSON(),
-			"options",
-			inherited && inherited.options || void 0,
-			"methods",
-			Namespace.arrayToJSON(this.methodsArray, toJSONOptions) || (			/* istanbul ignore next */ {}),
-			"nested",
-			inherited && inherited.nested || void 0,
-			"comment",
-			keepComments ? this.comment : void 0
-		]);
-	};
-	/**
-	* Methods of this service as an array for iteration.
-	* @name Service#methodsArray
-	* @type {Method[]}
-	* @readonly
-	*/
-	Object.defineProperty(Service.prototype, "methodsArray", { get: function() {
-		return this._methodsArray || (this._methodsArray = util.toArray(this.methods));
-	} });
-	function clearCache(service) {
-		service._methodsArray = null;
-		return service;
-	}
-	/**
-	* @override
-	*/
-	Service.prototype.get = function get(name) {
-		return Object.prototype.hasOwnProperty.call(this.methods, name) ? this.methods[name] : Namespace.prototype.get.call(this, name);
-	};
-	/**
-	* @override
-	*/
-	Service.prototype.resolveAll = function resolveAll() {
-		if (!this._needsRecursiveResolve) return this;
-		Namespace.prototype.resolve.call(this);
-		var methods = this.methodsArray;
-		for (var i = 0; i < methods.length; ++i) methods[i].resolve();
-		return this;
-	};
-	/**
-	* @override
-	*/
-	Service.prototype._resolveFeaturesRecursive = function _resolveFeaturesRecursive(edition) {
-		if (!this._needsRecursiveFeatureResolution) return this;
-		edition = this._edition || edition;
-		Namespace.prototype._resolveFeaturesRecursive.call(this, edition);
-		this.methodsArray.forEach((method) => {
-			method._resolveFeaturesRecursive(edition);
-		});
-		return this;
-	};
-	/**
-	* @override
-	*/
-	Service.prototype.add = function add(object) {
-		/* istanbul ignore if */
-		if (this.get(object.name)) throw Error("duplicate name '" + object.name + "' in " + this);
-		if (object instanceof Method) {
-			if (object.name === "__proto__") return this;
-			this.methods[object.name] = object;
-			object.parent = this;
-			return clearCache(this);
-		}
-		return Namespace.prototype.add.call(this, object);
-	};
-	/**
-	* @override
-	*/
-	Service.prototype.remove = function remove(object) {
-		if (object instanceof Method) {
-			/* istanbul ignore if */
-			if (this.methods[object.name] !== object) throw Error(object + " is not a member of " + this);
-			delete this.methods[object.name];
-			object.parent = null;
-			return clearCache(this);
-		}
-		return Namespace.prototype.remove.call(this, object);
-	};
-	/**
-	* Creates a runtime service using the specified rpc implementation.
-	* @param {RPCImpl} rpcImpl RPC implementation
-	* @param {boolean} [requestDelimited=false] Whether requests are length-delimited
-	* @param {boolean} [responseDelimited=false] Whether responses are length-delimited
-	* @returns {rpc.Service} RPC service. Useful where requests and/or responses are streamed.
-	*/
-	Service.prototype.create = function create(rpcImpl, requestDelimited, responseDelimited) {
-		var rpcService = new rpc.Service(rpcImpl, requestDelimited, responseDelimited);
-		for (var i = 0, method; i < this.methodsArray.length; ++i) {
-			var methodName = util.lcFirst((method = this._methodsArray[i]).resolve().name).replace(/[^$\w_]/g, "");
-			rpcService[methodName] = util.codegen(["r", "c"], reservedRe.test(methodName) ? methodName + "_" : methodName)("return this.rpcCall(m,q,s,r,c)")({
-				m: method,
-				q: method.resolvedRequestType.ctor,
-				s: method.resolvedResponseType.ctor
-			});
-		}
-		return rpcService;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/message.js
-var require_message$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Message;
-	var util = require_minimal$1();
-	/**
-	* Constructs a new message instance.
-	* @classdesc Abstract runtime message.
-	* @constructor
-	* @param {Properties<T>} [properties] Properties to set
-	* @template T extends object = object
-	*/
-	function Message(properties) {
-		if (properties) for (var keys = Object.keys(properties), i = 0; i < keys.length; ++i) {
-			var key = keys[i];
-			if (key === "__proto__") continue;
-			this[key] = properties[key];
-		}
-	}
-	/**
-	* Reference to the reflected type.
-	* @name Message.$type
-	* @type {Type}
-	* @readonly
-	*/
-	/**
-	* Reference to the reflected type.
-	* @name Message#$type
-	* @type {Type}
-	* @readonly
-	*/
-	/**
-	* Creates a new message of this type using the specified properties.
-	* @param {Object.<string,*>} [properties] Properties to set
-	* @returns {Message<T>} Message instance
-	* @template T extends Message<T>
-	* @this Constructor<T>
-	*/
-	Message.create = function create(properties) {
-		return this.$type.create(properties);
-	};
-	/**
-	* Encodes a message of this type.
-	* @param {T|Object.<string,*>} message Message to encode
-	* @param {Writer} [writer] Writer to use
-	* @returns {Writer} Writer
-	* @template T extends Message<T>
-	* @this Constructor<T>
-	*/
-	Message.encode = function encode(message, writer) {
-		return this.$type.encode(message, writer);
-	};
-	/**
-	* Encodes a message of this type preceeded by its length as a varint.
-	* @param {T|Object.<string,*>} message Message to encode
-	* @param {Writer} [writer] Writer to use
-	* @returns {Writer} Writer
-	* @template T extends Message<T>
-	* @this Constructor<T>
-	*/
-	Message.encodeDelimited = function encodeDelimited(message, writer) {
-		return this.$type.encodeDelimited(message, writer);
-	};
-	/**
-	* Decodes a message of this type.
-	* @name Message.decode
-	* @function
-	* @param {Reader|Uint8Array} reader Reader or buffer to decode
-	* @returns {T} Decoded message
-	* @template T extends Message<T>
-	* @this Constructor<T>
-	*/
-	Message.decode = function decode(reader) {
-		return this.$type.decode(reader);
-	};
-	/**
-	* Decodes a message of this type preceeded by its length as a varint.
-	* @name Message.decodeDelimited
-	* @function
-	* @param {Reader|Uint8Array} reader Reader or buffer to decode
-	* @returns {T} Decoded message
-	* @template T extends Message<T>
-	* @this Constructor<T>
-	*/
-	Message.decodeDelimited = function decodeDelimited(reader) {
-		return this.$type.decodeDelimited(reader);
-	};
-	/**
-	* Verifies a message of this type.
-	* @name Message.verify
-	* @function
-	* @param {Object.<string,*>} message Plain object to verify
-	* @returns {string|null} `null` if valid, otherwise the reason why it is not
-	*/
-	Message.verify = function verify(message) {
-		return this.$type.verify(message);
-	};
-	/**
-	* Creates a new message of this type from a plain object. Also converts values to their respective internal types.
-	* @param {Object.<string,*>} object Plain object
-	* @returns {T} Message instance
-	* @template T extends Message<T>
-	* @this Constructor<T>
-	*/
-	Message.fromObject = function fromObject(object) {
-		return this.$type.fromObject(object);
-	};
-	/**
-	* Creates a plain object from a message of this type. Also converts values to other types if specified.
-	* @param {T} message Message instance
-	* @param {IConversionOptions} [options] Conversion options
-	* @returns {Object.<string,*>} Plain object
-	* @template T extends Message<T>
-	* @this Constructor<T>
-	*/
-	Message.toObject = function toObject(message, options) {
-		return this.$type.toObject(message, options);
-	};
-	/**
-	* Converts this message to JSON.
-	* @returns {Object.<string,*>} JSON object
-	*/
-	Message.prototype.toJSON = function toJSON() {
-		return this.$type.toObject(this, util.toJSONOptions);
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/decoder.js
-var require_decoder$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = decoder;
-	var Enum = require_enum$1(), types = require_types$1(), util = require_util$1();
-	function missing(field) {
-		return "missing required '" + field.name + "'";
-	}
-	/**
-	* Generates a decoder specific to the specified message type.
-	* @param {Type} mtype Message type
-	* @returns {Codegen} Codegen instance
-	*/
-	function decoder(mtype) {
-		var gen = util.codegen([
-			"r",
-			"l",
-			"e",
-			"n"
-		], mtype.name + "$decode")("if(!(r instanceof Reader))")("r=Reader.create(r)")("if(n===undefined)n=0")("if(n>Reader.recursionLimit)")("throw Error(\"maximum nesting depth exceeded\")")("var c=l===undefined?r.len:r.pos+l,m=new this.ctor" + (mtype.fieldsArray.filter(function(field) {
-			return field.map;
-		}).length ? ",k,value" : ""))("while(r.pos<c){")("var t=r.uint32()")("if(t===e)")("break")("switch(t>>>3){");
-		var i = 0;
-		for (; i < mtype.fieldsArray.length; ++i) {
-			var field = mtype._fieldsArray[i].resolve(), type = field.resolvedType instanceof Enum ? "int32" : field.type, ref = "m" + util.safeProp(field.name);
-			gen("case %i: {", field.id);
-			if (field.map) {
-				gen("if(%s===util.emptyObject)", ref)("%s={}", ref)("var c2 = r.uint32()+r.pos");
-				if (types.defaults[field.keyType] !== void 0) gen("k=%j", types.defaults[field.keyType]);
-				else gen("k=null");
-				if (types.defaults[type] !== void 0) gen("value=%j", types.defaults[type]);
-				else gen("value=null");
-				gen("while(r.pos<c2){")("var tag2=r.uint32()")("switch(tag2>>>3){")("case 1: k=r.%s(); break", field.keyType)("case 2:");
-				if (types.basic[type] === void 0) gen("value=types[%i].decode(r,r.uint32(),undefined,n+1)", i);
-				else gen("value=r.%s()", type);
-				gen("break")("default:")("r.skipType(tag2&7,n)")("break")("}")("}");
-				if (types.long[field.keyType] !== void 0) gen("%s[typeof k===\"object\"?util.longToHash(k):k]=value", ref);
-				else {
-					if (field.keyType === "string") gen("if(k===\"__proto__\")")("util.makeProp(%s,k)", ref);
-					gen("%s[k]=value", ref);
-				}
-			} else if (field.repeated) {
-				gen("if(!(%s&&%s.length))", ref, ref)("%s=[]", ref);
-				if (types.packed[type] !== void 0) gen("if((t&7)===2){")("var c2=r.uint32()+r.pos")("while(r.pos<c2)")("%s.push(r.%s())", ref, type)("}else");
-				if (types.basic[type] === void 0) gen(field.delimited ? "%s.push(types[%i].decode(r,undefined,((t&~7)|4),n+1))" : "%s.push(types[%i].decode(r,r.uint32(),undefined,n+1))", ref, i);
-				else gen("%s.push(r.%s())", ref, type);
-			} else if (types.basic[type] === void 0) gen(field.delimited ? "%s=types[%i].decode(r,undefined,((t&~7)|4),n+1)" : "%s=types[%i].decode(r,r.uint32(),undefined,n+1)", ref, i);
-			else gen("%s=r.%s()", ref, type);
-			gen("break")("}");
-		}
-		gen("default:")("r.skipType(t&7,n)")("break")("}")("}");
-		for (i = 0; i < mtype._fieldsArray.length; ++i) {
-			var rfield = mtype._fieldsArray[i];
-			if (rfield.required) gen("if(!m.hasOwnProperty(%j))", rfield.name)("throw util.ProtocolError(%j,{instance:m})", missing(rfield));
-		}
-		return gen("return m");
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/verifier.js
-var require_verifier$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = verifier;
-	var Enum = require_enum$1(), util = require_util$1();
-	function invalid(field, expected) {
-		return field.name + ": " + expected + (field.repeated && expected !== "array" ? "[]" : field.map && expected !== "object" ? "{k:" + field.keyType + "}" : "") + " expected";
-	}
-	/**
-	* Generates a partial value verifier.
-	* @param {Codegen} gen Codegen instance
-	* @param {Field} field Reflected field
-	* @param {number} fieldIndex Field index
-	* @param {string} ref Variable reference
-	* @returns {Codegen} Codegen instance
-	* @ignore
-	*/
-	function genVerifyValue(gen, field, fieldIndex, ref) {
-		if (field.resolvedType) if (field.resolvedType instanceof Enum) {
-			gen("switch(%s){", ref)("default:")("return%j", invalid(field, "enum value"));
-			for (var keys = Object.keys(field.resolvedType.values), j = 0; j < keys.length; ++j) gen("case %i:", field.resolvedType.values[keys[j]]);
-			gen("break")("}");
-		} else gen("{")("var e=types[%i].verify(%s,n+1);", fieldIndex, ref)("if(e)")("return%j+e", field.name + ".")("}");
-		else switch (field.type) {
-			case "int32":
-			case "uint32":
-			case "sint32":
-			case "fixed32":
-			case "sfixed32":
-				gen("if(!util.isInteger(%s))", ref)("return%j", invalid(field, "integer"));
-				break;
-			case "int64":
-			case "uint64":
-			case "sint64":
-			case "fixed64":
-			case "sfixed64":
-				gen("if(!util.isInteger(%s)&&!(%s&&util.isInteger(%s.low)&&util.isInteger(%s.high)))", ref, ref, ref, ref)("return%j", invalid(field, "integer|Long"));
-				break;
-			case "float":
-			case "double":
-				gen("if(typeof %s!==\"number\")", ref)("return%j", invalid(field, "number"));
-				break;
-			case "bool":
-				gen("if(typeof %s!==\"boolean\")", ref)("return%j", invalid(field, "boolean"));
-				break;
-			case "string":
-				gen("if(!util.isString(%s))", ref)("return%j", invalid(field, "string"));
-				break;
-			case "bytes":
-				gen("if(!(%s&&typeof %s.length===\"number\"||util.isString(%s)))", ref, ref, ref)("return%j", invalid(field, "buffer"));
-				break;
-		}
-		return gen;
-	}
-	/**
-	* Generates a partial key verifier.
-	* @param {Codegen} gen Codegen instance
-	* @param {Field} field Reflected field
-	* @param {string} ref Variable reference
-	* @returns {Codegen} Codegen instance
-	* @ignore
-	*/
-	function genVerifyKey(gen, field, ref) {
-		switch (field.keyType) {
-			case "int32":
-			case "uint32":
-			case "sint32":
-			case "fixed32":
-			case "sfixed32":
-				gen("if(!util.key32Re.test(%s))", ref)("return%j", invalid(field, "integer key"));
-				break;
-			case "int64":
-			case "uint64":
-			case "sint64":
-			case "fixed64":
-			case "sfixed64":
-				gen("if(!util.key64Re.test(%s))", ref)("return%j", invalid(field, "integer|Long key"));
-				break;
-			case "bool":
-				gen("if(!util.key2Re.test(%s))", ref)("return%j", invalid(field, "boolean key"));
-				break;
-		}
-		return gen;
-	}
-	/**
-	* Generates a verifier specific to the specified message type.
-	* @param {Type} mtype Message type
-	* @returns {Codegen} Codegen instance
-	*/
-	function verifier(mtype) {
-		var gen = util.codegen(["m", "n"], mtype.name + "$verify")("if(typeof m!==\"object\"||m===null)")("return%j", "object expected")("if(n===undefined)n=0")("if(n>util.recursionLimit)")("return%j", "maximum nesting depth exceeded");
-		var oneofs = mtype.oneofsArray, seenFirstField = {};
-		if (oneofs.length) gen("var p={}");
-		for (var i = 0; i < mtype.fieldsArray.length; ++i) {
-			var field = mtype._fieldsArray[i].resolve(), ref = "m" + util.safeProp(field.name);
-			if (field.optional) gen("if(%s!=null&&m.hasOwnProperty(%j)){", ref, field.name);
-			if (field.map) {
-				gen("if(!util.isObject(%s))", ref)("return%j", invalid(field, "object"))("var k=Object.keys(%s)", ref)("for(var i=0;i<k.length;++i){");
-				genVerifyKey(gen, field, "k[i]");
-				genVerifyValue(gen, field, i, ref + "[k[i]]")("}");
-			} else if (field.repeated) {
-				gen("if(!Array.isArray(%s))", ref)("return%j", invalid(field, "array"))("for(var i=0;i<%s.length;++i){", ref);
-				genVerifyValue(gen, field, i, ref + "[i]")("}");
-			} else {
-				if (field.partOf) {
-					var oneofProp = util.safeProp(field.partOf.name);
-					if (seenFirstField[field.partOf.name] === 1) gen("if(p%s===1)", oneofProp)("return%j", field.partOf.name + ": multiple values");
-					seenFirstField[field.partOf.name] = 1;
-					gen("p%s=1", oneofProp);
-				}
-				genVerifyValue(gen, field, i, ref);
-			}
-			if (field.optional) gen("}");
-		}
-		return gen("return null");
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/converter.js
-var require_converter$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	/**
-	* Runtime message from/to plain object converters.
-	* @namespace
-	*/
-	var converter = exports;
-	var Enum = require_enum$1(), util = require_util$1();
-	/**
-	* Generates a partial value fromObject conveter.
-	* @param {Codegen} gen Codegen instance
-	* @param {Field} field Reflected field
-	* @param {number} fieldIndex Field index
-	* @param {string} prop Property reference
-	* @returns {Codegen} Codegen instance
-	* @ignore
-	*/
-	function genValuePartial_fromObject(gen, field, fieldIndex, prop) {
-		var defaultAlreadyEmitted = false;
-		if (field.resolvedType) if (field.resolvedType instanceof Enum) {
-			gen("switch(d%s){", prop);
-			for (var values = field.resolvedType.values, keys = Object.keys(values), i = 0; i < keys.length; ++i) {
-				if (values[keys[i]] === field.typeDefault && !defaultAlreadyEmitted) {
-					gen("default:")("if(typeof(d%s)===\"number\"){m%s=d%s;break}", prop, prop, prop);
-					if (!field.repeated) gen("break");
-					defaultAlreadyEmitted = true;
-				}
-				gen("case%j:", keys[i])("case %i:", values[keys[i]])("m%s=%j", prop, values[keys[i]])("break");
-			}
-			gen("}");
-		} else gen("if(typeof d%s!==\"object\")", prop)("throw TypeError(%j)", field.fullName + ": object expected")("m%s=types[%i].fromObject(d%s,n+1)", prop, fieldIndex, prop);
-		else {
-			var isUnsigned = false;
-			switch (field.type) {
-				case "double":
-				case "float":
-					gen("m%s=Number(d%s)", prop, prop);
-					break;
-				case "uint32":
-				case "fixed32":
-					gen("m%s=d%s>>>0", prop, prop);
-					break;
-				case "int32":
-				case "sint32":
-				case "sfixed32":
-					gen("m%s=d%s|0", prop, prop);
-					break;
-				case "uint64": isUnsigned = true;
-				case "int64":
-				case "sint64":
-				case "fixed64":
-				case "sfixed64":
-					gen("if(util.Long)")("(m%s=util.Long.fromValue(d%s)).unsigned=%j", prop, prop, isUnsigned)("else if(typeof d%s===\"string\")", prop)("m%s=parseInt(d%s,10)", prop, prop)("else if(typeof d%s===\"number\")", prop)("m%s=d%s", prop, prop)("else if(typeof d%s===\"object\")", prop)("m%s=new util.LongBits(d%s.low>>>0,d%s.high>>>0).toNumber(%s)", prop, prop, prop, isUnsigned ? "true" : "");
-					break;
-				case "bytes":
-					gen("if(typeof d%s===\"string\")", prop)("util.base64.decode(d%s,m%s=util.newBuffer(util.base64.length(d%s)),0)", prop, prop, prop)("else if(d%s.length >= 0)", prop)("m%s=d%s", prop, prop);
-					break;
-				case "string":
-					gen("m%s=String(d%s)", prop, prop);
-					break;
-				case "bool":
-					gen("m%s=Boolean(d%s)", prop, prop);
-					break;
-			}
-		}
-		return gen;
-	}
-	/**
-	* Generates a plain object to runtime message converter specific to the specified message type.
-	* @param {Type} mtype Message type
-	* @returns {Codegen} Codegen instance
-	*/
-	converter.fromObject = function fromObject(mtype) {
-		var fields = mtype.fieldsArray;
-		var gen = util.codegen(["d", "n"], mtype.name + "$fromObject")("if(d instanceof this.ctor)")("return d")("if(n===undefined)n=0")("if(n>util.recursionLimit)")("throw Error(\"maximum nesting depth exceeded\")");
-		if (!fields.length) return gen("return new this.ctor");
-		gen("var m=new this.ctor");
-		for (var i = 0; i < fields.length; ++i) {
-			var field = fields[i].resolve(), prop = util.safeProp(field.name);
-			if (field.map) {
-				gen("if(d%s){", prop)("if(typeof d%s!==\"object\")", prop)("throw TypeError(%j)", field.fullName + ": object expected")("m%s={}", prop)("for(var ks=Object.keys(d%s),i=0;i<ks.length;++i){", prop);
-				gen("if(ks[i]===\"__proto__\")")("util.makeProp(m%s,ks[i])", prop);
-				genValuePartial_fromObject(gen, field, i, prop + "[ks[i]]")("}")("}");
-			} else if (field.repeated) {
-				gen("if(d%s){", prop)("if(!Array.isArray(d%s))", prop)("throw TypeError(%j)", field.fullName + ": array expected")("m%s=[]", prop)("for(var i=0;i<d%s.length;++i){", prop);
-				genValuePartial_fromObject(gen, field, i, prop + "[i]")("}")("}");
-			} else {
-				if (!(field.resolvedType instanceof Enum)) gen("if(d%s!=null){", prop);
-				genValuePartial_fromObject(gen, field, i, prop);
-				if (!(field.resolvedType instanceof Enum)) gen("}");
-			}
-		}
-		return gen("return m");
-	};
-	/**
-	* Generates a partial value toObject converter.
-	* @param {Codegen} gen Codegen instance
-	* @param {Field} field Reflected field
-	* @param {number} fieldIndex Field index
-	* @param {string} prop Property reference
-	* @returns {Codegen} Codegen instance
-	* @ignore
-	*/
-	function genValuePartial_toObject(gen, field, fieldIndex, prop) {
-		if (field.resolvedType) if (field.resolvedType instanceof Enum) gen("d%s=o.enums===String?(types[%i].values[m%s]===undefined?m%s:types[%i].values[m%s]):m%s", prop, fieldIndex, prop, prop, fieldIndex, prop, prop);
-		else gen("d%s=types[%i].toObject(m%s,o)", prop, fieldIndex, prop);
-		else {
-			var isUnsigned = false;
-			switch (field.type) {
-				case "double":
-				case "float":
-					gen("d%s=o.json&&!isFinite(m%s)?String(m%s):m%s", prop, prop, prop, prop);
-					break;
-				case "uint64": isUnsigned = true;
-				case "int64":
-				case "sint64":
-				case "fixed64":
-				case "sfixed64":
-					gen("if(typeof m%s===\"number\")", prop)("d%s=o.longs===String?String(m%s):m%s", prop, prop, prop)("else")("d%s=o.longs===String?util.Long.prototype.toString.call(m%s):o.longs===Number?new util.LongBits(m%s.low>>>0,m%s.high>>>0).toNumber(%s):m%s", prop, prop, prop, prop, isUnsigned ? "true" : "", prop);
-					break;
-				case "bytes":
-					gen("d%s=o.bytes===String?util.base64.encode(m%s,0,m%s.length):o.bytes===Array?Array.prototype.slice.call(m%s):m%s", prop, prop, prop, prop, prop);
-					break;
-				default:
-					gen("d%s=m%s", prop, prop);
-					break;
-			}
-		}
-		return gen;
-	}
-	/**
-	* Generates a runtime message to plain object converter specific to the specified message type.
-	* @param {Type} mtype Message type
-	* @returns {Codegen} Codegen instance
-	*/
-	converter.toObject = function toObject(mtype) {
-		var fields = mtype.fieldsArray.slice().sort(util.compareFieldsById);
-		if (!fields.length) return util.codegen()("return {}");
-		var gen = util.codegen(["m", "o"], mtype.name + "$toObject")("if(!o)")("o={}")("var d={}");
-		var repeatedFields = [], mapFields = [], normalFields = [], i = 0;
-		for (; i < fields.length; ++i) if (!fields[i].partOf) (fields[i].resolve().repeated ? repeatedFields : fields[i].map ? mapFields : normalFields).push(fields[i]);
-		if (repeatedFields.length) {
-			gen("if(o.arrays||o.defaults){");
-			for (i = 0; i < repeatedFields.length; ++i) gen("d%s=[]", util.safeProp(repeatedFields[i].name));
-			gen("}");
-		}
-		if (mapFields.length) {
-			gen("if(o.objects||o.defaults){");
-			for (i = 0; i < mapFields.length; ++i) gen("d%s={}", util.safeProp(mapFields[i].name));
-			gen("}");
-		}
-		if (normalFields.length) {
-			gen("if(o.defaults){");
-			for (i = 0; i < normalFields.length; ++i) {
-				var field = normalFields[i], prop = util.safeProp(field.name);
-				if (field.resolvedType instanceof Enum) gen("d%s=o.enums===String?%j:%j", prop, field.resolvedType.valuesById[field.typeDefault], field.typeDefault);
-				else if (field.long) gen("if(util.Long){")("var n=new util.Long(%i,%i,%j)", field.typeDefault.low, field.typeDefault.high, field.typeDefault.unsigned)("d%s=o.longs===String?n.toString():o.longs===Number?n.toNumber():n", prop)("}else")("d%s=o.longs===String?%j:%i", prop, field.typeDefault.toString(), field.typeDefault.toNumber());
-				else if (field.bytes) {
-					var arrayDefault = Array.prototype.slice.call(field.typeDefault);
-					gen("if(o.bytes===String)d%s=%j", prop, String.fromCharCode.apply(String, field.typeDefault))("else{")("d%s=%j", prop, arrayDefault)("if(o.bytes!==Array)d%s=util.newBuffer(d%s)", prop, prop)("}");
-				} else gen("d%s=%j", prop, field.typeDefault);
-			}
-			gen("}");
-		}
-		var hasKs2 = false;
-		for (i = 0; i < fields.length; ++i) {
-			var field = fields[i], index = mtype._fieldsArray.indexOf(field), prop = util.safeProp(field.name);
-			if (field.map) {
-				if (!hasKs2) {
-					hasKs2 = true;
-					gen("var ks2");
-				}
-				gen("if(m%s&&(ks2=Object.keys(m%s)).length){", prop, prop)("d%s={}", prop)("for(var j=0;j<ks2.length;++j){");
-				gen("if(ks2[j]===\"__proto__\")")("util.makeProp(d%s,ks2[j])", prop);
-				genValuePartial_toObject(gen, field, index, prop + "[ks2[j]]")("}");
-			} else if (field.repeated) {
-				gen("if(m%s&&m%s.length){", prop, prop)("d%s=[]", prop)("for(var j=0;j<m%s.length;++j){", prop);
-				genValuePartial_toObject(gen, field, index, prop + "[j]")("}");
-			} else {
-				gen("if(m%s!=null&&m.hasOwnProperty(%j)){", prop, field.name);
-				genValuePartial_toObject(gen, field, index, prop);
-				if (field.partOf) gen("if(o.oneofs)")("d%s=%j", util.safeProp(field.partOf.name), field.name);
-			}
-			gen("}");
-		}
-		return gen("return d");
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/wrappers.js
-var require_wrappers$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	/**
-	* Wrappers for common types.
-	* @type {Object.<string,IWrapper>}
-	* @const
-	*/
-	var wrappers = exports;
-	var Message = require_message$1();
-	/**
-	* From object converter part of an {@link IWrapper}.
-	* @typedef WrapperFromObjectConverter
-	* @type {function}
-	* @param {Object.<string,*>} object Plain object
-	* @returns {Message<{}>} Message instance
-	* @this Type
-	*/
-	/**
-	* To object converter part of an {@link IWrapper}.
-	* @typedef WrapperToObjectConverter
-	* @type {function}
-	* @param {Message<{}>} message Message instance
-	* @param {IConversionOptions} [options] Conversion options
-	* @returns {Object.<string,*>} Plain object
-	* @this Type
-	*/
-	/**
-	* Common type wrapper part of {@link wrappers}.
-	* @interface IWrapper
-	* @property {WrapperFromObjectConverter} [fromObject] From object converter
-	* @property {WrapperToObjectConverter} [toObject] To object converter
-	*/
-	wrappers[".google.protobuf.Any"] = {
-		fromObject: function(object, depth) {
-			if (object && object["@type"]) {
-				var name = object["@type"].substring(object["@type"].lastIndexOf("/") + 1);
-				var type = this.lookup(name);
-				/* istanbul ignore else */
-				if (type) {
-					var type_url = object["@type"].charAt(0) === "." ? object["@type"].slice(1) : object["@type"];
-					if (type_url.indexOf("/") === -1) type_url = "/" + type_url;
-					var nextDepth = depth === void 0 ? 1 : depth + 1;
-					return this.create({
-						type_url,
-						value: type.encode(type.fromObject(object, nextDepth)).finish()
-					});
-				}
-			}
-			return this.fromObject(object, depth);
-		},
-		toObject: function(message, options) {
-			var googleApi = "type.googleapis.com/";
-			var prefix = "";
-			var name = "";
-			if (options && options.json && message.type_url && message.value) {
-				name = message.type_url.substring(message.type_url.lastIndexOf("/") + 1);
-				prefix = message.type_url.substring(0, message.type_url.lastIndexOf("/") + 1);
-				var type = this.lookup(name);
-				/* istanbul ignore else */
-				if (type) message = type.decode(message.value);
-			}
-			if (!(message instanceof this.ctor) && message instanceof Message) {
-				var object = message.$type.toObject(message, options);
-				var messageName = message.$type.fullName[0] === "." ? message.$type.fullName.slice(1) : message.$type.fullName;
-				if (prefix === "") prefix = googleApi;
-				name = prefix + messageName;
-				object["@type"] = name;
-				return object;
-			}
-			return this.toObject(message, options);
-		}
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/type.js
-var require_type$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Type;
-	var Namespace = require_namespace$1();
-	((Type.prototype = Object.create(Namespace.prototype)).constructor = Type).className = "Type";
-	var Enum = require_enum$1(), OneOf = require_oneof$1(), Field = require_field$1(), MapField = require_mapfield$1(), Service = require_service$2(), Message = require_message$1(), Reader = require_reader$1(), Writer = require_writer$1(), util = require_util$1(), encoder = require_encoder$1(), decoder = require_decoder$1(), verifier = require_verifier$1(), converter = require_converter$1(), wrappers = require_wrappers$1();
-	/**
-	* Constructs a new reflected message type instance.
-	* @classdesc Reflected message type.
-	* @extends NamespaceBase
-	* @constructor
-	* @param {string} name Message name
-	* @param {Object.<string,*>} [options] Declared options
-	*/
-	function Type(name, options) {
-		name = name.replace(/\W/g, "");
-		Namespace.call(this, name, options);
-		/**
-		* Message fields.
-		* @type {Object.<string,Field>}
-		*/
-		this.fields = {};
-		/**
-		* Oneofs declared within this namespace, if any.
-		* @type {Object.<string,OneOf>}
-		*/
-		this.oneofs = void 0;
-		/**
-		* Extension ranges, if any.
-		* @type {number[][]}
-		*/
-		this.extensions = void 0;
-		/**
-		* Reserved ranges, if any.
-		* @type {Array.<number[]|string>}
-		*/
-		this.reserved = void 0;
-		this.group = void 0;
-		/**
-		* Cached fields by id.
-		* @type {Object.<number,Field>|null}
-		* @private
-		*/
-		this._fieldsById = null;
-		/**
-		* Cached fields as an array.
-		* @type {Field[]|null}
-		* @private
-		*/
-		this._fieldsArray = null;
-		/**
-		* Cached oneofs as an array.
-		* @type {OneOf[]|null}
-		* @private
-		*/
-		this._oneofsArray = null;
-		/**
-		* Cached constructor.
-		* @type {Constructor<{}>}
-		* @private
-		*/
-		this._ctor = null;
-	}
-	Object.defineProperties(Type.prototype, {
-		/**
-		* Message fields by id.
-		* @name Type#fieldsById
-		* @type {Object.<number,Field>}
-		* @readonly
-		*/
-		fieldsById: { get: function() {
-			/* istanbul ignore if */
-			if (this._fieldsById) return this._fieldsById;
-			this._fieldsById = {};
-			for (var names = Object.keys(this.fields), i = 0; i < names.length; ++i) {
-				var field = this.fields[names[i]], id = field.id;
-				/* istanbul ignore if */
-				if (this._fieldsById[id]) throw Error("duplicate id " + id + " in " + this);
-				this._fieldsById[id] = field;
-			}
-			return this._fieldsById;
-		} },
-		/**
-		* Fields of this message as an array for iteration.
-		* @name Type#fieldsArray
-		* @type {Field[]}
-		* @readonly
-		*/
-		fieldsArray: { get: function() {
-			return this._fieldsArray || (this._fieldsArray = util.toArray(this.fields));
-		} },
-		/**
-		* Oneofs of this message as an array for iteration.
-		* @name Type#oneofsArray
-		* @type {OneOf[]}
-		* @readonly
-		*/
-		oneofsArray: { get: function() {
-			return this._oneofsArray || (this._oneofsArray = util.toArray(this.oneofs));
-		} },
-		/**
-		* The registered constructor, if any registered, otherwise a generic constructor.
-		* Assigning a function replaces the internal constructor. If the function does not extend {@link Message} yet, its prototype will be setup accordingly and static methods will be populated. If it already extends {@link Message}, it will just replace the internal constructor.
-		* @name Type#ctor
-		* @type {Constructor<{}>}
-		*/
-		ctor: {
-			get: function() {
-				return this._ctor || (this.ctor = Type.generateConstructor(this)());
-			},
-			set: function(ctor) {
-				var prototype = ctor.prototype;
-				if (!(prototype instanceof Message)) {
-					(ctor.prototype = new Message()).constructor = ctor;
-					util.merge(ctor.prototype, prototype);
-				}
-				ctor.$type = ctor.prototype.$type = this;
-				util.merge(ctor, Message, true);
-				this._ctor = ctor;
-				var i = 0;
-				for (; i < this.fieldsArray.length; ++i) this._fieldsArray[i].resolve();
-				var ctorProperties = {};
-				for (i = 0; i < this.oneofsArray.length; ++i) ctorProperties[this._oneofsArray[i].resolve().name] = {
-					get: util.oneOfGetter(this._oneofsArray[i].oneof),
-					set: util.oneOfSetter(this._oneofsArray[i].oneof)
-				};
-				if (i) Object.defineProperties(ctor.prototype, ctorProperties);
-			}
-		}
-	});
-	/**
-	* Generates a constructor function for the specified type.
-	* @param {Type} mtype Message type
-	* @returns {Codegen} Codegen instance
-	*/
-	Type.generateConstructor = function generateConstructor(mtype) {
-		var gen = util.codegen(["p"], mtype.name);
-		for (var i = 0, field; i < mtype.fieldsArray.length; ++i) if ((field = mtype._fieldsArray[i]).map) gen("this%s={}", util.safeProp(field.name));
-		else if (field.repeated) gen("this%s=[]", util.safeProp(field.name));
-		return gen("if(p)for(var ks=Object.keys(p),i=0;i<ks.length;++i)if(p[ks[i]]!=null&&ks[i]!==\"__proto__\")")("this[ks[i]]=p[ks[i]]");
-	};
-	function clearCache(type) {
-		type._fieldsById = type._fieldsArray = type._oneofsArray = null;
-		delete type.encode;
-		delete type.decode;
-		delete type.verify;
-		return type;
-	}
-	/**
-	* Message type descriptor.
-	* @interface IType
-	* @extends INamespace
-	* @property {Object.<string,IOneOf>} [oneofs] Oneof descriptors
-	* @property {Object.<string,IField>} fields Field descriptors
-	* @property {number[][]} [extensions] Extension ranges
-	* @property {Array.<number[]|string>} [reserved] Reserved ranges
-	* @property {boolean} [group=false] Whether a legacy group or not
-	*/
-	/**
-	* Creates a message type from a message type descriptor.
-	* @param {string} name Message name
-	* @param {IType} json Message type descriptor
-	* @returns {Type} Created message type
-	*/
-	Type.fromJSON = function fromJSON(name, json) {
-		var type = new Type(name, json.options);
-		type.extensions = json.extensions;
-		type.reserved = json.reserved;
-		var names = Object.keys(json.fields), i = 0;
-		for (; i < names.length; ++i) type.add((typeof json.fields[names[i]].keyType !== "undefined" ? MapField.fromJSON : Field.fromJSON)(names[i], json.fields[names[i]]));
-		if (json.oneofs) for (names = Object.keys(json.oneofs), i = 0; i < names.length; ++i) type.add(OneOf.fromJSON(names[i], json.oneofs[names[i]]));
-		if (json.nested) for (names = Object.keys(json.nested), i = 0; i < names.length; ++i) {
-			var nested = json.nested[names[i]];
-			type.add((nested.id !== void 0 ? Field.fromJSON : nested.fields !== void 0 ? Type.fromJSON : nested.values !== void 0 ? Enum.fromJSON : nested.methods !== void 0 ? Service.fromJSON : Namespace.fromJSON)(names[i], nested));
-		}
-		if (json.extensions && json.extensions.length) type.extensions = json.extensions;
-		if (json.reserved && json.reserved.length) type.reserved = json.reserved;
-		if (json.group) type.group = true;
-		if (json.comment) type.comment = json.comment;
-		if (json.edition) type._edition = json.edition;
-		type._defaultEdition = "proto3";
-		return type;
-	};
-	/**
-	* Converts this message type to a message type descriptor.
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {IType} Message type descriptor
-	*/
-	Type.prototype.toJSON = function toJSON(toJSONOptions) {
-		var inherited = Namespace.prototype.toJSON.call(this, toJSONOptions);
-		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
-		return util.toObject([
-			"edition",
-			this._editionToJSON(),
-			"options",
-			inherited && inherited.options || void 0,
-			"oneofs",
-			Namespace.arrayToJSON(this.oneofsArray, toJSONOptions),
-			"fields",
-			Namespace.arrayToJSON(this.fieldsArray.filter(function(obj) {
-				return !obj.declaringField;
-			}), toJSONOptions) || {},
-			"extensions",
-			this.extensions && this.extensions.length ? this.extensions : void 0,
-			"reserved",
-			this.reserved && this.reserved.length ? this.reserved : void 0,
-			"group",
-			this.group || void 0,
-			"nested",
-			inherited && inherited.nested || void 0,
-			"comment",
-			keepComments ? this.comment : void 0
-		]);
-	};
-	/**
-	* @override
-	*/
-	Type.prototype.resolveAll = function resolveAll() {
-		if (!this._needsRecursiveResolve) return this;
-		Namespace.prototype.resolveAll.call(this);
-		var oneofs = this.oneofsArray;
-		i = 0;
-		while (i < oneofs.length) oneofs[i++].resolve();
-		var fields = this.fieldsArray, i = 0;
-		while (i < fields.length) fields[i++].resolve();
-		return this;
-	};
-	/**
-	* @override
-	*/
-	Type.prototype._resolveFeaturesRecursive = function _resolveFeaturesRecursive(edition) {
-		if (!this._needsRecursiveFeatureResolution) return this;
-		edition = this._edition || edition;
-		Namespace.prototype._resolveFeaturesRecursive.call(this, edition);
-		this.oneofsArray.forEach((oneof) => {
-			oneof._resolveFeatures(edition);
-		});
-		this.fieldsArray.forEach((field) => {
-			field._resolveFeatures(edition);
-		});
-		return this;
-	};
-	/**
-	* @override
-	*/
-	Type.prototype.get = function get(name) {
-		if (Object.prototype.hasOwnProperty.call(this.fields, name)) return this.fields[name];
-		if (this.oneofs && Object.prototype.hasOwnProperty.call(this.oneofs, name)) return this.oneofs[name];
-		if (this.nested && Object.prototype.hasOwnProperty.call(this.nested, name)) return this.nested[name];
-		return null;
-	};
-	/**
-	* Adds a nested object to this type.
-	* @param {ReflectionObject} object Nested object to add
-	* @returns {Type} `this`
-	* @throws {TypeError} If arguments are invalid
-	* @throws {Error} If there is already a nested object with this name or, if a field, when there is already a field with this id
-	*/
-	Type.prototype.add = function add(object) {
-		if (this.get(object.name)) throw Error("duplicate name '" + object.name + "' in " + this);
-		if (object instanceof Field && object.extend === void 0) {
-			if (this._fieldsById ? this._fieldsById[object.id] : this.fieldsById[object.id]) throw Error("duplicate id " + object.id + " in " + this);
-			if (this.isReservedId(object.id)) throw Error("id " + object.id + " is reserved in " + this);
-			if (this.isReservedName(object.name)) throw Error("name '" + object.name + "' is reserved in " + this);
-			if (object.name === "__proto__") return this;
-			if (object.parent) object.parent.remove(object);
-			this.fields[object.name] = object;
-			object.message = this;
-			object.onAdd(this);
-			return clearCache(this);
-		}
-		if (object instanceof OneOf) {
-			if (object.name === "__proto__") return this;
-			if (!this.oneofs) this.oneofs = {};
-			this.oneofs[object.name] = object;
-			object.onAdd(this);
-			return clearCache(this);
-		}
-		return Namespace.prototype.add.call(this, object);
-	};
-	/**
-	* Removes a nested object from this type.
-	* @param {ReflectionObject} object Nested object to remove
-	* @returns {Type} `this`
-	* @throws {TypeError} If arguments are invalid
-	* @throws {Error} If `object` is not a member of this type
-	*/
-	Type.prototype.remove = function remove(object) {
-		if (object instanceof Field && object.extend === void 0) {
-			/* istanbul ignore if */
-			if (!this.fields || this.fields[object.name] !== object) throw Error(object + " is not a member of " + this);
-			delete this.fields[object.name];
-			object.parent = null;
-			object.onRemove(this);
-			return clearCache(this);
-		}
-		if (object instanceof OneOf) {
-			/* istanbul ignore if */
-			if (!this.oneofs || this.oneofs[object.name] !== object) throw Error(object + " is not a member of " + this);
-			delete this.oneofs[object.name];
-			object.parent = null;
-			object.onRemove(this);
-			return clearCache(this);
-		}
-		return Namespace.prototype.remove.call(this, object);
-	};
-	/**
-	* Tests if the specified id is reserved.
-	* @param {number} id Id to test
-	* @returns {boolean} `true` if reserved, otherwise `false`
-	*/
-	Type.prototype.isReservedId = function isReservedId(id) {
-		return Namespace.isReservedId(this.reserved, id);
-	};
-	/**
-	* Tests if the specified name is reserved.
-	* @param {string} name Name to test
-	* @returns {boolean} `true` if reserved, otherwise `false`
-	*/
-	Type.prototype.isReservedName = function isReservedName(name) {
-		return Namespace.isReservedName(this.reserved, name);
-	};
-	/**
-	* Creates a new message of this type using the specified properties.
-	* @param {Object.<string,*>} [properties] Properties to set
-	* @returns {Message<{}>} Message instance
-	*/
-	Type.prototype.create = function create(properties) {
-		return new this.ctor(properties);
-	};
-	/**
-	* Sets up {@link Type#encode|encode}, {@link Type#decode|decode} and {@link Type#verify|verify}.
-	* @returns {Type} `this`
-	*/
-	Type.prototype.setup = function setup() {
-		var fullName = this.fullName, types = [];
-		for (var i = 0; i < this.fieldsArray.length; ++i) types.push(this._fieldsArray[i].resolve().resolvedType);
-		this.encode = encoder(this)({
-			Writer,
-			types,
-			util
-		});
-		this.decode = decoder(this)({
-			Reader,
-			types,
-			util
-		});
-		this.verify = verifier(this)({
-			types,
-			util
-		});
-		this.fromObject = converter.fromObject(this)({
-			types,
-			util
-		});
-		this.toObject = converter.toObject(this)({
-			types,
-			util
-		});
-		var wrapper = wrappers[fullName];
-		if (wrapper) {
-			var originalThis = Object.create(this);
-			originalThis.fromObject = this.fromObject;
-			this.fromObject = wrapper.fromObject.bind(originalThis);
-			originalThis.toObject = this.toObject;
-			this.toObject = wrapper.toObject.bind(originalThis);
-		}
-		return this;
-	};
-	/**
-	* Encodes a message of this type. Does not implicitly {@link Type#verify|verify} messages.
-	* @param {Message<{}>|Object.<string,*>} message Message instance or plain object
-	* @param {Writer} [writer] Writer to encode to
-	* @returns {Writer} writer
-	*/
-	Type.prototype.encode = function encode_setup(message, writer) {
-		return this.setup().encode(message, writer);
-	};
-	/**
-	* Encodes a message of this type preceeded by its byte length as a varint. Does not implicitly {@link Type#verify|verify} messages.
-	* @param {Message<{}>|Object.<string,*>} message Message instance or plain object
-	* @param {Writer} [writer] Writer to encode to
-	* @returns {Writer} writer
-	*/
-	Type.prototype.encodeDelimited = function encodeDelimited(message, writer) {
-		return this.encode(message, writer && writer.len ? writer.fork() : writer).ldelim();
-	};
-	/**
-	* Decodes a message of this type.
-	* @param {Reader|Uint8Array} reader Reader or buffer to decode from
-	* @param {number} [length] Length of the message, if known beforehand
-	* @param {number} [end] Expected group end tag, if decoding a group
-	* @param {number} [depth] Current nesting depth
-	* @returns {Message<{}>} Decoded message
-	* @throws {Error} If the payload is not a reader or valid buffer
-	* @throws {util.ProtocolError<{}>} If required fields are missing
-	*/
-	Type.prototype.decode = function decode_setup(reader, length, end, depth) {
-		return this.setup().decode(reader, length, end, depth);
-	};
-	/**
-	* Decodes a message of this type preceeded by its byte length as a varint.
-	* @param {Reader|Uint8Array} reader Reader or buffer to decode from
-	* @returns {Message<{}>} Decoded message
-	* @throws {Error} If the payload is not a reader or valid buffer
-	* @throws {util.ProtocolError} If required fields are missing
-	*/
-	Type.prototype.decodeDelimited = function decodeDelimited(reader) {
-		if (!(reader instanceof Reader)) reader = Reader.create(reader);
-		return this.decode(reader, reader.uint32());
-	};
-	/**
-	* Verifies that field values are valid and that required fields are present.
-	* @param {Object.<string,*>} message Plain object to verify
-	* @param {number} [depth] Current nesting depth
-	* @returns {null|string} `null` if valid, otherwise the reason why it is not
-	*/
-	Type.prototype.verify = function verify_setup(message, depth) {
-		return this.setup().verify(message, depth);
-	};
-	/**
-	* Creates a new message of this type from a plain object. Also converts values to their respective internal types.
-	* @param {Object.<string,*>} object Plain object to convert
-	* @param {number} [depth] Current nesting depth
-	* @returns {Message<{}>} Message instance
-	*/
-	Type.prototype.fromObject = function fromObject(object, depth) {
-		return this.setup().fromObject(object, depth);
-	};
-	/**
-	* Conversion options as used by {@link Type#toObject} and {@link Message.toObject}.
-	* @interface IConversionOptions
-	* @property {Function} [longs] Long conversion type.
-	* Valid values are `String` and `Number` (the global types).
-	* Defaults to copy the present value, which is a possibly unsafe number without and a {@link Long} with a long library.
-	* @property {Function} [enums] Enum value conversion type.
-	* Only valid value is `String` (the global type).
-	* Defaults to copy the present value, which is the numeric id.
-	* @property {Function} [bytes] Bytes value conversion type.
-	* Valid values are `Array` and (a base64 encoded) `String` (the global types).
-	* Defaults to copy the present value, which usually is a Buffer under node and an Uint8Array in the browser.
-	* @property {boolean} [defaults=false] Also sets default values on the resulting object
-	* @property {boolean} [arrays=false] Sets empty arrays for missing repeated fields even if `defaults=false`
-	* @property {boolean} [objects=false] Sets empty objects for missing map fields even if `defaults=false`
-	* @property {boolean} [oneofs=false] Includes virtual oneof properties set to the present field's name, if any
-	* @property {boolean} [json=false] Performs additional JSON compatibility conversions, i.e. NaN and Infinity to strings
-	*/
-	/**
-	* Creates a plain object from a message of this type. Also converts values to other types if specified.
-	* @param {Message<{}>} message Message instance
-	* @param {IConversionOptions} [options] Conversion options
-	* @returns {Object.<string,*>} Plain object
-	*/
-	Type.prototype.toObject = function toObject(message, options) {
-		return this.setup().toObject(message, options);
-	};
-	/**
-	* Decorator function as returned by {@link Type.d} (TypeScript).
-	* @typedef TypeDecorator
-	* @type {function}
-	* @param {Constructor<T>} target Target constructor
-	* @returns {undefined}
-	* @template T extends Message<T>
-	*/
-	/**
-	* Type decorator (TypeScript).
-	* @param {string} [typeName] Type name, defaults to the constructor's name
-	* @returns {TypeDecorator<T>} Decorator function
-	* @template T extends Message<T>
-	*/
-	Type.d = function decorateType(typeName) {
-		return function typeDecorator(target) {
-			util.decorateType(target, typeName);
-		};
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/root.js
-var require_root$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Root;
-	var Namespace = require_namespace$1();
-	((Root.prototype = Object.create(Namespace.prototype)).constructor = Root).className = "Root";
-	var Field = require_field$1(), Enum = require_enum$1(), OneOf = require_oneof$1(), util = require_util$1();
-	var Type, parse, common;
-	/**
-	* Constructs a new root namespace instance.
-	* @classdesc Root namespace wrapping all types, enums, services, sub-namespaces etc. that belong together.
-	* @extends NamespaceBase
-	* @constructor
-	* @param {Object.<string,*>} [options] Top level options
-	*/
-	function Root(options) {
-		Namespace.call(this, "", options);
-		/**
-		* Deferred extension fields.
-		* @type {Field[]}
-		*/
-		this.deferred = [];
-		/**
-		* Resolved file names of loaded files.
-		* @type {string[]}
-		*/
-		this.files = [];
-		/**
-		* Edition, defaults to proto2 if unspecified.
-		* @type {string}
-		* @private
-		*/
-		this._edition = "proto2";
-		/**
-		* Global lookup cache of fully qualified names.
-		* @type {Object.<string,ReflectionObject>}
-		* @private
-		*/
-		this._fullyQualifiedObjects = {};
-	}
-	/**
-	* Loads a namespace descriptor into a root namespace.
-	* @param {INamespace} json Namespace descriptor
-	* @param {Root} [root] Root namespace, defaults to create a new one if omitted
-	* @returns {Root} Root namespace
-	*/
-	Root.fromJSON = function fromJSON(json, root) {
-		if (!root) root = new Root();
-		if (json.options) root.setOptions(json.options);
-		return root.addJSON(json.nested).resolveAll();
-	};
-	/**
-	* Resolves the path of an imported file, relative to the importing origin.
-	* This method exists so you can override it with your own logic in case your imports are scattered over multiple directories.
-	* @function
-	* @param {string} origin The file name of the importing file
-	* @param {string} target The file name being imported
-	* @returns {string|null} Resolved path to `target` or `null` to skip the file
-	*/
-	Root.prototype.resolvePath = util.path.resolve;
-	/**
-	* Fetch content from file path or url
-	* This method exists so you can override it with your own logic.
-	* @function
-	* @param {string} path File path or url
-	* @param {FetchCallback} callback Callback function
-	* @returns {undefined}
-	*/
-	Root.prototype.fetch = util.fetch;
-	/* istanbul ignore next */
-	function SYNC() {}
-	/**
-	* Loads one or multiple .proto or preprocessed .json files into this root namespace and calls the callback.
-	* @param {string|string[]} filename Names of one or multiple files to load
-	* @param {IParseOptions} options Parse options
-	* @param {LoadCallback} callback Callback function
-	* @returns {undefined}
-	*/
-	Root.prototype.load = function load(filename, options, callback) {
-		if (typeof options === "function") {
-			callback = options;
-			options = void 0;
-		}
-		var self = this;
-		if (!callback) return util.asPromise(load, self, filename, options);
-		var sync = callback === SYNC;
-		function finish(err, root) {
-			/* istanbul ignore if */
-			if (!callback) return;
-			if (sync) throw err;
-			if (root) root.resolveAll();
-			var cb = callback;
-			callback = null;
-			cb(err, root);
-		}
-		function getBundledFileName(filename) {
-			var idx = filename.lastIndexOf("google/protobuf/");
-			if (idx > -1) {
-				var altname = filename.substring(idx);
-				if (altname in common) return altname;
-			}
-			return null;
-		}
-		function process(filename, source) {
-			try {
-				if (util.isString(source) && source.charAt(0) === "{") source = JSON.parse(source);
-				if (!util.isString(source)) self.setOptions(source.options).addJSON(source.nested);
-				else {
-					parse.filename = filename;
-					var parsed = parse(source, self, options), resolved, i = 0;
-					if (parsed.imports) {
-						for (; i < parsed.imports.length; ++i) if (resolved = getBundledFileName(parsed.imports[i]) || self.resolvePath(filename, parsed.imports[i])) fetch(resolved);
-					}
-					if (parsed.weakImports) {
-						for (i = 0; i < parsed.weakImports.length; ++i) if (resolved = getBundledFileName(parsed.weakImports[i]) || self.resolvePath(filename, parsed.weakImports[i])) fetch(resolved, true);
-					}
-				}
-			} catch (err) {
-				finish(err);
-			}
-			if (!sync && !queued) finish(null, self);
-		}
-		function fetch(filename, weak) {
-			filename = getBundledFileName(filename) || filename;
-			if (self.files.indexOf(filename) > -1) return;
-			self.files.push(filename);
-			if (filename in common) {
-				if (sync) process(filename, common[filename]);
-				else {
-					++queued;
-					setTimeout(function() {
-						--queued;
-						process(filename, common[filename]);
-					});
-				}
-				return;
-			}
-			if (sync) {
-				var source;
-				try {
-					source = util.fs.readFileSync(filename).toString("utf8");
-				} catch (err) {
-					if (!weak) finish(err);
-					return;
-				}
-				process(filename, source);
-			} else {
-				++queued;
-				self.fetch(filename, function(err, source) {
-					--queued;
-					/* istanbul ignore if */
-					if (!callback) return;
-					if (err) {
-						/* istanbul ignore else */
-						if (!weak) finish(err);
-						else if (!queued) finish(null, self);
-						return;
-					}
-					process(filename, source);
-				});
-			}
-		}
-		var queued = 0;
-		if (util.isString(filename)) filename = [filename];
-		for (var i = 0, resolved; i < filename.length; ++i) if (resolved = self.resolvePath("", filename[i])) fetch(resolved);
-		if (sync) {
-			self.resolveAll();
-			return self;
-		}
-		if (!queued) finish(null, self);
-		return self;
-	};
-	/**
-	* Loads one or multiple .proto or preprocessed .json files into this root namespace and calls the callback.
-	* @function Root#load
-	* @param {string|string[]} filename Names of one or multiple files to load
-	* @param {LoadCallback} callback Callback function
-	* @returns {undefined}
-	* @variation 2
-	*/
-	/**
-	* Loads one or multiple .proto or preprocessed .json files into this root namespace and returns a promise.
-	* @function Root#load
-	* @param {string|string[]} filename Names of one or multiple files to load
-	* @param {IParseOptions} [options] Parse options. Defaults to {@link parse.defaults} when omitted.
-	* @returns {Promise<Root>} Promise
-	* @variation 3
-	*/
-	/**
-	* Synchronously loads one or multiple .proto or preprocessed .json files into this root namespace (node only).
-	* @function Root#loadSync
-	* @param {string|string[]} filename Names of one or multiple files to load
-	* @param {IParseOptions} [options] Parse options. Defaults to {@link parse.defaults} when omitted.
-	* @returns {Root} Root namespace
-	* @throws {Error} If synchronous fetching is not supported (i.e. in browsers) or if a file's syntax is invalid
-	*/
-	Root.prototype.loadSync = function loadSync(filename, options) {
-		if (!util.isNode) throw Error("not supported");
-		return this.load(filename, options, SYNC);
-	};
-	/**
-	* @override
-	*/
-	Root.prototype.resolveAll = function resolveAll() {
-		if (!this._needsRecursiveResolve) return this;
-		if (this.deferred.length) throw Error("unresolvable extensions: " + this.deferred.map(function(field) {
-			return "'extend " + field.extend + "' in " + field.parent.fullName;
-		}).join(", "));
-		return Namespace.prototype.resolveAll.call(this);
-	};
-	var exposeRe = /^[A-Z]/;
-	/**
-	* Handles a deferred declaring extension field by creating a sister field to represent it within its extended type.
-	* @param {Root} root Root instance
-	* @param {Field} field Declaring extension field witin the declaring type
-	* @returns {boolean} `true` if successfully added to the extended type, `false` otherwise
-	* @inner
-	* @ignore
-	*/
-	function tryHandleExtension(root, field) {
-		var extendedType = field.parent.lookup(field.extend);
-		if (extendedType) {
-			var sisterField = new Field(field.fullName, field.id, field.type, field.rule, void 0, field.options);
-			if (extendedType.get(sisterField.name)) return true;
-			sisterField.declaringField = field;
-			field.extensionField = sisterField;
-			extendedType.add(sisterField);
-			return true;
-		}
-		return false;
-	}
-	/**
-	* Called when any object is added to this root or its sub-namespaces.
-	* @param {ReflectionObject} object Object added
-	* @returns {undefined}
-	* @private
-	*/
-	Root.prototype._handleAdd = function _handleAdd(object) {
-		if (object instanceof Field) {
-			if (object.extend !== void 0 && !object.extensionField) {
-				if (!tryHandleExtension(this, object)) this.deferred.push(object);
-			}
-		} else if (object instanceof Enum) {
-			if (exposeRe.test(object.name)) object.parent[object.name] = object.values;
-		} else if (!(object instanceof OneOf)) {
-			if (object instanceof Type) for (var i = 0; i < this.deferred.length;) if (tryHandleExtension(this, this.deferred[i])) this.deferred.splice(i, 1);
-			else ++i;
-			for (var j = 0; j < object.nestedArray.length; ++j) this._handleAdd(object._nestedArray[j]);
-			if (exposeRe.test(object.name)) object.parent[object.name] = object;
-		}
-		if (object instanceof Type || object instanceof Enum || object instanceof Field) this._fullyQualifiedObjects[object.fullName] = object;
-	};
-	/**
-	* Called when any object is removed from this root or its sub-namespaces.
-	* @param {ReflectionObject} object Object removed
-	* @returns {undefined}
-	* @private
-	*/
-	Root.prototype._handleRemove = function _handleRemove(object) {
-		if (object instanceof Field) {
-			if (object.extend !== void 0) if (object.extensionField) {
-				object.extensionField.parent.remove(object.extensionField);
-				object.extensionField = null;
-			} else {
-				var index = this.deferred.indexOf(object);
-				/* istanbul ignore else */
-				if (index > -1) this.deferred.splice(index, 1);
-			}
-		} else if (object instanceof Enum) {
-			if (exposeRe.test(object.name)) delete object.parent[object.name];
-		} else if (object instanceof Namespace) {
-			for (var i = 0; i < object.nestedArray.length; ++i) this._handleRemove(object._nestedArray[i]);
-			if (exposeRe.test(object.name)) delete object.parent[object.name];
-		}
-		delete this._fullyQualifiedObjects[object.fullName];
-	};
-	Root._configure = function(Type_, parse_, common_) {
-		Type = Type_;
-		parse = parse_;
-		common = common_;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/util.js
-var require_util$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	/**
-	* Various utility functions.
-	* @namespace
-	*/
-	var util = module.exports = require_minimal$1();
-	var roots = require_roots$1();
-	var Type, Enum;
-	util.codegen = require_codegen$1();
-	util.fetch = require_fetch$1();
-	util.path = require_path$1();
-	util.patterns = require_patterns$1();
-	var reservedRe = util.patterns.reservedRe, unsafePropertyRe = util.patterns.unsafePropertyRe;
-	/**
-	* Node's fs module if available.
-	* @type {Object.<string,*>}
-	*/
-	util.fs = util.inquire("fs");
-	/**
-	* Converts an object's values to an array.
-	* @param {Object.<string,*>} object Object to convert
-	* @returns {Array.<*>} Converted array
-	*/
-	util.toArray = function toArray(object) {
-		if (object) {
-			var keys = Object.keys(object), array = new Array(keys.length), index = 0;
-			while (index < keys.length) array[index] = object[keys[index++]];
-			return array;
-		}
-		return [];
-	};
-	/**
-	* Converts an array of keys immediately followed by their respective value to an object, omitting undefined values.
-	* @param {Array.<*>} array Array to convert
-	* @returns {Object.<string,*>} Converted object
-	*/
-	util.toObject = function toObject(array) {
-		var object = {}, index = 0;
-		while (index < array.length) {
-			var key = array[index++], val = array[index++];
-			if (val !== void 0) object[key] = val;
-		}
-		return object;
-	};
-	/**
-	* Tests whether the specified name is a reserved word in JS.
-	* @param {string} name Name to test
-	* @returns {boolean} `true` if reserved, otherwise `false`
-	*/
-	util.isReserved = function isReserved(name) {
-		return reservedRe.test(name);
-	};
-	/**
-	* Returns a safe property accessor for the specified property name.
-	* @param {string} prop Property name
-	* @returns {string} Safe accessor
-	*/
-	util.safeProp = function safeProp(prop) {
-		if (!/^[$\w_]+$/.test(prop) || reservedRe.test(prop)) return "[" + JSON.stringify(prop) + "]";
-		return "." + prop;
-	};
-	/**
-	* Converts the first character of a string to upper case.
-	* @param {string} str String to convert
-	* @returns {string} Converted string
-	*/
-	util.ucFirst = function ucFirst(str) {
-		return str.charAt(0).toUpperCase() + str.substring(1);
-	};
-	var camelCaseRe = /_([a-z])/g;
-	/**
-	* Converts a string to camel case.
-	* @param {string} str String to convert
-	* @returns {string} Converted string
-	*/
-	util.camelCase = function camelCase(str) {
-		return str.substring(0, 1) + str.substring(1).replace(camelCaseRe, function($0, $1) {
-			return $1.toUpperCase();
-		});
-	};
-	/**
-	* Compares reflected fields by id.
-	* @param {Field} a First field
-	* @param {Field} b Second field
-	* @returns {number} Comparison value
-	*/
-	util.compareFieldsById = function compareFieldsById(a, b) {
-		return a.id - b.id;
-	};
-	/**
-	* Decorator helper for types (TypeScript).
-	* @param {Constructor<T>} ctor Constructor function
-	* @param {string} [typeName] Type name, defaults to the constructor's name
-	* @returns {Type} Reflected type
-	* @template T extends Message<T>
-	* @property {Root} root Decorators root
-	*/
-	util.decorateType = function decorateType(ctor, typeName) {
-		/* istanbul ignore if */
-		if (ctor.$type) {
-			if (typeName && ctor.$type.name !== typeName) {
-				util.decorateRoot.remove(ctor.$type);
-				ctor.$type.name = typeName;
-				util.decorateRoot.add(ctor.$type);
-			}
-			return ctor.$type;
-		}
-		/* istanbul ignore next */
-		if (!Type) Type = require_type$1();
-		var type = new Type(typeName || ctor.name);
-		util.decorateRoot.add(type);
-		type.ctor = ctor;
-		Object.defineProperty(ctor, "$type", {
-			value: type,
-			enumerable: false
-		});
-		Object.defineProperty(ctor.prototype, "$type", {
-			value: type,
-			enumerable: false
-		});
-		return type;
-	};
-	var decorateEnumIndex = 0;
-	/**
-	* Decorator helper for enums (TypeScript).
-	* @param {Object} object Enum object
-	* @returns {Enum} Reflected enum
-	*/
-	util.decorateEnum = function decorateEnum(object) {
-		/* istanbul ignore if */
-		if (object.$type) return object.$type;
-		/* istanbul ignore next */
-		if (!Enum) Enum = require_enum$1();
-		var enm = new Enum("Enum" + decorateEnumIndex++, object);
-		util.decorateRoot.add(enm);
-		Object.defineProperty(object, "$type", {
-			value: enm,
-			enumerable: false
-		});
-		return enm;
-	};
-	/**
-	* Sets the value of a property by property path. If a value already exists, it is turned to an array
-	* @param {Object.<string,*>} dst Destination object
-	* @param {string} path dot '.' delimited path of the property to set
-	* @param {Object} value the value to set
-	* @param {boolean|undefined} [ifNotSet] Sets the option only if it isn't currently set
-	* @returns {Object.<string,*>} Destination object
-	*/
-	util.setProperty = function setProperty(dst, path, value, ifNotSet) {
-		function setProp(dst, path, value) {
-			var part = path.shift();
-			if (unsafePropertyRe.test(part)) return dst;
-			if (path.length > 0) dst[part] = setProp(dst[part] || {}, path, value);
-			else {
-				var prevValue = dst[part];
-				if (prevValue && ifNotSet) return dst;
-				if (prevValue) value = [].concat(prevValue).concat(value);
-				dst[part] = value;
-			}
-			return dst;
-		}
-		if (typeof dst !== "object") throw TypeError("dst must be an object");
-		if (!path) throw TypeError("path must be specified");
-		path = path.split(".");
-		return setProp(dst, path, value);
-	};
-	/**
-	* Decorator root (TypeScript).
-	* @name util.decorateRoot
-	* @type {Root}
-	* @readonly
-	*/
-	Object.defineProperty(util, "decorateRoot", { get: function() {
-		return roots["decorated"] || (roots["decorated"] = new (require_root$1())());
-	} });
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/types.js
-var require_types$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
-	/**
-	* Common type constants.
-	* @namespace
-	*/
-	var types = exports;
-	var util = require_util$1();
-	var s = [
-		"double",
-		"float",
-		"int32",
-		"uint32",
-		"sint32",
-		"fixed32",
-		"sfixed32",
-		"int64",
-		"uint64",
-		"sint64",
-		"fixed64",
-		"sfixed64",
-		"bool",
-		"string",
-		"bytes"
-	];
-	function bake(values, offset) {
-		var i = 0, o = Object.create(null);
-		offset |= 0;
-		while (i < values.length) o[s[i + offset]] = values[i++];
-		return o;
-	}
-	/**
-	* Basic type wire types.
-	* @type {Object.<string,number>}
-	* @const
-	* @property {number} double=1 Fixed64 wire type
-	* @property {number} float=5 Fixed32 wire type
-	* @property {number} int32=0 Varint wire type
-	* @property {number} uint32=0 Varint wire type
-	* @property {number} sint32=0 Varint wire type
-	* @property {number} fixed32=5 Fixed32 wire type
-	* @property {number} sfixed32=5 Fixed32 wire type
-	* @property {number} int64=0 Varint wire type
-	* @property {number} uint64=0 Varint wire type
-	* @property {number} sint64=0 Varint wire type
-	* @property {number} fixed64=1 Fixed64 wire type
-	* @property {number} sfixed64=1 Fixed64 wire type
-	* @property {number} bool=0 Varint wire type
-	* @property {number} string=2 Ldelim wire type
-	* @property {number} bytes=2 Ldelim wire type
-	*/
-	types.basic = bake([
-		1,
-		5,
-		0,
-		0,
-		0,
-		5,
-		5,
-		0,
-		0,
-		0,
-		1,
-		1,
-		0,
-		2,
-		2
-	]);
-	/**
-	* Basic type defaults.
-	* @type {Object.<string,*>}
-	* @const
-	* @property {number} double=0 Double default
-	* @property {number} float=0 Float default
-	* @property {number} int32=0 Int32 default
-	* @property {number} uint32=0 Uint32 default
-	* @property {number} sint32=0 Sint32 default
-	* @property {number} fixed32=0 Fixed32 default
-	* @property {number} sfixed32=0 Sfixed32 default
-	* @property {number} int64=0 Int64 default
-	* @property {number} uint64=0 Uint64 default
-	* @property {number} sint64=0 Sint32 default
-	* @property {number} fixed64=0 Fixed64 default
-	* @property {number} sfixed64=0 Sfixed64 default
-	* @property {boolean} bool=false Bool default
-	* @property {string} string="" String default
-	* @property {Array.<number>} bytes=Array(0) Bytes default
-	* @property {null} message=null Message default
-	*/
-	types.defaults = bake([
-		0,
-		0,
-		0,
-		0,
-		0,
-		0,
-		0,
-		0,
-		0,
-		0,
-		0,
-		0,
-		false,
-		"",
-		util.emptyArray,
-		null
-	]);
-	/**
-	* Basic long type wire types.
-	* @type {Object.<string,number>}
-	* @const
-	* @property {number} int64=0 Varint wire type
-	* @property {number} uint64=0 Varint wire type
-	* @property {number} sint64=0 Varint wire type
-	* @property {number} fixed64=1 Fixed64 wire type
-	* @property {number} sfixed64=1 Fixed64 wire type
-	*/
-	types.long = bake([
-		0,
-		0,
-		0,
-		1,
-		1
-	], 7);
-	/**
-	* Allowed types for map keys with their associated wire type.
-	* @type {Object.<string,number>}
-	* @const
-	* @property {number} int32=0 Varint wire type
-	* @property {number} uint32=0 Varint wire type
-	* @property {number} sint32=0 Varint wire type
-	* @property {number} fixed32=5 Fixed32 wire type
-	* @property {number} sfixed32=5 Fixed32 wire type
-	* @property {number} int64=0 Varint wire type
-	* @property {number} uint64=0 Varint wire type
-	* @property {number} sint64=0 Varint wire type
-	* @property {number} fixed64=1 Fixed64 wire type
-	* @property {number} sfixed64=1 Fixed64 wire type
-	* @property {number} bool=0 Varint wire type
-	* @property {number} string=2 Ldelim wire type
-	*/
-	types.mapKey = bake([
-		0,
-		0,
-		0,
-		5,
-		5,
-		0,
-		0,
-		0,
-		1,
-		1,
-		0,
-		2
-	], 2);
-	/**
-	* Allowed types for packed repeated fields with their associated wire type.
-	* @type {Object.<string,number>}
-	* @const
-	* @property {number} double=1 Fixed64 wire type
-	* @property {number} float=5 Fixed32 wire type
-	* @property {number} int32=0 Varint wire type
-	* @property {number} uint32=0 Varint wire type
-	* @property {number} sint32=0 Varint wire type
-	* @property {number} fixed32=5 Fixed32 wire type
-	* @property {number} sfixed32=5 Fixed32 wire type
-	* @property {number} int64=0 Varint wire type
-	* @property {number} uint64=0 Varint wire type
-	* @property {number} sint64=0 Varint wire type
-	* @property {number} fixed64=1 Fixed64 wire type
-	* @property {number} sfixed64=1 Fixed64 wire type
-	* @property {number} bool=0 Varint wire type
-	*/
-	types.packed = bake([
-		1,
-		5,
-		0,
-		0,
-		0,
-		5,
-		5,
-		0,
-		0,
-		0,
-		1,
-		1,
-		0
-	]);
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/field.js
-var require_field$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Field;
-	var ReflectionObject = require_object$1();
-	((Field.prototype = Object.create(ReflectionObject.prototype)).constructor = Field).className = "Field";
-	var Enum = require_enum$1(), types = require_types$1(), util = require_util$1();
-	var Type;
-	var ruleRe = /^required|optional|repeated$/;
-	/**
-	* Constructs a new message field instance. Note that {@link MapField|map fields} have their own class.
-	* @name Field
-	* @classdesc Reflected message field.
-	* @extends FieldBase
-	* @constructor
-	* @param {string} name Unique name within its namespace
-	* @param {number} id Unique id within its namespace
-	* @param {string} type Value type
-	* @param {string|Object.<string,*>} [rule="optional"] Field rule
-	* @param {string|Object.<string,*>} [extend] Extended type if different from parent
-	* @param {Object.<string,*>} [options] Declared options
-	*/
-	/**
-	* Constructs a field from a field descriptor.
-	* @param {string} name Field name
-	* @param {IField} json Field descriptor
-	* @returns {Field} Created field
-	* @throws {TypeError} If arguments are invalid
-	*/
-	Field.fromJSON = function fromJSON(name, json) {
-		var field = new Field(name, json.id, json.type, json.rule, json.extend, json.options, json.comment);
-		if (json.edition) field._edition = json.edition;
-		field._defaultEdition = "proto3";
-		return field;
-	};
-	/**
-	* Not an actual constructor. Use {@link Field} instead.
-	* @classdesc Base class of all reflected message fields. This is not an actual class but here for the sake of having consistent type definitions.
-	* @exports FieldBase
-	* @extends ReflectionObject
-	* @constructor
-	* @param {string} name Unique name within its namespace
-	* @param {number} id Unique id within its namespace
-	* @param {string} type Value type
-	* @param {string|Object.<string,*>} [rule="optional"] Field rule
-	* @param {string|Object.<string,*>} [extend] Extended type if different from parent
-	* @param {Object.<string,*>} [options] Declared options
-	* @param {string} [comment] Comment associated with this field
-	*/
-	function Field(name, id, type, rule, extend, options, comment) {
-		if (util.isObject(rule)) {
-			comment = extend;
-			options = rule;
-			rule = extend = void 0;
-		} else if (util.isObject(extend)) {
-			comment = options;
-			options = extend;
-			extend = void 0;
-		}
-		ReflectionObject.call(this, name, options);
-		if (!util.isInteger(id) || id < 0) throw TypeError("id must be a non-negative integer");
-		if (!util.isString(type)) throw TypeError("type must be a string");
-		if (rule !== void 0 && !ruleRe.test(rule = rule.toString().toLowerCase())) throw TypeError("rule must be a string rule");
-		if (extend !== void 0 && !util.isString(extend)) throw TypeError("extend must be a string");
-		/**
-		* Field rule, if any.
-		* @type {string|undefined}
-		*/
-		if (rule === "proto3_optional") rule = "optional";
-		this.rule = rule && rule !== "optional" ? rule : void 0;
-		/**
-		* Field type.
-		* @type {string}
-		*/
-		this.type = type;
-		/**
-		* Unique field id.
-		* @type {number}
-		*/
-		this.id = id;
-		/**
-		* Extended type if different from parent.
-		* @type {string|undefined}
-		*/
-		this.extend = extend || void 0;
-		/**
-		* Whether this field is repeated.
-		* @type {boolean}
-		*/
-		this.repeated = rule === "repeated";
-		/**
-		* Whether this field is a map or not.
-		* @type {boolean}
-		*/
-		this.map = false;
-		/**
-		* Message this field belongs to.
-		* @type {Type|null}
-		*/
-		this.message = null;
-		/**
-		* OneOf this field belongs to, if any,
-		* @type {OneOf|null}
-		*/
-		this.partOf = null;
-		/**
-		* The field type's default value.
-		* @type {*}
-		*/
-		this.typeDefault = null;
-		/**
-		* The field's default value on prototypes.
-		* @type {*}
-		*/
-		this.defaultValue = null;
-		/**
-		* Whether this field's value should be treated as a long.
-		* @type {boolean}
-		*/
-		this.long = util.Long ? types.long[type] !== void 0 : 		/* istanbul ignore next */ false;
-		/**
-		* Whether this field's value is a buffer.
-		* @type {boolean}
-		*/
-		this.bytes = type === "bytes";
-		/**
-		* Resolved type if not a basic type.
-		* @type {Type|Enum|null}
-		*/
-		this.resolvedType = null;
-		/**
-		* Sister-field within the extended type if a declaring extension field.
-		* @type {Field|null}
-		*/
-		this.extensionField = null;
-		/**
-		* Sister-field within the declaring namespace if an extended field.
-		* @type {Field|null}
-		*/
-		this.declaringField = null;
-		/**
-		* Comment for this field.
-		* @type {string|null}
-		*/
-		this.comment = comment;
-	}
-	/**
-	* Determines whether this field is required.
-	* @name Field#required
-	* @type {boolean}
-	* @readonly
-	*/
-	Object.defineProperty(Field.prototype, "required", { get: function() {
-		return this._features.field_presence === "LEGACY_REQUIRED";
-	} });
-	/**
-	* Determines whether this field is not required.
-	* @name Field#optional
-	* @type {boolean}
-	* @readonly
-	*/
-	Object.defineProperty(Field.prototype, "optional", { get: function() {
-		return !this.required;
-	} });
-	/**
-	* Determines whether this field uses tag-delimited encoding.  In proto2 this
-	* corresponded to group syntax.
-	* @name Field#delimited
-	* @type {boolean}
-	* @readonly
-	*/
-	Object.defineProperty(Field.prototype, "delimited", { get: function() {
-		return this.resolvedType instanceof Type && this._features.message_encoding === "DELIMITED";
-	} });
-	/**
-	* Determines whether this field is packed. Only relevant when repeated.
-	* @name Field#packed
-	* @type {boolean}
-	* @readonly
-	*/
-	Object.defineProperty(Field.prototype, "packed", { get: function() {
-		return this._features.repeated_field_encoding === "PACKED";
-	} });
-	/**
-	* Determines whether this field tracks presence.
-	* @name Field#hasPresence
-	* @type {boolean}
-	* @readonly
-	*/
-	Object.defineProperty(Field.prototype, "hasPresence", { get: function() {
-		if (this.repeated || this.map) return false;
-		return this.partOf || this.declaringField || this.extensionField || this._features.field_presence !== "IMPLICIT";
-	} });
-	/**
-	* @override
-	*/
-	Field.prototype.setOption = function setOption(name, value, ifNotSet) {
-		return ReflectionObject.prototype.setOption.call(this, name, value, ifNotSet);
-	};
-	/**
-	* Field descriptor.
-	* @interface IField
-	* @property {string} [rule="optional"] Field rule
-	* @property {string} type Field type
-	* @property {number} id Field id
-	* @property {Object.<string,*>} [options] Field options
-	*/
-	/**
-	* Extension field descriptor.
-	* @interface IExtensionField
-	* @extends IField
-	* @property {string} extend Extended type
-	*/
-	/**
-	* Converts this field to a field descriptor.
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {IField} Field descriptor
-	*/
-	Field.prototype.toJSON = function toJSON(toJSONOptions) {
-		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
-		return util.toObject([
-			"edition",
-			this._editionToJSON(),
-			"rule",
-			this.rule !== "optional" && this.rule || void 0,
-			"type",
-			this.type,
-			"id",
-			this.id,
-			"extend",
-			this.extend,
-			"options",
-			this.options,
-			"comment",
-			keepComments ? this.comment : void 0
-		]);
-	};
-	/**
-	* Resolves this field's type references.
-	* @returns {Field} `this`
-	* @throws {Error} If any reference cannot be resolved
-	*/
-	Field.prototype.resolve = function resolve() {
-		if (this.resolved) return this;
-		if ((this.typeDefault = types.defaults[this.type]) === void 0) {
-			this.resolvedType = (this.declaringField ? this.declaringField.parent : this.parent).lookupTypeOrEnum(this.type);
-			if (this.resolvedType instanceof Type) this.typeDefault = null;
-			else this.typeDefault = this.resolvedType.values[Object.keys(this.resolvedType.values)[0]];
-		} else if (this.options && this.options.proto3_optional) this.typeDefault = null;
-		if (this.options && this.options["default"] != null) {
-			this.typeDefault = this.options["default"];
-			if (this.resolvedType instanceof Enum && typeof this.typeDefault === "string") this.typeDefault = this.resolvedType.values[this.typeDefault];
-		}
-		if (this.options) {
-			if (this.options.packed !== void 0 && this.resolvedType && !(this.resolvedType instanceof Enum)) delete this.options.packed;
-			if (!Object.keys(this.options).length) this.options = void 0;
-		}
-		if (this.long) {
-			this.typeDefault = util.Long.fromNumber(this.typeDefault, this.type.charAt(0) === "u");
-			/* istanbul ignore else */
-			if (Object.freeze) Object.freeze(this.typeDefault);
-		} else if (this.bytes && typeof this.typeDefault === "string") {
-			var buf;
-			if (util.base64.test(this.typeDefault)) util.base64.decode(this.typeDefault, buf = util.newBuffer(util.base64.length(this.typeDefault)), 0);
-			else util.utf8.write(this.typeDefault, buf = util.newBuffer(util.utf8.length(this.typeDefault)), 0);
-			this.typeDefault = buf;
-		}
-		if (this.map) this.defaultValue = util.emptyObject;
-		else if (this.repeated) this.defaultValue = util.emptyArray;
-		else this.defaultValue = this.typeDefault;
-		if (this.parent instanceof Type) this.parent.ctor.prototype[this.name] = this.defaultValue;
-		return ReflectionObject.prototype.resolve.call(this);
-	};
-	/**
-	* Infers field features from legacy syntax that may have been specified differently.
-	* in older editions.
-	* @param {string|undefined} edition The edition this proto is on, or undefined if pre-editions
-	* @returns {object} The feature values to override
-	*/
-	Field.prototype._inferLegacyProtoFeatures = function _inferLegacyProtoFeatures(edition) {
-		if (edition !== "proto2" && edition !== "proto3") return {};
-		var features = {};
-		if (this.rule === "required") features.field_presence = "LEGACY_REQUIRED";
-		if (this.parent && types.defaults[this.type] === void 0) {
-			var type = this.parent.get(this.type.split(".").pop());
-			if (type && type instanceof Type && type.group) features.message_encoding = "DELIMITED";
-		}
-		if (this.getOption("packed") === true) features.repeated_field_encoding = "PACKED";
-		else if (this.getOption("packed") === false) features.repeated_field_encoding = "EXPANDED";
-		return features;
-	};
-	/**
-	* @override
-	*/
-	Field.prototype._resolveFeatures = function _resolveFeatures(edition) {
-		return ReflectionObject.prototype._resolveFeatures.call(this, this._edition || edition);
-	};
-	/**
-	* Decorator function as returned by {@link Field.d} and {@link MapField.d} (TypeScript).
-	* @typedef FieldDecorator
-	* @type {function}
-	* @param {Object} prototype Target prototype
-	* @param {string} fieldName Field name
-	* @returns {undefined}
-	*/
-	/**
-	* Field decorator (TypeScript).
-	* @name Field.d
-	* @function
-	* @param {number} fieldId Field id
-	* @param {"double"|"float"|"int32"|"uint32"|"sint32"|"fixed32"|"sfixed32"|"int64"|"uint64"|"sint64"|"fixed64"|"sfixed64"|"string"|"bool"|"bytes"|Object} fieldType Field type
-	* @param {"optional"|"required"|"repeated"} [fieldRule="optional"] Field rule
-	* @param {T} [defaultValue] Default value
-	* @returns {FieldDecorator} Decorator function
-	* @template T extends number | number[] | Long | Long[] | string | string[] | boolean | boolean[] | Uint8Array | Uint8Array[] | Buffer | Buffer[]
-	*/
-	Field.d = function decorateField(fieldId, fieldType, fieldRule, defaultValue) {
-		if (typeof fieldType === "function") fieldType = util.decorateType(fieldType).name;
-		else if (fieldType && typeof fieldType === "object") fieldType = util.decorateEnum(fieldType).name;
-		return function fieldDecorator(prototype, fieldName) {
-			util.decorateType(prototype.constructor).add(new Field(fieldName, fieldId, fieldType, fieldRule, { "default": defaultValue }));
-		};
-	};
-	Field._configure = function configure(Type_) {
-		Type = Type_;
-	};
-}));
-/**
-* Field decorator (TypeScript).
-* @name Field.d
-* @function
-* @param {number} fieldId Field id
-* @param {Constructor<T>|string} fieldType Field type
-* @param {"optional"|"required"|"repeated"} [fieldRule="optional"] Field rule
-* @returns {FieldDecorator} Decorator function
-* @template T extends Message<T>
-* @variation 2
-*/
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/oneof.js
-var require_oneof$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = OneOf;
-	var ReflectionObject = require_object$1();
-	((OneOf.prototype = Object.create(ReflectionObject.prototype)).constructor = OneOf).className = "OneOf";
-	var Field = require_field$1(), util = require_util$1();
-	/**
-	* Constructs a new oneof instance.
-	* @classdesc Reflected oneof.
-	* @extends ReflectionObject
-	* @constructor
-	* @param {string} name Oneof name
-	* @param {string[]|Object.<string,*>} [fieldNames] Field names
-	* @param {Object.<string,*>} [options] Declared options
-	* @param {string} [comment] Comment associated with this field
-	*/
-	function OneOf(name, fieldNames, options, comment) {
-		if (!Array.isArray(fieldNames)) {
-			options = fieldNames;
-			fieldNames = void 0;
-		}
-		ReflectionObject.call(this, name, options);
-		/* istanbul ignore if */
-		if (!(fieldNames === void 0 || Array.isArray(fieldNames))) throw TypeError("fieldNames must be an Array");
-		/**
-		* Field names that belong to this oneof.
-		* @type {string[]}
-		*/
-		this.oneof = fieldNames || [];
-		/**
-		* Fields that belong to this oneof as an array for iteration.
-		* @type {Field[]}
-		* @readonly
-		*/
-		this.fieldsArray = [];
-		/**
-		* Comment for this field.
-		* @type {string|null}
-		*/
-		this.comment = comment;
-	}
-	/**
-	* Oneof descriptor.
-	* @interface IOneOf
-	* @property {Array.<string>} oneof Oneof field names
-	* @property {Object.<string,*>} [options] Oneof options
-	*/
-	/**
-	* Constructs a oneof from a oneof descriptor.
-	* @param {string} name Oneof name
-	* @param {IOneOf} json Oneof descriptor
-	* @returns {OneOf} Created oneof
-	* @throws {TypeError} If arguments are invalid
-	*/
-	OneOf.fromJSON = function fromJSON(name, json) {
-		return new OneOf(name, json.oneof, json.options, json.comment);
-	};
-	/**
-	* Converts this oneof to a oneof descriptor.
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {IOneOf} Oneof descriptor
-	*/
-	OneOf.prototype.toJSON = function toJSON(toJSONOptions) {
-		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
-		return util.toObject([
-			"options",
-			this.options,
-			"oneof",
-			this.oneof,
-			"comment",
-			keepComments ? this.comment : void 0
-		]);
-	};
-	/**
-	* Adds the fields of the specified oneof to the parent if not already done so.
-	* @param {OneOf} oneof The oneof
-	* @returns {undefined}
-	* @inner
-	* @ignore
-	*/
-	function addFieldsToParent(oneof) {
-		if (oneof.parent) {
-			for (var i = 0; i < oneof.fieldsArray.length; ++i) if (!oneof.fieldsArray[i].parent) oneof.parent.add(oneof.fieldsArray[i]);
-		}
-	}
-	/**
-	* Adds a field to this oneof and removes it from its current parent, if any.
-	* @param {Field} field Field to add
-	* @returns {OneOf} `this`
-	*/
-	OneOf.prototype.add = function add(field) {
-		/* istanbul ignore if */
-		if (!(field instanceof Field)) throw TypeError("field must be a Field");
-		if (field.parent && field.parent !== this.parent) field.parent.remove(field);
-		this.oneof.push(field.name);
-		this.fieldsArray.push(field);
-		field.partOf = this;
-		addFieldsToParent(this);
-		return this;
-	};
-	/**
-	* Removes a field from this oneof and puts it back to the oneof's parent.
-	* @param {Field} field Field to remove
-	* @returns {OneOf} `this`
-	*/
-	OneOf.prototype.remove = function remove(field) {
-		/* istanbul ignore if */
-		if (!(field instanceof Field)) throw TypeError("field must be a Field");
-		var index = this.fieldsArray.indexOf(field);
-		/* istanbul ignore if */
-		if (index < 0) throw Error(field + " is not a member of " + this);
-		this.fieldsArray.splice(index, 1);
-		index = this.oneof.indexOf(field.name);
-		/* istanbul ignore else */
-		if (index > -1) this.oneof.splice(index, 1);
-		field.partOf = null;
-		return this;
-	};
-	/**
-	* @override
-	*/
-	OneOf.prototype.onAdd = function onAdd(parent) {
-		ReflectionObject.prototype.onAdd.call(this, parent);
-		var self = this;
-		for (var i = 0; i < this.oneof.length; ++i) {
-			var field = parent.get(this.oneof[i]);
-			if (field && !field.partOf) {
-				field.partOf = self;
-				self.fieldsArray.push(field);
-			}
-		}
-		addFieldsToParent(this);
-	};
-	/**
-	* @override
-	*/
-	OneOf.prototype.onRemove = function onRemove(parent) {
-		for (var i = 0, field; i < this.fieldsArray.length; ++i) if ((field = this.fieldsArray[i]).parent) field.parent.remove(field);
-		ReflectionObject.prototype.onRemove.call(this, parent);
-	};
-	/**
-	* Determines whether this field corresponds to a synthetic oneof created for
-	* a proto3 optional field.  No behavioral logic should depend on this, but it
-	* can be relevant for reflection.
-	* @name OneOf#isProto3Optional
-	* @type {boolean}
-	* @readonly
-	*/
-	Object.defineProperty(OneOf.prototype, "isProto3Optional", { get: function() {
-		if (this.fieldsArray == null || this.fieldsArray.length !== 1) return false;
-		var field = this.fieldsArray[0];
-		return field.options != null && field.options["proto3_optional"] === true;
-	} });
-	/**
-	* Decorator function as returned by {@link OneOf.d} (TypeScript).
-	* @typedef OneOfDecorator
-	* @type {function}
-	* @param {Object} prototype Target prototype
-	* @param {string} oneofName OneOf name
-	* @returns {undefined}
-	*/
-	/**
-	* OneOf decorator (TypeScript).
-	* @function
-	* @param {...string} fieldNames Field names
-	* @returns {OneOfDecorator} Decorator function
-	* @template T extends string
-	*/
-	OneOf.d = function decorateOneOf() {
-		var fieldNames = new Array(arguments.length), index = 0;
-		while (index < arguments.length) fieldNames[index] = arguments[index++];
-		return function oneOfDecorator(prototype, oneofName) {
-			util.decorateType(prototype.constructor).add(new OneOf(oneofName, fieldNames));
-			Object.defineProperty(prototype, oneofName, {
-				get: util.oneOfGetter(fieldNames),
-				set: util.oneOfSetter(fieldNames)
-			});
-		};
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/object.js
-var require_object$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = ReflectionObject;
-	ReflectionObject.className = "ReflectionObject";
-	const OneOf = require_oneof$1();
-	var util = require_util$1();
-	var Root;
-	var editions2024Defaults = {
-		enum_type: "OPEN",
-		field_presence: "EXPLICIT",
-		json_format: "ALLOW",
-		message_encoding: "LENGTH_PREFIXED",
-		repeated_field_encoding: "PACKED",
-		utf8_validation: "VERIFY",
-		enforce_naming_style: "STYLE2024",
-		default_symbol_visibility: "EXPORT_TOP_LEVEL"
-	};
-	var editions2023Defaults = {
-		enum_type: "OPEN",
-		field_presence: "EXPLICIT",
-		json_format: "ALLOW",
-		message_encoding: "LENGTH_PREFIXED",
-		repeated_field_encoding: "PACKED",
-		utf8_validation: "VERIFY",
-		enforce_naming_style: "STYLE_LEGACY",
-		default_symbol_visibility: "EXPORT_ALL"
-	};
-	var proto2Defaults = {
-		enum_type: "CLOSED",
-		field_presence: "EXPLICIT",
-		json_format: "LEGACY_BEST_EFFORT",
-		message_encoding: "LENGTH_PREFIXED",
-		repeated_field_encoding: "EXPANDED",
-		utf8_validation: "NONE",
-		enforce_naming_style: "STYLE_LEGACY",
-		default_symbol_visibility: "EXPORT_ALL"
-	};
-	var proto3Defaults = {
-		enum_type: "OPEN",
-		field_presence: "IMPLICIT",
-		json_format: "ALLOW",
-		message_encoding: "LENGTH_PREFIXED",
-		repeated_field_encoding: "PACKED",
-		utf8_validation: "VERIFY",
-		enforce_naming_style: "STYLE_LEGACY",
-		default_symbol_visibility: "EXPORT_ALL"
-	};
-	/**
-	* Constructs a new reflection object instance.
-	* @classdesc Base class of all reflection objects.
-	* @constructor
-	* @param {string} name Object name
-	* @param {Object.<string,*>} [options] Declared options
-	* @abstract
-	*/
-	function ReflectionObject(name, options) {
-		if (!util.isString(name)) throw TypeError("name must be a string");
-		if (options && !util.isObject(options)) throw TypeError("options must be an object");
-		/**
-		* Options.
-		* @type {Object.<string,*>|undefined}
-		*/
-		this.options = options;
-		/**
-		* Parsed Options.
-		* @type {Array.<Object.<string,*>>|undefined}
-		*/
-		this.parsedOptions = null;
-		/**
-		* Unique name within its namespace.
-		* @type {string}
-		*/
-		this.name = name;
-		/**
-		* The edition specified for this object.  Only relevant for top-level objects.
-		* @type {string}
-		* @private
-		*/
-		this._edition = null;
-		/**
-		* The default edition to use for this object if none is specified.  For legacy reasons,
-		* this is proto2 except in the JSON parsing case where it was proto3.
-		* @type {string}
-		* @private
-		*/
-		this._defaultEdition = "proto2";
-		/**
-		* Resolved Features.
-		* @type {object}
-		* @private
-		*/
-		this._features = {};
-		/**
-		* Whether or not features have been resolved.
-		* @type {boolean}
-		* @private
-		*/
-		this._featuresResolved = false;
-		/**
-		* Parent namespace.
-		* @type {Namespace|null}
-		*/
-		this.parent = null;
-		/**
-		* Whether already resolved or not.
-		* @type {boolean}
-		*/
-		this.resolved = false;
-		/**
-		* Comment text, if any.
-		* @type {string|null}
-		*/
-		this.comment = null;
-		/**
-		* Defining file name.
-		* @type {string|null}
-		*/
-		this.filename = null;
-	}
-	Object.defineProperties(ReflectionObject.prototype, {
-		/**
-		* Reference to the root namespace.
-		* @name ReflectionObject#root
-		* @type {Root}
-		* @readonly
-		*/
-		root: { get: function() {
-			var ptr = this;
-			while (ptr.parent !== null) ptr = ptr.parent;
-			return ptr;
-		} },
-		/**
-		* Full name including leading dot.
-		* @name ReflectionObject#fullName
-		* @type {string}
-		* @readonly
-		*/
-		fullName: { get: function() {
-			var path = [this.name], ptr = this.parent;
-			while (ptr) {
-				path.unshift(ptr.name);
-				ptr = ptr.parent;
-			}
-			return path.join(".");
-		} }
-	});
-	/**
-	* Converts this reflection object to its descriptor representation.
-	* @returns {Object.<string,*>} Descriptor
-	* @abstract
-	*/
-	ReflectionObject.prototype.toJSON = function toJSON() {
-		throw Error();
-	};
-	/**
-	* Called when this object is added to a parent.
-	* @param {ReflectionObject} parent Parent added to
-	* @returns {undefined}
-	*/
-	ReflectionObject.prototype.onAdd = function onAdd(parent) {
-		if (this.parent && this.parent !== parent) this.parent.remove(this);
-		this.parent = parent;
-		this.resolved = false;
-		var root = parent.root;
-		if (root instanceof Root) root._handleAdd(this);
-	};
-	/**
-	* Called when this object is removed from a parent.
-	* @param {ReflectionObject} parent Parent removed from
-	* @returns {undefined}
-	*/
-	ReflectionObject.prototype.onRemove = function onRemove(parent) {
-		var root = parent.root;
-		if (root instanceof Root) root._handleRemove(this);
-		this.parent = null;
-		this.resolved = false;
-	};
-	/**
-	* Resolves this objects type references.
-	* @returns {ReflectionObject} `this`
-	*/
-	ReflectionObject.prototype.resolve = function resolve() {
-		if (this.resolved) return this;
-		if (this.root instanceof Root) this.resolved = true;
-		return this;
-	};
-	/**
-	* Resolves this objects editions features.
-	* @param {string} edition The edition we're currently resolving for.
-	* @returns {ReflectionObject} `this`
-	*/
-	ReflectionObject.prototype._resolveFeaturesRecursive = function _resolveFeaturesRecursive(edition) {
-		return this._resolveFeatures(this._edition || edition);
-	};
-	/**
-	* Resolves child features from parent features
-	* @param {string} edition The edition we're currently resolving for.
-	* @returns {undefined}
-	*/
-	ReflectionObject.prototype._resolveFeatures = function _resolveFeatures(edition) {
-		if (this._featuresResolved) return;
-		var defaults = {};
-		/* istanbul ignore if */
-		if (!edition) throw new Error("Unknown edition for " + this.fullName);
-		var protoFeatures = Object.assign(this.options ? Object.assign({}, this.options.features) : {}, this._inferLegacyProtoFeatures(edition));
-		if (this._edition) {
-			/* istanbul ignore else */
-			if (edition === "proto2") defaults = Object.assign({}, proto2Defaults);
-			else if (edition === "proto3") defaults = Object.assign({}, proto3Defaults);
-			else if (edition === "2023") defaults = Object.assign({}, editions2023Defaults);
-			else if (edition === "2024") defaults = Object.assign({}, editions2024Defaults);
-			else throw new Error("Unknown edition: " + edition);
-			this._features = Object.assign(defaults, protoFeatures || {});
-			this._featuresResolved = true;
-			return;
-		}
-		/* istanbul ignore else */
-		if (this.partOf instanceof OneOf) {
-			var lexicalParentFeaturesCopy = Object.assign({}, this.partOf._features);
-			this._features = Object.assign(lexicalParentFeaturesCopy, protoFeatures || {});
-		} else if (this.declaringField) {} else if (this.parent) {
-			var parentFeaturesCopy = Object.assign({}, this.parent._features);
-			this._features = Object.assign(parentFeaturesCopy, protoFeatures || {});
-		} else throw new Error("Unable to find a parent for " + this.fullName);
-		if (this.extensionField) this.extensionField._features = this._features;
-		this._featuresResolved = true;
-	};
-	/**
-	* Infers features from legacy syntax that may have been specified differently.
-	* in older editions.
-	* @param {string|undefined} edition The edition this proto is on, or undefined if pre-editions
-	* @returns {object} The feature values to override
-	*/
-	ReflectionObject.prototype._inferLegacyProtoFeatures = function _inferLegacyProtoFeatures() {
-		return {};
-	};
-	/**
-	* Gets an option value.
-	* @param {string} name Option name
-	* @returns {*} Option value or `undefined` if not set
-	*/
-	ReflectionObject.prototype.getOption = function getOption(name) {
-		if (this.options) return this.options[name];
-	};
-	/**
-	* Sets an option.
-	* @param {string} name Option name
-	* @param {*} value Option value
-	* @param {boolean|undefined} [ifNotSet] Sets the option only if it isn't currently set
-	* @returns {ReflectionObject} `this`
-	*/
-	ReflectionObject.prototype.setOption = function setOption(name, value, ifNotSet) {
-		if (name === "__proto__") return this;
-		if (!this.options) this.options = {};
-		if (/^features\./.test(name)) util.setProperty(this.options, name, value, ifNotSet);
-		else if (!ifNotSet || this.options[name] === void 0) {
-			if (this.getOption(name) !== value) this.resolved = false;
-			this.options[name] = value;
-		}
-		return this;
-	};
-	/**
-	* Sets a parsed option.
-	* @param {string} name parsed Option name
-	* @param {*} value Option value
-	* @param {string} propName dot '.' delimited full path of property within the option to set. if undefined\empty, will add a new option with that value
-	* @returns {ReflectionObject} `this`
-	*/
-	ReflectionObject.prototype.setParsedOption = function setParsedOption(name, value, propName) {
-		if (name === "__proto__") return this;
-		if (!this.parsedOptions) this.parsedOptions = [];
-		var parsedOptions = this.parsedOptions;
-		if (propName) {
-			var opt = parsedOptions.find(function(opt) {
-				return Object.prototype.hasOwnProperty.call(opt, name);
-			});
-			if (opt) {
-				var newValue = opt[name];
-				util.setProperty(newValue, propName, value);
-			} else {
-				opt = {};
-				opt[name] = util.setProperty({}, propName, value);
-				parsedOptions.push(opt);
-			}
-		} else {
-			var newOpt = {};
-			newOpt[name] = value;
-			parsedOptions.push(newOpt);
-		}
-		return this;
-	};
-	/**
-	* Sets multiple options.
-	* @param {Object.<string,*>} options Options to set
-	* @param {boolean} [ifNotSet] Sets an option only if it isn't currently set
-	* @returns {ReflectionObject} `this`
-	*/
-	ReflectionObject.prototype.setOptions = function setOptions(options, ifNotSet) {
-		if (options) for (var keys = Object.keys(options), i = 0; i < keys.length; ++i) this.setOption(keys[i], options[keys[i]], ifNotSet);
-		return this;
-	};
-	/**
-	* Converts this instance to its string representation.
-	* @returns {string} Class name[, space, full name]
-	*/
-	ReflectionObject.prototype.toString = function toString() {
-		var className = this.constructor.className, fullName = this.fullName;
-		if (fullName.length) return className + " " + fullName;
-		return className;
-	};
-	/**
-	* Converts the edition this object is pinned to for JSON format.
-	* @returns {string|undefined} The edition string for JSON representation
-	*/
-	ReflectionObject.prototype._editionToJSON = function _editionToJSON() {
-		if (!this._edition || this._edition === "proto3") return;
-		return this._edition;
-	};
-	ReflectionObject._configure = function(Root_) {
-		Root = Root_;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/enum.js
-var require_enum$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = Enum;
-	var ReflectionObject = require_object$1();
-	((Enum.prototype = Object.create(ReflectionObject.prototype)).constructor = Enum).className = "Enum";
-	var Namespace = require_namespace$1(), util = require_util$1();
-	/**
-	* Constructs a new enum instance.
-	* @classdesc Reflected enum.
-	* @extends ReflectionObject
-	* @constructor
-	* @param {string} name Unique name within its namespace
-	* @param {Object.<string,number>} [values] Enum values as an object, by name
-	* @param {Object.<string,*>} [options] Declared options
-	* @param {string} [comment] The comment for this enum
-	* @param {Object.<string,string>} [comments] The value comments for this enum
-	* @param {Object.<string,Object<string,*>>|undefined} [valuesOptions] The value options for this enum
-	*/
-	function Enum(name, values, options, comment, comments, valuesOptions) {
-		ReflectionObject.call(this, name, options);
-		if (values && typeof values !== "object") throw TypeError("values must be an object");
-		/**
-		* Enum values by id.
-		* @type {Object.<number,string>}
-		*/
-		this.valuesById = {};
-		/**
-		* Enum values by name.
-		* @type {Object.<string,number>}
-		*/
-		this.values = Object.create(this.valuesById);
-		/**
-		* Enum comment text.
-		* @type {string|null}
-		*/
-		this.comment = comment;
-		/**
-		* Value comment texts, if any.
-		* @type {Object.<string,string>}
-		*/
-		this.comments = comments || {};
-		/**
-		* Values options, if any
-		* @type {Object<string, Object<string, *>>|undefined}
-		*/
-		this.valuesOptions = valuesOptions;
-		/**
-		* Resolved values features, if any
-		* @type {Object<string, Object<string, *>>|undefined}
-		*/
-		this._valuesFeatures = {};
-		/**
-		* Reserved ranges, if any.
-		* @type {Array.<number[]|string>}
-		*/
-		this.reserved = void 0;
-		if (values) {
-			for (var keys = Object.keys(values), i = 0; i < keys.length; ++i) if (keys[i] !== "__proto__" && typeof values[keys[i]] === "number") this.valuesById[this.values[keys[i]] = values[keys[i]]] = keys[i];
-		}
-	}
-	/**
-	* @override
-	*/
-	Enum.prototype._resolveFeatures = function _resolveFeatures(edition) {
-		edition = this._edition || edition;
-		ReflectionObject.prototype._resolveFeatures.call(this, edition);
-		Object.keys(this.values).forEach((key) => {
-			var parentFeaturesCopy = Object.assign({}, this._features);
-			this._valuesFeatures[key] = Object.assign(parentFeaturesCopy, this.valuesOptions && this.valuesOptions[key] && this.valuesOptions[key].features);
-		});
-		return this;
-	};
-	/**
-	* Enum descriptor.
-	* @interface IEnum
-	* @property {Object.<string,number>} values Enum values
-	* @property {Object.<string,*>} [options] Enum options
-	*/
-	/**
-	* Constructs an enum from an enum descriptor.
-	* @param {string} name Enum name
-	* @param {IEnum} json Enum descriptor
-	* @returns {Enum} Created enum
-	* @throws {TypeError} If arguments are invalid
-	*/
-	Enum.fromJSON = function fromJSON(name, json) {
-		var enm = new Enum(name, json.values, json.options, json.comment, json.comments);
-		enm.reserved = json.reserved;
-		if (json.edition) enm._edition = json.edition;
-		enm._defaultEdition = "proto3";
-		return enm;
-	};
-	/**
-	* Converts this enum to an enum descriptor.
-	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
-	* @returns {IEnum} Enum descriptor
-	*/
-	Enum.prototype.toJSON = function toJSON(toJSONOptions) {
-		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
-		return util.toObject([
-			"edition",
-			this._editionToJSON(),
-			"options",
-			this.options,
-			"valuesOptions",
-			this.valuesOptions,
-			"values",
-			this.values,
-			"reserved",
-			this.reserved && this.reserved.length ? this.reserved : void 0,
-			"comment",
-			keepComments ? this.comment : void 0,
-			"comments",
-			keepComments ? this.comments : void 0
-		]);
-	};
-	/**
-	* Adds a value to this enum.
-	* @param {string} name Value name
-	* @param {number} id Value id
-	* @param {string} [comment] Comment, if any
-	* @param {Object.<string, *>|undefined} [options] Options, if any
-	* @returns {Enum} `this`
-	* @throws {TypeError} If arguments are invalid
-	* @throws {Error} If there is already a value with this name or id
-	*/
-	Enum.prototype.add = function add(name, id, comment, options) {
-		if (!util.isString(name)) throw TypeError("name must be a string");
-		if (!util.isInteger(id)) throw TypeError("id must be an integer");
-		if (name === "__proto__") return this;
-		if (this.values[name] !== void 0) throw Error("duplicate name '" + name + "' in " + this);
-		if (this.isReservedId(id)) throw Error("id " + id + " is reserved in " + this);
-		if (this.isReservedName(name)) throw Error("name '" + name + "' is reserved in " + this);
-		if (this.valuesById[id] !== void 0) {
-			if (!(this.options && this.options.allow_alias)) throw Error("duplicate id " + id + " in " + this);
-			this.values[name] = id;
-		} else this.valuesById[this.values[name] = id] = name;
-		if (options) {
-			if (this.valuesOptions === void 0) this.valuesOptions = {};
-			this.valuesOptions[name] = options || null;
-		}
-		this.comments[name] = comment || null;
-		return this;
-	};
-	/**
-	* Removes a value from this enum
-	* @param {string} name Value name
-	* @returns {Enum} `this`
-	* @throws {TypeError} If arguments are invalid
-	* @throws {Error} If `name` is not a name of this enum
-	*/
-	Enum.prototype.remove = function remove(name) {
-		if (!util.isString(name)) throw TypeError("name must be a string");
-		var val = this.values[name];
-		if (val == null) throw Error("name '" + name + "' does not exist in " + this);
-		delete this.valuesById[val];
-		delete this.values[name];
-		delete this.comments[name];
-		if (this.valuesOptions) delete this.valuesOptions[name];
-		return this;
-	};
-	/**
-	* Tests if the specified id is reserved.
-	* @param {number} id Id to test
-	* @returns {boolean} `true` if reserved, otherwise `false`
-	*/
-	Enum.prototype.isReservedId = function isReservedId(id) {
-		return Namespace.isReservedId(this.reserved, id);
-	};
-	/**
-	* Tests if the specified name is reserved.
-	* @param {string} name Name to test
-	* @returns {boolean} `true` if reserved, otherwise `false`
-	*/
-	Enum.prototype.isReservedName = function isReservedName(name) {
-		return Namespace.isReservedName(this.reserved, name);
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/encoder.js
-var require_encoder$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = encoder;
-	var Enum = require_enum$1(), types = require_types$1(), util = require_util$1();
-	/**
-	* Generates a partial message type encoder.
-	* @param {Codegen} gen Codegen instance
-	* @param {Field} field Reflected field
-	* @param {number} fieldIndex Field index
-	* @param {string} ref Variable reference
-	* @returns {Codegen} Codegen instance
-	* @ignore
-	*/
-	function genTypePartial(gen, field, fieldIndex, ref) {
-		return field.delimited ? gen("types[%i].encode(%s,w.uint32(%i)).uint32(%i)", fieldIndex, ref, (field.id << 3 | 3) >>> 0, (field.id << 3 | 4) >>> 0) : gen("types[%i].encode(%s,w.uint32(%i).fork()).ldelim()", fieldIndex, ref, (field.id << 3 | 2) >>> 0);
-	}
-	/**
-	* Generates an encoder specific to the specified message type.
-	* @param {Type} mtype Message type
-	* @returns {Codegen} Codegen instance
-	*/
-	function encoder(mtype) {
-		var gen = util.codegen(["m", "w"], mtype.name + "$encode")("if(!w)")("w=Writer.create()");
-		var i, ref;
-		var fields = mtype.fieldsArray.slice().sort(util.compareFieldsById);
-		for (var i = 0; i < fields.length; ++i) {
-			var field = fields[i].resolve(), index = mtype._fieldsArray.indexOf(field), type = field.resolvedType instanceof Enum ? "int32" : field.type, wireType = types.basic[type];
-			ref = "m" + util.safeProp(field.name);
-			if (field.map) {
-				gen("if(%s!=null&&Object.hasOwnProperty.call(m,%j)){", ref, field.name)("for(var ks=Object.keys(%s),i=0;i<ks.length;++i){", ref)("w.uint32(%i).fork().uint32(%i).%s(ks[i])", (field.id << 3 | 2) >>> 0, 8 | types.mapKey[field.keyType], field.keyType);
-				if (wireType === void 0) gen("types[%i].encode(%s[ks[i]],w.uint32(18).fork()).ldelim().ldelim()", index, ref);
-				else gen(".uint32(%i).%s(%s[ks[i]]).ldelim()", 16 | wireType, type, ref);
-				gen("}")("}");
-			} else if (field.repeated) {
-				gen("if(%s!=null&&%s.length){", ref, ref);
-				if (field.packed && types.packed[type] !== void 0) gen("w.uint32(%i).fork()", (field.id << 3 | 2) >>> 0)("for(var i=0;i<%s.length;++i)", ref)("w.%s(%s[i])", type, ref)("w.ldelim()");
-				else {
-					gen("for(var i=0;i<%s.length;++i)", ref);
-					if (wireType === void 0) genTypePartial(gen, field, index, ref + "[i]");
-					else gen("w.uint32(%i).%s(%s[i])", (field.id << 3 | wireType) >>> 0, type, ref);
-				}
-				gen("}");
-			} else {
-				if (field.optional) gen("if(%s!=null&&Object.hasOwnProperty.call(m,%j))", ref, field.name);
-				if (wireType === void 0) genTypePartial(gen, field, index, ref);
-				else gen("w.uint32(%i).%s(%s)", (field.id << 3 | wireType) >>> 0, type, ref);
-			}
-		}
-		return gen("return w");
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/index-light.js
-var require_index_light$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	var protobuf = module.exports = require_index_minimal$1();
-	protobuf.build = "light";
-	/**
-	* A node-style callback as used by {@link load} and {@link Root#load}.
-	* @typedef LoadCallback
-	* @type {function}
-	* @param {Error|null} error Error, if any, otherwise `null`
-	* @param {Root} [root] Root, if there hasn't been an error
-	* @returns {undefined}
-	*/
-	/**
-	* Loads one or multiple .proto or preprocessed .json files into a common root namespace and calls the callback.
-	* @param {string|string[]} filename One or multiple files to load
-	* @param {Root} root Root namespace, defaults to create a new one if omitted.
-	* @param {LoadCallback} callback Callback function
-	* @returns {undefined}
-	* @see {@link Root#load}
-	*/
-	function load(filename, root, callback) {
-		if (typeof root === "function") {
-			callback = root;
-			root = new protobuf.Root();
-		} else if (!root) root = new protobuf.Root();
-		return root.load(filename, callback);
-	}
-	/**
-	* Loads one or multiple .proto or preprocessed .json files into a common root namespace and calls the callback.
-	* @name load
-	* @function
-	* @param {string|string[]} filename One or multiple files to load
-	* @param {LoadCallback} callback Callback function
-	* @returns {undefined}
-	* @see {@link Root#load}
-	* @variation 2
-	*/
-	/**
-	* Loads one or multiple .proto or preprocessed .json files into a common root namespace and returns a promise.
-	* @name load
-	* @function
-	* @param {string|string[]} filename One or multiple files to load
-	* @param {Root} [root] Root namespace, defaults to create a new one if omitted.
-	* @returns {Promise<Root>} Promise
-	* @see {@link Root#load}
-	* @variation 3
-	*/
-	protobuf.load = load;
-	/**
-	* Synchronously loads one or multiple .proto or preprocessed .json files into a common root namespace (node only).
-	* @param {string|string[]} filename One or multiple files to load
-	* @param {Root} [root] Root namespace, defaults to create a new one if omitted.
-	* @returns {Root} Root namespace
-	* @throws {Error} If synchronous fetching is not supported (i.e. in browsers) or if a file's syntax is invalid
-	* @see {@link Root#loadSync}
-	*/
-	function loadSync(filename, root) {
-		if (!root) root = new protobuf.Root();
-		return root.loadSync(filename);
-	}
-	protobuf.loadSync = loadSync;
-	protobuf.encoder = require_encoder$1();
-	protobuf.decoder = require_decoder$1();
-	protobuf.verifier = require_verifier$1();
-	protobuf.converter = require_converter$1();
-	protobuf.ReflectionObject = require_object$1();
-	protobuf.Namespace = require_namespace$1();
-	protobuf.Root = require_root$1();
-	protobuf.Enum = require_enum$1();
-	protobuf.Type = require_type$1();
-	protobuf.Field = require_field$1();
-	protobuf.OneOf = require_oneof$1();
-	protobuf.MapField = require_mapfield$1();
-	protobuf.Service = require_service$2();
-	protobuf.Method = require_method$1();
-	protobuf.Message = require_message$1();
-	protobuf.wrappers = require_wrappers$1();
-	protobuf.types = require_types$1();
-	protobuf.util = require_util$1();
-	protobuf.ReflectionObject._configure(protobuf.Root);
-	protobuf.Namespace._configure(protobuf.Type, protobuf.Service, protobuf.Enum);
-	protobuf.Root._configure(protobuf.Type);
-	protobuf.Field._configure(protobuf.Type);
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/tokenize.js
-var require_tokenize$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = tokenize;
-	var delimRe = /[\s{}=;:[\],'"()<>]/g, stringDoubleRe = /(?:"([^"\\]*(?:\\.[^"\\]*)*)")/g, stringSingleRe = /(?:'([^'\\]*(?:\\.[^'\\]*)*)')/g;
-	var setCommentRe = /^ *[*/]+ */, setCommentAltRe = /^\s*\*?\/*/, setCommentSplitRe = /\n/g, whitespaceRe = /\s/, unescapeRe = /\\(.?)/g;
-	var unescapeMap = {
-		"0": "\0",
-		"r": "\r",
-		"n": "\n",
-		"t": "	"
-	};
-	/**
-	* Unescapes a string.
-	* @param {string} str String to unescape
-	* @returns {string} Unescaped string
-	* @property {Object.<string,string>} map Special characters map
-	* @memberof tokenize
-	*/
-	function unescape(str) {
-		return str.replace(unescapeRe, function($0, $1) {
-			switch ($1) {
-				case "\\":
-				case "": return $1;
-				default: return unescapeMap[$1] || "";
-			}
-		});
-	}
-	tokenize.unescape = unescape;
-	/**
-	* Gets the next token and advances.
-	* @typedef TokenizerHandleNext
-	* @type {function}
-	* @returns {string|null} Next token or `null` on eof
-	*/
-	/**
-	* Peeks for the next token.
-	* @typedef TokenizerHandlePeek
-	* @type {function}
-	* @returns {string|null} Next token or `null` on eof
-	*/
-	/**
-	* Pushes a token back to the stack.
-	* @typedef TokenizerHandlePush
-	* @type {function}
-	* @param {string} token Token
-	* @returns {undefined}
-	*/
-	/**
-	* Skips the next token.
-	* @typedef TokenizerHandleSkip
-	* @type {function}
-	* @param {string} expected Expected token
-	* @param {boolean} [optional=false] If optional
-	* @returns {boolean} Whether the token matched
-	* @throws {Error} If the token didn't match and is not optional
-	*/
-	/**
-	* Gets the comment on the previous line or, alternatively, the line comment on the specified line.
-	* @typedef TokenizerHandleCmnt
-	* @type {function}
-	* @param {number} [line] Line number
-	* @returns {string|null} Comment text or `null` if none
-	*/
-	/**
-	* Handle object returned from {@link tokenize}.
-	* @interface ITokenizerHandle
-	* @property {TokenizerHandleNext} next Gets the next token and advances (`null` on eof)
-	* @property {TokenizerHandlePeek} peek Peeks for the next token (`null` on eof)
-	* @property {TokenizerHandlePush} push Pushes a token back to the stack
-	* @property {TokenizerHandleSkip} skip Skips a token, returns its presence and advances or, if non-optional and not present, throws
-	* @property {TokenizerHandleCmnt} cmnt Gets the comment on the previous line or the line comment on the specified line, if any
-	* @property {number} line Current line number
-	*/
-	/**
-	* Tokenizes the given .proto source and returns an object with useful utility functions.
-	* @param {string} source Source contents
-	* @param {boolean} alternateCommentMode Whether we should activate alternate comment parsing mode.
-	* @returns {ITokenizerHandle} Tokenizer handle
-	*/
-	function tokenize(source, alternateCommentMode) {
-		source = source.toString();
-		var offset = 0, length = source.length, line = 1, lastCommentLine = 0, comments = {};
-		var stack = [];
-		var stringDelim = null;
-		/* istanbul ignore next */
-		/**
-		* Creates an error for illegal syntax.
-		* @param {string} subject Subject
-		* @returns {Error} Error created
-		* @inner
-		*/
-		function illegal(subject) {
-			return Error("illegal " + subject + " (line " + line + ")");
-		}
-		/**
-		* Reads a string till its end.
-		* @returns {string} String read
-		* @inner
-		*/
-		function readString() {
-			var re = stringDelim === "'" ? stringSingleRe : stringDoubleRe;
-			re.lastIndex = offset - 1;
-			var match = re.exec(source);
-			if (!match) throw illegal("string");
-			offset = re.lastIndex;
-			push(stringDelim);
-			stringDelim = null;
-			return unescape(match[1]);
-		}
-		/**
-		* Gets the character at `pos` within the source.
-		* @param {number} pos Position
-		* @returns {string} Character
-		* @inner
-		*/
-		function charAt(pos) {
-			return source.charAt(pos);
-		}
-		/**
-		* Sets the current comment text.
-		* @param {number} start Start offset
-		* @param {number} end End offset
-		* @param {boolean} isLeading set if a leading comment
-		* @returns {undefined}
-		* @inner
-		*/
-		function setComment(start, end, isLeading) {
-			var comment = {
-				type: source.charAt(start++),
-				lineEmpty: false,
-				leading: isLeading
-			};
-			var lookback;
-			if (alternateCommentMode) lookback = 2;
-			else lookback = 3;
-			var commentOffset = start - lookback, c;
-			do
-				if (--commentOffset < 0 || (c = source.charAt(commentOffset)) === "\n") {
-					comment.lineEmpty = true;
-					break;
-				}
-			while (c === " " || c === "	");
-			var lines = source.substring(start, end).split(setCommentSplitRe);
-			for (var i = 0; i < lines.length; ++i) lines[i] = lines[i].replace(alternateCommentMode ? setCommentAltRe : setCommentRe, "").trim();
-			comment.text = lines.join("\n").trim();
-			comments[line] = comment;
-			lastCommentLine = line;
-		}
-		function isDoubleSlashCommentLine(startOffset) {
-			var endOffset = findEndOfLine(startOffset);
-			var lineText = source.substring(startOffset, endOffset);
-			return /^\s*\/\//.test(lineText);
-		}
-		function findEndOfLine(cursor) {
-			var endOffset = cursor;
-			while (endOffset < length && charAt(endOffset) !== "\n") endOffset++;
-			return endOffset;
-		}
-		/**
-		* Obtains the next token.
-		* @returns {string|null} Next token or `null` on eof
-		* @inner
-		*/
-		function next() {
-			if (stack.length > 0) return stack.shift();
-			if (stringDelim) return readString();
-			var repeat, prev, curr, start, isDoc, nextLineIsComment, isLeadingComment = offset === 0;
-			do {
-				if (offset === length) return null;
-				repeat = false;
-				while (whitespaceRe.test(curr = charAt(offset))) {
-					if (curr === "\n") {
-						isLeadingComment = true;
-						++line;
-					}
-					if (++offset === length) return null;
-				}
-				if (charAt(offset) === "/") {
-					if (++offset === length) throw illegal("comment");
-					if (charAt(offset) === "/") if (!alternateCommentMode) {
-						isDoc = charAt(start = offset + 1) === "/";
-						while (charAt(++offset) !== "\n") if (offset === length) return null;
-						++offset;
-						if (isDoc) {
-							setComment(start, offset - 1, isLeadingComment);
-							isLeadingComment = true;
-						}
-						++line;
-						repeat = true;
-					} else {
-						start = offset;
-						isDoc = false;
-						if (isDoubleSlashCommentLine(offset - 1)) {
-							isDoc = true;
-							do {
-								offset = findEndOfLine(offset);
-								if (offset === length) break;
-								offset++;
-								if (!isLeadingComment) break;
-								nextLineIsComment = isDoubleSlashCommentLine(offset);
-								if (nextLineIsComment) line++;
-							} while (nextLineIsComment);
-						} else offset = Math.min(length, findEndOfLine(offset) + 1);
-						if (isDoc) {
-							setComment(start, offset, isLeadingComment);
-							isLeadingComment = true;
-						}
-						line++;
-						repeat = true;
-					}
-					else if ((curr = charAt(offset)) === "*") {
-						start = offset + 1;
-						isDoc = alternateCommentMode || charAt(start) === "*";
-						do {
-							if (curr === "\n") ++line;
-							if (++offset === length) throw illegal("comment");
-							prev = curr;
-							curr = charAt(offset);
-						} while (prev !== "*" || curr !== "/");
-						++offset;
-						if (isDoc) {
-							setComment(start, offset - 2, isLeadingComment);
-							isLeadingComment = true;
-						}
-						repeat = true;
-					} else return "/";
-				}
-			} while (repeat);
-			var end = offset;
-			delimRe.lastIndex = 0;
-			if (!delimRe.test(charAt(end++))) while (end < length && !delimRe.test(charAt(end))) ++end;
-			var token = source.substring(offset, offset = end);
-			if (token === "\"" || token === "'") stringDelim = token;
-			return token;
-		}
-		/**
-		* Pushes a token back to the stack.
-		* @param {string} token Token
-		* @returns {undefined}
-		* @inner
-		*/
-		function push(token) {
-			stack.push(token);
-		}
-		/**
-		* Peeks for the next token.
-		* @returns {string|null} Token or `null` on eof
-		* @inner
-		*/
-		function peek() {
-			if (!stack.length) {
-				var token = next();
-				if (token === null) return null;
-				push(token);
-			}
-			return stack[0];
-		}
-		/**
-		* Skips a token.
-		* @param {string} expected Expected token
-		* @param {boolean} [optional=false] Whether the token is optional
-		* @returns {boolean} `true` when skipped, `false` if not
-		* @throws {Error} When a required token is not present
-		* @inner
-		*/
-		function skip(expected, optional) {
-			var actual = peek();
-			if (actual === expected) {
-				next();
-				return true;
-			}
-			if (!optional) throw illegal("token '" + actual + "', '" + expected + "' expected");
-			return false;
-		}
-		/**
-		* Gets a comment.
-		* @param {number} [trailingLine] Line number if looking for a trailing comment
-		* @returns {string|null} Comment text
-		* @inner
-		*/
-		function cmnt(trailingLine) {
-			var ret = null;
-			var comment;
-			if (trailingLine === void 0) {
-				comment = comments[line - 1];
-				delete comments[line - 1];
-				if (comment && (alternateCommentMode || comment.type === "*" || comment.lineEmpty)) ret = comment.leading ? comment.text : null;
-			} else {
-				/* istanbul ignore else */
-				if (lastCommentLine < trailingLine) peek();
-				comment = comments[trailingLine];
-				delete comments[trailingLine];
-				if (comment && !comment.lineEmpty && (alternateCommentMode || comment.type === "/")) ret = comment.leading ? null : comment.text;
-			}
-			return ret;
-		}
-		return Object.defineProperty({
-			next,
-			peek,
-			push,
-			skip,
-			cmnt
-		}, "line", { get: function() {
-			return line;
-		} });
-	}
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/parse.js
-var require_parse$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = parse;
-	parse.filename = null;
-	parse.defaults = { keepCase: false };
-	var tokenize = require_tokenize$1(), Root = require_root$1(), Type = require_type$1(), Field = require_field$1(), MapField = require_mapfield$1(), OneOf = require_oneof$1(), Enum = require_enum$1(), Service = require_service$2(), Method = require_method$1(), ReflectionObject = require_object$1(), types = require_types$1(), util = require_util$1();
-	var base10Re = /^[1-9][0-9]*$/, base10NegRe = /^-?[1-9][0-9]*$/, base16Re = /^0[x][0-9a-fA-F]+$/, base16NegRe = /^-?0[x][0-9a-fA-F]+$/, base8Re = /^0[0-7]+$/, base8NegRe = /^-?0[0-7]+$/, numberRe = util.patterns.numberRe, nameRe = /^[a-zA-Z_][a-zA-Z_0-9]*$/, typeRefRe = util.patterns.typeRefRe;
-	/**
-	* Result object returned from {@link parse}.
-	* @interface IParserResult
-	* @property {string|undefined} package Package name, if declared
-	* @property {string[]|undefined} imports Imports, if any
-	* @property {string[]|undefined} weakImports Weak imports, if any
-	* @property {Root} root Populated root instance
-	*/
-	/**
-	* Options modifying the behavior of {@link parse}.
-	* @interface IParseOptions
-	* @property {boolean} [keepCase=false] Keeps field casing instead of converting to camel case
-	* @property {boolean} [alternateCommentMode=false] Recognize double-slash comments in addition to doc-block comments.
-	* @property {boolean} [preferTrailingComment=false] Use trailing comment when both leading comment and trailing comment exist.
-	*/
-	/**
-	* Options modifying the behavior of JSON serialization.
-	* @interface IToJSONOptions
-	* @property {boolean} [keepComments=false] Serializes comments.
-	*/
-	/**
-	* Parses the given .proto source and returns an object with the parsed contents.
-	* @param {string} source Source contents
-	* @param {Root} root Root to populate
-	* @param {IParseOptions} [options] Parse options. Defaults to {@link parse.defaults} when omitted.
-	* @returns {IParserResult} Parser result
-	* @property {string} filename=null Currently processing file name for error reporting, if known
-	* @property {IParseOptions} defaults Default {@link IParseOptions}
-	*/
-	function parse(source, root, options) {
-		if (!(root instanceof Root)) {
-			options = root;
-			root = new Root();
-		}
-		if (!options) options = parse.defaults;
-		var preferTrailingComment = options.preferTrailingComment || false;
-		var tn = tokenize(source, options.alternateCommentMode || false), next = tn.next, push = tn.push, peek = tn.peek, skip = tn.skip, cmnt = tn.cmnt;
-		var head = true, pkg, imports, weakImports, edition = "proto2";
-		var ptr = root;
-		var topLevelObjects = [];
-		var topLevelOptions = {};
-		var applyCase = options.keepCase ? function(name) {
-			return name;
-		} : util.camelCase;
-		function resolveFileFeatures() {
-			topLevelObjects.forEach((obj) => {
-				obj._edition = edition;
-				Object.keys(topLevelOptions).forEach((opt) => {
-					if (obj.getOption(opt) !== void 0) return;
-					obj.setOption(opt, topLevelOptions[opt], true);
-				});
-			});
-		}
-		/* istanbul ignore next */
-		function illegal(token, name, insideTryCatch) {
-			var filename = parse.filename;
-			if (!insideTryCatch) parse.filename = null;
-			return Error("illegal " + (name || "token") + " '" + token + "' (" + (filename ? filename + ", " : "") + "line " + tn.line + ")");
-		}
-		function readString() {
-			var values = [], token;
-			do {
-				/* istanbul ignore if */
-				if ((token = next()) !== "\"" && token !== "'") throw illegal(token);
-				values.push(next());
-				skip(token);
-				token = peek();
-			} while (token === "\"" || token === "'");
-			return values.join("");
-		}
-		function readValue(acceptTypeRef) {
-			var token = next();
-			switch (token) {
-				case "'":
-				case "\"":
-					push(token);
-					return readString();
-				case "true":
-				case "TRUE": return true;
-				case "false":
-				case "FALSE": return false;
-			}
-			try {
-				return parseNumber(token, true);
-			} catch (e) {
-				/* istanbul ignore else */
-				if (acceptTypeRef && typeRefRe.test(token)) return token;
-				/* istanbul ignore next */
-				throw illegal(token, "value");
-			}
-		}
-		function readRanges(target, acceptStrings) {
-			var token, start;
-			do
-				if (acceptStrings && ((token = peek()) === "\"" || token === "'")) {
-					var str = readString();
-					target.push(str);
-					if (edition >= 2023) throw illegal(str, "id");
-				} else try {
-					target.push([start = parseId(next()), skip("to", true) ? parseId(next()) : start]);
-				} catch (err) {
-					if (acceptStrings && typeRefRe.test(token) && edition >= 2023) target.push(token);
-					else throw err;
-				}
-			while (skip(",", true));
-			var dummy = { options: void 0 };
-			dummy.setOption = function(name, value) {
-				if (this.options === void 0) this.options = {};
-				this.options[name] = value;
-			};
-			ifBlock(dummy, function parseRange_block(token) {
-				/* istanbul ignore else */
-				if (token === "option") {
-					parseOption(dummy, token);
-					skip(";");
-				} else throw illegal(token);
-			}, function parseRange_line() {
-				parseInlineOptions(dummy);
-			});
-		}
-		function parseNumber(token, insideTryCatch) {
-			var sign = 1;
-			if (token.charAt(0) === "-") {
-				sign = -1;
-				token = token.substring(1);
-			}
-			switch (token) {
-				case "inf":
-				case "INF":
-				case "Inf": return sign * Infinity;
-				case "nan":
-				case "NAN":
-				case "Nan":
-				case "NaN": return NaN;
-				case "0": return 0;
-			}
-			if (base10Re.test(token)) return sign * parseInt(token, 10);
-			if (base16Re.test(token)) return sign * parseInt(token, 16);
-			if (base8Re.test(token)) return sign * parseInt(token, 8);
-			/* istanbul ignore else */
-			if (numberRe.test(token)) return sign * parseFloat(token);
-			/* istanbul ignore next */
-			throw illegal(token, "number", insideTryCatch);
-		}
-		function parseId(token, acceptNegative) {
-			switch (token) {
-				case "max":
-				case "MAX":
-				case "Max": return 536870911;
-				case "0": return 0;
-			}
-			/* istanbul ignore if */
-			if (!acceptNegative && token.charAt(0) === "-") throw illegal(token, "id");
-			if (base10NegRe.test(token)) return parseInt(token, 10);
-			if (base16NegRe.test(token)) return parseInt(token, 16);
-			/* istanbul ignore else */
-			if (base8NegRe.test(token)) return parseInt(token, 8);
-			/* istanbul ignore next */
-			throw illegal(token, "id");
-		}
-		function parsePackage() {
-			/* istanbul ignore if */
-			if (pkg !== void 0) throw illegal("package");
-			pkg = next();
-			/* istanbul ignore if */
-			if (!typeRefRe.test(pkg)) throw illegal(pkg, "name");
-			ptr = ptr.define(pkg);
-			skip(";");
-		}
-		function parseImport() {
-			var token = peek();
-			var whichImports;
-			switch (token) {
-				case "option":
-					if (edition < "2024") throw illegal("option");
-					next();
-					readString();
-					skip(";");
-					return;
-				case "weak":
-					whichImports = weakImports || (weakImports = []);
-					next();
-					break;
-				case "public": next();
-				default:
-					whichImports = imports || (imports = []);
-					break;
-			}
-			token = readString();
-			skip(";");
-			whichImports.push(token);
-		}
-		function parseSyntax() {
-			skip("=");
-			edition = readString();
-			/* istanbul ignore if */
-			if (edition < 2023) throw illegal(edition, "syntax");
-			skip(";");
-		}
-		function parseEdition() {
-			skip("=");
-			edition = readString();
-			/* istanbul ignore if */
-			if (!["2023", "2024"].includes(edition)) throw illegal(edition, "edition");
-			skip(";");
-		}
-		function parseCommon(parent, token) {
-			switch (token) {
-				case "option":
-					parseOption(parent, token);
-					skip(";");
-					return true;
-				case "message":
-					parseType(parent, token);
-					return true;
-				case "enum":
-					parseEnum(parent, token);
-					return true;
-				case "export":
-				case "local":
-					if (edition < "2024") return false;
-					token = next();
-					if (token === "export" || token === "local") return false;
-					if (token !== "message" && token !== "enum") return false;
-					return parseCommon(parent, token);
-				case "service":
-					parseService(parent, token);
-					return true;
-				case "extend":
-					parseExtension(parent, token);
-					return true;
-			}
-			return false;
-		}
-		function ifBlock(obj, fnIf, fnElse) {
-			var trailingLine = tn.line;
-			if (obj) {
-				if (typeof obj.comment !== "string") obj.comment = cmnt();
-				obj.filename = parse.filename;
-			}
-			if (skip("{", true)) {
-				var token;
-				while ((token = next()) !== "}") fnIf(token);
-				skip(";", true);
-			} else {
-				if (fnElse) fnElse();
-				skip(";");
-				if (obj && (typeof obj.comment !== "string" || preferTrailingComment)) obj.comment = cmnt(trailingLine) || obj.comment;
-			}
-		}
-		function parseType(parent, token) {
-			/* istanbul ignore if */
-			if (!nameRe.test(token = next())) throw illegal(token, "type name");
-			var type = new Type(token);
-			ifBlock(type, function parseType_block(token) {
-				if (parseCommon(type, token)) return;
-				switch (token) {
-					case ";": break;
-					case "map":
-						parseMapField(type, token);
-						break;
-					case "required": if (edition !== "proto2") throw illegal(token);
-					case "repeated":
-						parseField(type, token);
-						break;
-					case "optional":
-						/* istanbul ignore if */
-						if (edition === "proto3") parseField(type, "proto3_optional");
-						else if (edition !== "proto2") throw illegal(token);
-						else parseField(type, "optional");
-						break;
-					case "oneof":
-						parseOneOf(type, token);
-						break;
-					case "extensions":
-						readRanges(type.extensions || (type.extensions = []));
-						break;
-					case "reserved":
-						readRanges(type.reserved || (type.reserved = []), true);
-						break;
-					default:
-						/* istanbul ignore if */
-						if (edition === "proto2" || !typeRefRe.test(token)) throw illegal(token);
-						push(token);
-						parseField(type, "optional");
-						break;
-				}
-			});
-			parent.add(type);
-			if (parent === ptr) topLevelObjects.push(type);
-		}
-		function parseField(parent, rule, extend) {
-			var type = next();
-			if (type === "group") {
-				parseGroup(parent, rule);
-				return;
-			}
-			while (type.endsWith(".") || peek().startsWith(".")) type += next();
-			/* istanbul ignore if */
-			if (!typeRefRe.test(type)) throw illegal(type, "type");
-			var name = next();
-			/* istanbul ignore if */
-			if (!nameRe.test(name)) throw illegal(name, "name");
-			name = applyCase(name);
-			skip("=");
-			var field = new Field(name, parseId(next()), type, rule, extend);
-			ifBlock(field, function parseField_block(token) {
-				/* istanbul ignore else */
-				if (token === "option") {
-					parseOption(field, token);
-					skip(";");
-				} else throw illegal(token);
-			}, function parseField_line() {
-				parseInlineOptions(field);
-			});
-			if (rule === "proto3_optional") {
-				var oneof = new OneOf("_" + name);
-				field.setOption("proto3_optional", true);
-				oneof.add(field);
-				parent.add(oneof);
-			} else parent.add(field);
-			if (parent === ptr) topLevelObjects.push(field);
-		}
-		function parseGroup(parent, rule) {
-			if (edition >= 2023) throw illegal("group");
-			var name = next();
-			/* istanbul ignore if */
-			if (!nameRe.test(name)) throw illegal(name, "name");
-			var fieldName = util.lcFirst(name);
-			if (name === fieldName) name = util.ucFirst(name);
-			skip("=");
-			var id = parseId(next());
-			var type = new Type(name);
-			type.group = true;
-			var field = new Field(fieldName, id, name, rule);
-			field.filename = parse.filename;
-			ifBlock(type, function parseGroup_block(token) {
-				switch (token) {
-					case ";": break;
-					case "option":
-						parseOption(type, token);
-						skip(";");
-						break;
-					case "required":
-					case "repeated":
-						parseField(type, token);
-						break;
-					case "optional":
-						/* istanbul ignore if */
-						if (edition === "proto3") parseField(type, "proto3_optional");
-						else parseField(type, "optional");
-						break;
-					case "message":
-						parseType(type, token);
-						break;
-					case "enum":
-						parseEnum(type, token);
-						break;
-					case "reserved":
-						readRanges(type.reserved || (type.reserved = []), true);
-						break;
-					case "export":
-					case "local":
-						if (edition < "2024") throw illegal(token);
-						token = next();
-						switch (token) {
-							case "message":
-								parseType(type, token);
-								break;
-							case "enum":
-								parseType(type, token);
-								break;
-							default: throw illegal(token);
-						}
-						break;
-					/* istanbul ignore next */
-					default: throw illegal(token);
-				}
-			});
-			parent.add(type).add(field);
-		}
-		function parseMapField(parent) {
-			skip("<");
-			var keyType = next();
-			/* istanbul ignore if */
-			if (types.mapKey[keyType] === void 0) throw illegal(keyType, "type");
-			skip(",");
-			var valueType = next();
-			/* istanbul ignore if */
-			if (!typeRefRe.test(valueType)) throw illegal(valueType, "type");
-			skip(">");
-			var name = next();
-			/* istanbul ignore if */
-			if (!nameRe.test(name)) throw illegal(name, "name");
-			skip("=");
-			var field = new MapField(applyCase(name), parseId(next()), keyType, valueType);
-			ifBlock(field, function parseMapField_block(token) {
-				/* istanbul ignore else */
-				if (token === "option") {
-					parseOption(field, token);
-					skip(";");
-				} else throw illegal(token);
-			}, function parseMapField_line() {
-				parseInlineOptions(field);
-			});
-			parent.add(field);
-		}
-		function parseOneOf(parent, token) {
-			/* istanbul ignore if */
-			if (!nameRe.test(token = next())) throw illegal(token, "name");
-			var oneof = new OneOf(applyCase(token));
-			ifBlock(oneof, function parseOneOf_block(token) {
-				if (token === "option") {
-					parseOption(oneof, token);
-					skip(";");
-				} else {
-					push(token);
-					parseField(oneof, "optional");
-				}
-			});
-			parent.add(oneof);
-		}
-		function parseEnum(parent, token) {
-			/* istanbul ignore if */
-			if (!nameRe.test(token = next())) throw illegal(token, "name");
-			var enm = new Enum(token);
-			ifBlock(enm, function parseEnum_block(token) {
-				switch (token) {
-					case ";": break;
-					case "option":
-						parseOption(enm, token);
-						skip(";");
-						break;
-					case "reserved":
-						readRanges(enm.reserved || (enm.reserved = []), true);
-						if (enm.reserved === void 0) enm.reserved = [];
-						break;
-					default: parseEnumValue(enm, token);
-				}
-			});
-			parent.add(enm);
-			if (parent === ptr) topLevelObjects.push(enm);
-		}
-		function parseEnumValue(parent, token) {
-			/* istanbul ignore if */
-			if (!nameRe.test(token)) throw illegal(token, "name");
-			skip("=");
-			var value = parseId(next(), true), dummy = { options: void 0 };
-			dummy.getOption = function(name) {
-				return this.options[name];
-			};
-			dummy.setOption = function(name, value) {
-				ReflectionObject.prototype.setOption.call(dummy, name, value);
-			};
-			dummy.setParsedOption = function() {};
-			ifBlock(dummy, function parseEnumValue_block(token) {
-				/* istanbul ignore else */
-				if (token === "option") {
-					parseOption(dummy, token);
-					skip(";");
-				} else throw illegal(token);
-			}, function parseEnumValue_line() {
-				parseInlineOptions(dummy);
-			});
-			parent.add(token, value, dummy.comment, dummy.parsedOptions || dummy.options);
-		}
-		function parseOption(parent, token) {
-			var option;
-			var propName;
-			var isOption = true;
-			if (token === "option") token = next();
-			while (token !== "=") {
-				if (token === "(") {
-					var parensValue = next();
-					skip(")");
-					token = "(" + parensValue + ")";
-				}
-				if (isOption) {
-					isOption = false;
-					if (token.includes(".") && !token.includes("(")) {
-						var tokens = token.split(".");
-						option = tokens[0] + ".";
-						token = tokens[1];
-						continue;
-					}
-					option = token;
-				} else propName = propName ? propName += token : token;
-				token = next();
-			}
-			var optionValue = parseOptionValue(parent, propName ? option.concat(propName) : option);
-			propName = propName && propName[0] === "." ? propName.slice(1) : propName;
-			option = option && option[option.length - 1] === "." ? option.slice(0, -1) : option;
-			setParsedOption(parent, option, optionValue, propName);
-		}
-		function parseOptionValue(parent, name) {
-			if (skip("{", true)) {
-				var objectResult = {};
-				while (!skip("}", true)) {
-					/* istanbul ignore if */
-					if (!nameRe.test(token = next())) throw illegal(token, "name");
-					if (token === null) throw illegal(token, "end of input");
-					var value;
-					var propName = token;
-					skip(":", true);
-					if (peek() === "{") value = parseOptionValue(parent, name + "." + token);
-					else if (peek() === "[") {
-						value = [];
-						var lastValue;
-						if (skip("[", true)) {
-							if (!skip("]", true)) {
-								do {
-									lastValue = readValue(true);
-									value.push(lastValue);
-								} while (skip(",", true));
-								skip("]");
-								if (typeof lastValue !== "undefined") setOption(parent, name + "." + token, lastValue);
-							}
-						}
-					} else {
-						value = readValue(true);
-						setOption(parent, name + "." + token, value);
-					}
-					var prevValue = objectResult[propName];
-					if (prevValue) value = [].concat(prevValue).concat(value);
-					if (propName !== "__proto__") objectResult[propName] = value;
-					skip(",", true);
-					skip(";", true);
-				}
-				return objectResult;
-			}
-			var simpleValue = readValue(true);
-			setOption(parent, name, simpleValue);
-			return simpleValue;
-		}
-		function setOption(parent, name, value) {
-			if (ptr === parent && /^features\./.test(name)) {
-				topLevelOptions[name] = value;
-				return;
-			}
-			if (parent.setOption) parent.setOption(name, value);
-		}
-		function setParsedOption(parent, name, value, propName) {
-			if (parent.setParsedOption) parent.setParsedOption(name, value, propName);
-		}
-		function parseInlineOptions(parent) {
-			if (skip("[", true)) {
-				do
-					parseOption(parent, "option");
-				while (skip(",", true));
-				skip("]");
-			}
-			return parent;
-		}
-		function parseService(parent, token) {
-			/* istanbul ignore if */
-			if (!nameRe.test(token = next())) throw illegal(token, "service name");
-			var service = new Service(token);
-			ifBlock(service, function parseService_block(token) {
-				if (parseCommon(service, token)) return;
-				/* istanbul ignore else */
-				if (token === ";") return;
-				if (token === "rpc") parseMethod(service, token);
-				else throw illegal(token);
-			});
-			parent.add(service);
-			if (parent === ptr) topLevelObjects.push(service);
-		}
-		function parseMethod(parent, token) {
-			var commentText = cmnt();
-			var type = token;
-			/* istanbul ignore if */
-			if (!nameRe.test(token = next())) throw illegal(token, "name");
-			var name = token, requestType, requestStream, responseType, responseStream;
-			skip("(");
-			if (skip("stream", true)) requestStream = true;
-			/* istanbul ignore if */
-			if (!typeRefRe.test(token = next())) throw illegal(token);
-			requestType = token;
-			skip(")");
-			skip("returns");
-			skip("(");
-			if (skip("stream", true)) responseStream = true;
-			/* istanbul ignore if */
-			if (!typeRefRe.test(token = next())) throw illegal(token);
-			responseType = token;
-			skip(")");
-			var method = new Method(name, type, requestType, responseType, requestStream, responseStream);
-			method.comment = commentText;
-			ifBlock(method, function parseMethod_block(token) {
-				/* istanbul ignore else */
-				if (token === ";") return;
-				if (token === "option") {
-					parseOption(method, token);
-					skip(";");
-				} else throw illegal(token);
-			});
-			parent.add(method);
-		}
-		function parseExtension(parent, token) {
-			/* istanbul ignore if */
-			if (!typeRefRe.test(token = next())) throw illegal(token, "reference");
-			var reference = token;
-			ifBlock(null, function parseExtension_block(token) {
-				switch (token) {
-					case "required":
-					case "repeated":
-						parseField(parent, token, reference);
-						break;
-					case "optional":
-						/* istanbul ignore if */
-						if (edition === "proto3") parseField(parent, "proto3_optional", reference);
-						else parseField(parent, "optional", reference);
-						break;
-					default:
-						/* istanbul ignore if */
-						if (edition === "proto2" || !typeRefRe.test(token)) throw illegal(token);
-						push(token);
-						parseField(parent, "optional", reference);
-						break;
-				}
-			});
-		}
-		var token;
-		while ((token = next()) !== null) switch (token) {
-			case ";": break;
-			case "package":
-				/* istanbul ignore if */
-				if (!head) throw illegal(token);
-				parsePackage();
-				break;
-			case "import":
-				parseImport();
-				break;
-			case "syntax":
-				/* istanbul ignore if */
-				if (!head) throw illegal(token);
-				parseSyntax();
-				break;
-			case "edition":
-				/* istanbul ignore if */
-				if (!head) throw illegal(token);
-				parseEdition();
-				break;
-			case "option":
-				parseOption(ptr, token);
-				skip(";", true);
-				break;
-			default:
-				/* istanbul ignore else */
-				if (parseCommon(ptr, token)) {
-					head = false;
-					continue;
-				}
-				/* istanbul ignore next */
-				throw illegal(token);
-		}
-		resolveFileFeatures();
-		parse.filename = null;
-		return {
-			"package": pkg,
-			"imports": imports,
-			weakImports,
-			root
-		};
-	}
-}));
-/**
-* Parses the given .proto source and returns an object with the parsed contents.
-* @name parse
-* @function
-* @param {string} source Source contents
-* @param {IParseOptions} [options] Parse options. Defaults to {@link parse.defaults} when omitted.
-* @returns {IParserResult} Parser result
-* @property {string} filename=null Currently processing file name for error reporting, if known
-* @property {IParseOptions} defaults Default {@link IParseOptions}
-* @variation 2
-*/
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/common.js
-var require_common$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = common;
-	var commonRe = /\/|\./;
-	/**
-	* Provides common type definitions.
-	* Can also be used to provide additional google types or your own custom types.
-	* @param {string} name Short name as in `google/protobuf/[name].proto` or full file name
-	* @param {Object.<string,*>} json JSON definition within `google.protobuf` if a short name, otherwise the file's root definition
-	* @returns {undefined}
-	* @property {INamespace} google/protobuf/any.proto Any
-	* @property {INamespace} google/protobuf/duration.proto Duration
-	* @property {INamespace} google/protobuf/empty.proto Empty
-	* @property {INamespace} google/protobuf/field_mask.proto FieldMask
-	* @property {INamespace} google/protobuf/struct.proto Struct, Value, NullValue and ListValue
-	* @property {INamespace} google/protobuf/timestamp.proto Timestamp
-	* @property {INamespace} google/protobuf/wrappers.proto Wrappers
-	* @example
-	* // manually provides descriptor.proto (assumes google/protobuf/ namespace and .proto extension)
-	* protobuf.common("descriptor", descriptorJson);
-	*
-	* // manually provides a custom definition (uses my.foo namespace)
-	* protobuf.common("my/foo/bar.proto", myFooBarJson);
-	*/
-	function common(name, json) {
-		if (!commonRe.test(name)) {
-			name = "google/protobuf/" + name + ".proto";
-			json = { nested: { google: { nested: { protobuf: { nested: json } } } } };
-		}
-		common[name] = json;
-	}
-	common("any", { 
-	/**
-	* Properties of a google.protobuf.Any message.
-	* @interface IAny
-	* @type {Object}
-	* @property {string} [typeUrl]
-	* @property {Uint8Array} [bytes]
-	* @memberof common
-	*/
-Any: { fields: {
-		type_url: {
-			type: "string",
-			id: 1
-		},
-		value: {
-			type: "bytes",
-			id: 2
-		}
-	} } });
-	var timeType;
-	common("duration", { 
-	/**
-	* Properties of a google.protobuf.Duration message.
-	* @interface IDuration
-	* @type {Object}
-	* @property {number|Long} [seconds]
-	* @property {number} [nanos]
-	* @memberof common
-	*/
-Duration: timeType = { fields: {
-		seconds: {
-			type: "int64",
-			id: 1
-		},
-		nanos: {
-			type: "int32",
-			id: 2
-		}
-	} } });
-	common("timestamp", { 
-	/**
-	* Properties of a google.protobuf.Timestamp message.
-	* @interface ITimestamp
-	* @type {Object}
-	* @property {number|Long} [seconds]
-	* @property {number} [nanos]
-	* @memberof common
-	*/
-Timestamp: timeType });
-	common("empty", { 
-	/**
-	* Properties of a google.protobuf.Empty message.
-	* @interface IEmpty
-	* @memberof common
-	*/
-Empty: { fields: {} } });
-	common("struct", {
-		/**
-		* Properties of a google.protobuf.Struct message.
-		* @interface IStruct
-		* @type {Object}
-		* @property {Object.<string,IValue>} [fields]
-		* @memberof common
-		*/
-		Struct: { fields: { fields: {
-			keyType: "string",
-			type: "Value",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.Value message.
-		* @interface IValue
-		* @type {Object}
-		* @property {string} [kind]
-		* @property {0} [nullValue]
-		* @property {number} [numberValue]
-		* @property {string} [stringValue]
-		* @property {boolean} [boolValue]
-		* @property {IStruct} [structValue]
-		* @property {IListValue} [listValue]
-		* @memberof common
-		*/
-		Value: {
-			oneofs: { kind: { oneof: [
-				"nullValue",
-				"numberValue",
-				"stringValue",
-				"boolValue",
-				"structValue",
-				"listValue"
-			] } },
-			fields: {
-				nullValue: {
-					type: "NullValue",
-					id: 1
-				},
-				numberValue: {
-					type: "double",
-					id: 2
-				},
-				stringValue: {
-					type: "string",
-					id: 3
-				},
-				boolValue: {
-					type: "bool",
-					id: 4
-				},
-				structValue: {
-					type: "Struct",
-					id: 5
-				},
-				listValue: {
-					type: "ListValue",
-					id: 6
-				}
-			}
-		},
-		NullValue: { values: { NULL_VALUE: 0 } },
-		/**
-		* Properties of a google.protobuf.ListValue message.
-		* @interface IListValue
-		* @type {Object}
-		* @property {Array.<IValue>} [values]
-		* @memberof common
-		*/
-		ListValue: { fields: { values: {
-			rule: "repeated",
-			type: "Value",
-			id: 1
-		} } }
-	});
-	common("wrappers", {
-		/**
-		* Properties of a google.protobuf.DoubleValue message.
-		* @interface IDoubleValue
-		* @type {Object}
-		* @property {number} [value]
-		* @memberof common
-		*/
-		DoubleValue: { fields: { value: {
-			type: "double",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.FloatValue message.
-		* @interface IFloatValue
-		* @type {Object}
-		* @property {number} [value]
-		* @memberof common
-		*/
-		FloatValue: { fields: { value: {
-			type: "float",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.Int64Value message.
-		* @interface IInt64Value
-		* @type {Object}
-		* @property {number|Long} [value]
-		* @memberof common
-		*/
-		Int64Value: { fields: { value: {
-			type: "int64",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.UInt64Value message.
-		* @interface IUInt64Value
-		* @type {Object}
-		* @property {number|Long} [value]
-		* @memberof common
-		*/
-		UInt64Value: { fields: { value: {
-			type: "uint64",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.Int32Value message.
-		* @interface IInt32Value
-		* @type {Object}
-		* @property {number} [value]
-		* @memberof common
-		*/
-		Int32Value: { fields: { value: {
-			type: "int32",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.UInt32Value message.
-		* @interface IUInt32Value
-		* @type {Object}
-		* @property {number} [value]
-		* @memberof common
-		*/
-		UInt32Value: { fields: { value: {
-			type: "uint32",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.BoolValue message.
-		* @interface IBoolValue
-		* @type {Object}
-		* @property {boolean} [value]
-		* @memberof common
-		*/
-		BoolValue: { fields: { value: {
-			type: "bool",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.StringValue message.
-		* @interface IStringValue
-		* @type {Object}
-		* @property {string} [value]
-		* @memberof common
-		*/
-		StringValue: { fields: { value: {
-			type: "string",
-			id: 1
-		} } },
-		/**
-		* Properties of a google.protobuf.BytesValue message.
-		* @interface IBytesValue
-		* @type {Object}
-		* @property {Uint8Array} [value]
-		* @memberof common
-		*/
-		BytesValue: { fields: { value: {
-			type: "bytes",
-			id: 1
-		} } }
-	});
-	common("field_mask", { 
-	/**
-	* Properties of a google.protobuf.FieldMask message.
-	* @interface IDoubleValue
-	* @type {Object}
-	* @property {number} [value]
-	* @memberof common
-	*/
-FieldMask: { fields: { paths: {
-		rule: "repeated",
-		type: "string",
-		id: 1
-	} } } });
-	/**
-	* Gets the root definition of the specified common proto file.
-	*
-	* Bundled definitions are:
-	* - google/protobuf/any.proto
-	* - google/protobuf/duration.proto
-	* - google/protobuf/empty.proto
-	* - google/protobuf/field_mask.proto
-	* - google/protobuf/struct.proto
-	* - google/protobuf/timestamp.proto
-	* - google/protobuf/wrappers.proto
-	*
-	* @param {string} file Proto file name
-	* @returns {INamespace|null} Root definition or `null` if not defined
-	*/
-	common.get = function get(file) {
-		return common[file] || null;
-	};
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/node_modules/protobufjs/src/index.js
-var require_src$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	var protobuf = module.exports = require_index_light$1();
-	protobuf.build = "full";
-	protobuf.tokenize = require_tokenize$1();
-	protobuf.parse = require_parse$1();
-	protobuf.common = require_common$1();
-	protobuf.Root._configure(protobuf.Type, protobuf.parse, protobuf.common);
-}));
-//#endregion
-//#region ../../node_modules/blive-message-listener/dist/chunk-HLG35AT6.js
-var import_protobufjs$1 = /* @__PURE__ */ __toESM((/* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = require_src$1();
-})))(), 1);
-var parser = (data) => {
-	return { attention: data };
-};
-var HEARTBEAT = {
-	parser,
-	eventName: "heartbeat",
-	handlerName: "onAttentionChange"
-};
-var parser2 = (data) => {
-	return {
-		live_platform: data.live_platform,
-		room_id: data.roomid
-	};
-};
-var LIVE = {
-	parser: parser2,
-	eventName: "LIVE",
-	handlerName: "onLiveStart"
-};
-var parser3 = (data) => {
-	return { room_id: parseInt(data.roomid) };
-};
-var PREPARING = {
-	parser: parser3,
-	eventName: "PREPARING",
-	handlerName: "onLiveEnd"
-};
-var parser4 = (data, roomId) => {
-	const rawData = data.data;
-	return {
-		id: rawData.id,
-		award: {
-			image: rawData.award_image,
-			name: rawData.award_name,
-			virtual: rawData.award_type === 1
-		},
-		winner: rawData.award_users.map((user) => ({
-			uid: user.uid,
-			uname: user.uname,
-			face: user.face,
-			level: user.level,
-			num: user.num
-		}))
-	};
-};
-var ANCHOR_LOT_AWARD = {
-	parser: parser4,
-	eventName: "ANCHOR_LOT_AWARD",
-	handlerName: "onAnchorLotteryEnd"
-};
-var parser5 = (data, roomId) => {
-	const rawData = data.data;
-	return {
-		id: rawData.id,
-		start_time: rawData.current_time,
-		duration: rawData.max_time,
-		award: {
-			image: rawData.award_image,
-			name: rawData.award_name,
-			num: rawData.award_num,
-			virtual: rawData.award_type === 1,
-			price_text: rawData.award_price_text || ""
-		},
-		require: {
-			danmu: rawData.danmu || "",
-			gift: rawData.gift_id ? {
-				id: `${rawData.gift_id}`,
-				name: rawData.gift_name,
-				num: rawData.gift_num,
-				price: rawData.gift_price
-			} : null,
-			user: rawData.require_type ? {
-				type: [
-					"follow",
-					"medal",
-					"guard"
-				][rawData.require_type - 1],
-				value: rawData.require_value,
-				text: rawData.require_text
-			} : null
-		}
-	};
-};
-var ANCHOR_LOT_START = {
-	parser: parser5,
-	eventName: "ANCHOR_LOT_START",
-	handlerName: "onAnchorLotteryStart"
-};
-var intToColorHex = (int = 0) => {
-	return `#${int.toString(16).padStart(6, "0")}`;
-};
-var parser6 = (data, roomId) => {
-	const rawData = data.info;
-	if (!rawData) return null;
-	const content = rawData[1];
-	const shouldParseInMessageEmoticon = /\[.*?\]/.test(content);
-	let inMessageEmoticon;
-	if (shouldParseInMessageEmoticon) {
-		const messageExtraInfo = JSON.parse(rawData[0][15].extra);
-		const emoctionDict = {};
-		if (messageExtraInfo.emots) inMessageEmoticon = Object.keys(messageExtraInfo.emots).reduce((acc, key) => {
-			const emoticon = messageExtraInfo.emots[key];
-			acc[key] = {
-				id: emoticon.emoticon_unique,
-				emoticon_id: emoticon.emoticon_id,
-				height: emoticon.height,
-				width: emoticon.width,
-				url: emoticon.url,
-				description: emoticon.descript
-			};
-			return acc;
-		}, emoctionDict);
-	}
-	return {
-		user: {
-			uid: rawData[2][0],
-			uname: rawData[2][1],
-			badge: rawData[3]?.length ? {
-				active: rawData[3][7] !== 12632256,
-				name: rawData[3][1],
-				level: rawData[3][0],
-				color: intToColorHex(rawData[3][4]),
-				gradient: [
-					intToColorHex(rawData[3][7]),
-					intToColorHex(rawData[3][8]),
-					intToColorHex(rawData[3][9])
-				],
-				anchor: {
-					uid: rawData[3][12],
-					uname: rawData[3][2],
-					room_id: rawData[3][3],
-					is_same_room: rawData[3][3] === roomId
-				}
-			} : void 0,
-			identity: {
-				rank: rawData[4][4],
-				guard_level: rawData[7],
-				room_admin: rawData[2][2] === 1
-			}
-		},
-		content,
-		type: rawData[0][1],
-		content_color: intToColorHex(rawData[0][3]),
-		timestamp: rawData[0][4],
-		lottery: rawData[0][9] !== 0,
-		emoticon: rawData[0][13]?.emoticon_unique ? {
-			id: rawData[0][13].emoticon_unique,
-			height: rawData[0][13].height,
-			width: rawData[0][13].width,
-			url: rawData[0][13].url
-		} : void 0,
-		in_message_emoticon: inMessageEmoticon
-	};
-};
-var DANMU_MSG = {
-	parser: parser6,
-	eventName: "DANMU_MSG",
-	handlerName: "onIncomeDanmu"
-};
-var parser7 = (data) => {
-	const rawData = data.data;
-	return {
-		user: {
-			uid: rawData.uid,
-			uname: rawData.username
-		},
-		gift_id: rawData.gift_id,
-		gift_name: rawData.gift_name,
-		guard_level: rawData.guard_level,
-		price: rawData.price,
-		start_time: rawData.start_time,
-		end_time: rawData.end_time
-	};
-};
-var GUARD_BUY = {
-	parser: parser7,
-	eventName: "GUARD_BUY",
-	handlerName: "onGuardBuy"
-};
-var InteractWordV2Message = import_protobufjs$1.default.Root.fromJSON({ nested: { InteractWordV2: {
-	fields: {
-		uid: {
-			type: "uint64",
-			id: 1
-		},
-		uname: {
-			type: "string",
-			id: 2
-		},
-		msg_type: {
-			type: "MsgType",
-			id: 5
-		},
-		room_id: {
-			type: "uint32",
-			id: 6
-		},
-		timestamp: {
-			type: "uint32",
-			id: 7
-		},
-		score: {
-			type: "uint64",
-			id: 8
-		},
-		fans_medal: {
-			type: "FansMedal",
-			id: 9
-		},
-		rank_info: {
-			type: "RankInfo",
-			id: 12
-		},
-		trigger_time: {
-			type: "uint64",
-			id: 15
-		},
-		guard_level: {
-			type: "uint32",
-			id: 16
-		},
-		daily_rank: {
-			type: "uint32",
-			id: 17
-		},
-		uinfo: {
-			type: "UserInfo",
-			id: 22
-		}
-	},
-	nested: {
-		MsgType: { values: {
-			MSG_UNKNOWN: 0,
-			MSG_ENTER_ROOM: 1,
-			MSG_FOLLOW: 2,
-			MSG_SHARE_ROOM: 3
-		} },
-		FansMedal: { fields: {
-			target_id: {
-				type: "uint64",
-				id: 1
-			},
-			medal_level: {
-				type: "uint32",
-				id: 2
-			},
-			medal_name: {
-				type: "string",
-				id: 3
-			},
-			color: {
-				type: "uint32",
-				id: 4
-			},
-			color_start: {
-				type: "uint32",
-				id: 5
-			},
-			color_end: {
-				type: "uint32",
-				id: 6
-			},
-			color_border: {
-				type: "uint32",
-				id: 7
-			},
-			is_lighted: {
-				type: "uint32",
-				id: 8
-			},
-			guard_level: {
-				type: "uint32",
-				id: 9
-			},
-			room_id: {
-				type: "uint32",
-				id: 12
-			},
-			score: {
-				type: "uint32",
-				id: 13
-			}
-		} },
-		RankInfo: { fields: { rank: {
-			type: "uint32",
-			id: 1
-		} } },
-		UserInfo: {
-			fields: {
-				uid: {
-					type: "uint64",
-					id: 1
-				},
-				base: {
-					type: "BaseInfo",
-					id: 2
-				},
-				medal_info: {
-					type: "MedalInfo",
-					id: 3
-				},
-				wealth: {
-					type: "WealthInfo",
-					id: 4
-				},
-				guard: {
-					type: "GuardInfo",
-					id: 6
-				}
-			},
-			nested: {
-				BaseInfo: {
-					fields: {
-						uname: {
-							type: "string",
-							id: 1
-						},
-						face: {
-							type: "string",
-							id: 2
-						},
-						origin_info: {
-							type: "OriginInfo",
-							id: 6
-						},
-						name_color_str: {
-							type: "string",
-							id: 8
-						}
-					},
-					nested: { OriginInfo: { fields: {
-						name: {
-							type: "string",
-							id: 1
-						},
-						face: {
-							type: "string",
-							id: 2
-						}
-					} } }
-				},
-				MedalInfo: { fields: {
-					medal_name: {
-						type: "string",
-						id: 1
-					},
-					medal_level: {
-						type: "uint32",
-						id: 2
-					},
-					color_start: {
-						type: "uint32",
-						id: 3
-					},
-					color_end: {
-						type: "uint32",
-						id: 4
-					},
-					color_border: {
-						type: "uint32",
-						id: 5
-					},
-					color: {
-						type: "uint32",
-						id: 6
-					},
-					id: {
-						type: "uint32",
-						id: 7
-					},
-					is_lighted: {
-						type: "uint32",
-						id: 9
-					},
-					ruid: {
-						type: "uint64",
-						id: 10
-					},
-					guard_level: {
-						type: "uint32",
-						id: 11
-					},
-					score: {
-						type: "uint32",
-						id: 12
-					},
-					guard_icon: {
-						type: "string",
-						id: 13
-					},
-					v2_medal_color_start: {
-						type: "string",
-						id: 15
-					},
-					v2_medal_color_end: {
-						type: "string",
-						id: 16
-					},
-					v2_medal_color_border: {
-						type: "string",
-						id: 17
-					},
-					v2_medal_color_text: {
-						type: "string",
-						id: 18
-					},
-					v2_medal_color_level: {
-						type: "string",
-						id: 19
-					}
-				} },
-				WealthInfo: { fields: { level: {
-					type: "uint32",
-					id: 1
-				} } },
-				GuardInfo: { fields: {
-					level: {
-						type: "uint32",
-						id: 1
-					},
-					expired_str: {
-						type: "string",
-						id: 2
-					}
-				} }
-			}
-		}
-	}
-} } }).lookupType("InteractWordV2");
-var decode = (base64Data) => {
-	if (!base64Data) return null;
-	const binaryData = Uint8Array.from(atob(base64Data), (c) => c.charCodeAt(0));
-	const message = InteractWordV2Message.decode(binaryData);
-	return InteractWordV2Message.toObject(message, {
-		longs: Number,
-		enums: Number,
-		bytes: String,
-		defaults: false,
-		arrays: true,
-		objects: true,
-		oneofs: true
-	});
-};
-var parserInteractWord = (data, roomId) => {
-	const rawData = data.data;
-	let actionType = "unknown";
-	if (rawData.msg_type === 1) actionType = "enter";
-	else if (rawData.msg_type === 2) actionType = "follow";
-	else if (rawData.msg_type === 3) actionType = "share";
-	return {
-		user: {
-			uid: rawData.uid,
-			uname: rawData.uname,
-			face: rawData?.face,
-			badge: rawData.fans_medal?.target_id ? {
-				active: !!rawData.fans_medal?.is_lighted,
-				name: rawData.fans_medal?.medal_name,
-				level: rawData.fans_medal?.medal_level,
-				color: intToColorHex(rawData.fans_medal?.medal_color),
-				gradient: [
-					intToColorHex(rawData.fans_medal?.medal_color_start),
-					intToColorHex(rawData.fans_medal?.medal_color_start),
-					intToColorHex(rawData.fans_medal?.medal_color_end)
-				],
-				anchor: {
-					uid: rawData.fans_medal?.target_id,
-					uname: "",
-					room_id: rawData.fans_medal?.anchor_roomid,
-					is_same_room: rawData.fans_medal?.anchor_roomid === roomId
-				}
-			} : void 0,
-			identity: {
-				rank: 0,
-				guard_level: rawData.privilege_type,
-				room_admin: false
-			}
-		},
-		action: actionType,
-		timestamp: Math.ceil(rawData.trigger_time / 1e6)
-	};
-};
-var parserInteractWordV2 = (data, roomId) => {
-	const decodedData = decode(data.data.pb);
-	let actionType = "unknown";
-	if (decodedData.msg_type === 1) actionType = "enter";
-	else if (decodedData.msg_type === 2) actionType = "follow";
-	else if (decodedData.msg_type === 3) actionType = "share";
-	const userInfo = decodedData.uinfo || {};
-	const fansMedal = decodedData.fans_medal || userInfo?.medal_info;
-	const anchorUid = fansMedal?.target_id || fansMedal?.ruid;
-	return {
-		user: {
-			uid: userInfo.uid || decodedData.uid,
-			uname: userInfo.base?.uname || decodedData.uname,
-			face: userInfo.base?.face,
-			badge: fansMedal && anchorUid ? {
-				active: !!fansMedal.is_lighted,
-				name: fansMedal.medal_name,
-				level: fansMedal.medal_level,
-				color: intToColorHex(fansMedal.color),
-				gradient: [
-					intToColorHex(fansMedal.color_start),
-					intToColorHex(fansMedal.color_start),
-					intToColorHex(fansMedal.color_end)
-				],
-				anchor: {
-					uid: anchorUid,
-					uname: "",
-					room_id: fansMedal.room_id,
-					is_same_room: fansMedal.room_id === roomId
-				}
-			} : void 0,
-			identity: {
-				rank: 0,
-				guard_level: fansMedal?.guard_level || userInfo?.guard?.level || 0,
-				room_admin: false
-			}
-		},
-		action: actionType,
-		timestamp: Math.ceil(decodedData.trigger_time / 1e6)
-	};
-};
-var parserGuard = (data, roomId) => {
-	const rawData = data.data;
-	const uname = /<%(.*)%>/.exec(rawData.copy_writing)?.[1] || "";
-	return {
-		user: {
-			uid: rawData.uid,
-			uname,
-			identity: {
-				rank: 0,
-				guard_level: rawData.privilege_type,
-				room_admin: false
-			}
-		},
-		action: "enter",
-		timestamp: Math.ceil(rawData.trigger_time / 1e6)
-	};
-};
-var parserLike = (data, roomId) => {
-	const rawData = data.data;
-	return {
-		user: {
-			uid: rawData.uid,
-			uname: rawData.uname,
-			badge: rawData.fans_medal?.target_id ? {
-				active: rawData.fans_medal?.is_lighted,
-				name: rawData.fans_medal?.medal_name,
-				level: rawData.fans_medal?.medal_level,
-				color: intToColorHex(rawData.fans_medal?.medal_color),
-				gradient: [
-					intToColorHex(rawData.fans_medal?.medal_color_start),
-					intToColorHex(rawData.fans_medal?.medal_color_start),
-					intToColorHex(rawData.fans_medal?.medal_color_end)
-				],
-				anchor: {
-					uid: rawData.fans_medal?.target_id,
-					uname: "",
-					room_id: rawData.fans_medal?.anchor_roomid,
-					is_same_room: rawData.fans_medal?.anchor_roomid === roomId
-				}
-			} : void 0
-		},
-		action: "like",
-		timestamp: Date.now()
-	};
-};
-var parser8 = (data, roomId) => {
-	const msgType = data.cmd;
-	if (msgType === "ENTRY_EFFECT") return parserGuard(data, roomId);
-	if (msgType === "LIKE_INFO_V3_CLICK") return parserLike(data, roomId);
-	if (msgType === "INTERACT_WORD_V2") return parserInteractWordV2(data, roomId);
-	return parserInteractWord(data, roomId);
-};
-var INTERACT_WORD = {
-	parser: parser8,
-	eventName: "INTERACT_WORD",
-	handlerName: "onUserAction"
-};
-var ENTRY_EFFECT = {
-	parser: parser8,
-	eventName: "ENTRY_EFFECT",
-	handlerName: "onUserAction"
-};
-var LIKE_INFO_V3_CLICK = {
-	parser: parser8,
-	eventName: "LIKE_INFO_V3_CLICK",
-	handlerName: "onUserAction"
-};
-var INTERACT_WORD_V2 = {
-	parser: parser8,
-	eventName: "INTERACT_WORD_V2",
-	handlerName: "onUserAction"
-};
-var parser9 = (data) => {
-	return { count: data.data.click_count };
-};
-var LIKE_INFO_V3_UPDATE = {
-	parser: parser9,
-	eventName: "LIKE_INFO_V3_UPDATE",
-	handlerName: "onLikedChange"
-};
-var parser10 = (data) => {
-	return { count: data.data.count };
-};
-var ONLINE_RANK_COUNT = {
-	parser: parser10,
-	eventName: "ONLINE_RANK_COUNT",
-	handlerName: "onRankCountChange"
-};
-var parser11 = (data, roomId) => {
-	const rawData = data.data;
-	return {
-		id: rawData.lot_id,
-		user: {
-			uid: rawData.sender_uid,
-			uname: rawData.sender_name,
-			face: rawData.sender_face
-		},
-		start_time: rawData.start_time,
-		end_time: rawData.end_time,
-		duration: rawData.last_time,
-		danmu: rawData.danmu,
-		awards: rawData.awards,
-		total_price: rawData.total_price,
-		wait_num: rawData.wait_num
-	};
-};
-var POPULARITY_RED_POCKET_START = {
-	parser: parser11,
-	eventName: "POPULARITY_RED_POCKET_START",
-	handlerName: "onRedPocketStart"
-};
-var parser12 = (data, roomId) => {
-	const rawData = data.data;
-	return {
-		id: rawData.lot_id,
-		total_num: rawData.total_num,
-		winner: rawData.winner_info.map((item) => ({
-			uid: item[0],
-			uname: item[1],
-			award_id: item[3],
-			...rawData.awards[item[3]]
-		})),
-		awards: rawData.awards
-	};
-};
-var POPULARITY_RED_POCKET_WINNER_LIST = {
-	parser: parser12,
-	eventName: "POPULARITY_RED_POCKET_WINNER_LIST",
-	handlerName: "onRedPocketEnd"
-};
-var parser13 = (data, roomId) => {
-	return {
-		type: data.cmd === "room_admin_entrance" ? "set" : "revoke",
-		uid: data.uid
-	};
-};
-var room_admin_entrance = {
-	parser: parser13,
-	eventName: "room_admin_entrance",
-	handlerName: "onRoomAdminSet"
-};
-var ROOM_ADMIN_REVOKE = {
-	parser: parser13,
-	eventName: "ROOM_ADMIN_REVOKE",
-	handlerName: "onRoomAdminSet"
-};
-var parser14 = (data) => {
-	const rawData = data.data;
-	return {
-		title: rawData.title,
-		parent_area_id: rawData.parent_area_id,
-		parent_area_name: rawData.parent_area_name,
-		area_id: rawData.area_id,
-		area_name: rawData.area_name
-	};
-};
-var ROOM_CHANGE = {
-	parser: parser14,
-	eventName: "ROOM_CHANGE",
-	handlerName: "onRoomInfoChange"
-};
-var parser15 = (data, roomId) => {
-	const msgType = data.cmd;
-	const rawData = data.data;
-	return {
-		type: msgType === "ROOM_SILENT_OFF" ? "off" : rawData.type,
-		level: rawData.level,
-		second: rawData.second
-	};
-};
-var ROOM_SILENT_ON = {
-	parser: parser15,
-	eventName: "ROOM_SILENT_ON",
-	handlerName: "onRoomSilent"
-};
-var ROOM_SILENT_OFF = {
-	parser: parser15,
-	eventName: "ROOM_SILENT_OFF",
-	handlerName: "onRoomSilent"
-};
-var parser16 = (data) => {
-	const rawData = data.data;
-	return {
-		user: {
-			uid: rawData.uid,
-			uname: rawData.uname,
-			face: rawData.face,
-			badge: rawData.medal_info?.medal_level ? {
-				active: rawData.medal_info.is_lighted === 1,
-				name: rawData.medal_info.medal_name,
-				level: rawData.medal_info.medal_level,
-				color: intToColorHex(rawData.medal_info.medal_color),
-				gradient: [
-					intToColorHex(rawData.medal_info.medal_color_start),
-					intToColorHex(rawData.medal_info.medal_color_start),
-					intToColorHex(rawData.medal_info.medal_color_end)
-				],
-				anchor: {
-					uid: rawData.medal_info.target_id,
-					uname: rawData.medal_info.anchor_uname,
-					room_id: rawData.medal_info.anchor_roomid
-				}
-			} : void 0,
-			identity: {
-				rank: 0,
-				guard_level: rawData.guard_level,
-				room_admin: false
-			}
-		},
-		gift_id: rawData.giftId,
-		gift_name: rawData.giftName,
-		coin_type: rawData.coin_type,
-		price: rawData.price,
-		amount: rawData.num,
-		send_master: rawData.send_master?.uid ? {
-			uid: rawData.send_master.uid,
-			uname: rawData.send_master.uname,
-			room_id: rawData.send_master.room_id
-		} : void 0,
-		combo: rawData.batch_combo_id ? {
-			batch_id: rawData.batch_combo_id,
-			combo_num: rawData.super_batch_gift_num,
-			total_price: rawData.combo_total_coin
-		} : void 0
-	};
-};
-var SEND_GIFT = {
-	parser: parser16,
-	eventName: "SEND_GIFT",
-	handlerName: "onGift"
-};
-var parser17 = (data, roomId) => {
-	const rawData = data.data;
-	const { medal_info, user_info } = data.data;
-	return {
-		id: rawData.id,
-		user: {
-			uid: rawData.uid,
-			uname: rawData.user_info.uname,
-			badge: medal_info ? {
-				active: medal_info.is_lighted === 1,
-				name: medal_info.medal_name,
-				level: medal_info.medal_level,
-				color: medal_info.medal_color,
-				anchor: {
-					uid: medal_info.target_id,
-					uname: medal_info.anchor_uname,
-					room_id: medal_info.anchor_roomid,
-					is_same_room: medal_info.anchor_roomid === roomId
-				}
-			} : void 0,
-			identity: {
-				rank: 0,
-				guard_level: user_info.guard_level || 0,
-				room_admin: user_info.manager === 1
-			}
-		},
-		content: rawData.message,
-		content_color: rawData.background_price_color,
-		price: rawData.price,
-		time: rawData.time
-	};
-};
-var SUPER_CHAT_MESSAGE = {
-	parser: parser17,
-	eventName: "SUPER_CHAT_MESSAGE",
-	handlerName: "onIncomeSuperChat"
-};
-var parser18 = (data, roomId) => {
-	return {
-		type: data.cmd === "WARNING" ? "warning" : "cut",
-		msg: data.msg
-	};
-};
-var WARNING = {
-	parser: parser18,
-	eventName: "WARNING",
-	handlerName: "onRoomWarn"
-};
-var CUT_OFF = {
-	parser: parser18,
-	eventName: "CUT_OFF",
-	handlerName: "onRoomWarn"
-};
-var parser19 = (data) => {
-	const rawData = data.data;
-	return {
-		num: rawData.num,
-		text_small: rawData.text_small
-	};
-};
-var WATCHED_CHANGE = {
-	parser: parser19,
-	eventName: "WATCHED_CHANGE",
-	handlerName: "onWatchedChange"
-};
-var normalizeDanmu = (msgType, body, rawBody) => {
-	const timestamp = Date.now();
-	const randomText = Math.floor(Math.random() * 1e4).toString();
-	return {
-		id: `${timestamp}:${msgType}:${body.user?.uid}:${randomText}`,
-		timestamp,
-		type: msgType,
-		body,
-		raw: rawBody
-	};
-};
-var listenAll = (instance, roomId, handler) => {
-	if (!handler) return;
-	const rawHandler = handler.raw || {};
-	const rawHandlerNames = new Set(Object.keys(rawHandler));
-	const isHandleRaw = rawHandlerNames.size > 0;
-	if (handler.onOpen) instance.on("open", () => {
-		handler.onOpen?.();
-	});
-	if (handler.onClose) instance.on("close", () => {
-		handler.onClose?.();
-	});
-	if (handler.onStartListen) instance.on("live", () => {
-		handler.onStartListen?.();
-	});
-	if (handler[HEARTBEAT.handlerName] || rawHandlerNames.has(HEARTBEAT.eventName)) {
-		rawHandlerNames.delete(HEARTBEAT.eventName);
-		instance.on(HEARTBEAT.eventName, (data) => {
-			isHandleRaw && rawHandler[HEARTBEAT.eventName]?.(data);
-			const parsedData = HEARTBEAT.parser(data);
-			handler[HEARTBEAT.handlerName]?.(normalizeDanmu(HEARTBEAT.eventName, parsedData, data));
-		});
-	}
-	if (handler[LIVE.handlerName] || rawHandlerNames.has(LIVE.eventName)) {
-		rawHandlerNames.delete(LIVE.eventName);
-		instance.on(LIVE.eventName, (data) => {
-			isHandleRaw && rawHandler[LIVE.eventName]?.(data.data);
-			const parsedData = LIVE.parser(data.data);
-			handler[LIVE.handlerName]?.(normalizeDanmu(LIVE.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[PREPARING.handlerName] || rawHandlerNames.has(PREPARING.eventName)) {
-		rawHandlerNames.delete(LIVE.eventName);
-		instance.on(PREPARING.eventName, (data) => {
-			isHandleRaw && rawHandler[PREPARING.eventName]?.(data.data);
-			const parsedData = PREPARING.parser(data.data);
-			handler[PREPARING.handlerName]?.(normalizeDanmu(PREPARING.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[ANCHOR_LOT_AWARD.handlerName] || rawHandlerNames.has(ANCHOR_LOT_AWARD.eventName)) {
-		rawHandlerNames.delete(ANCHOR_LOT_AWARD.eventName);
-		instance.on(ANCHOR_LOT_AWARD.eventName, (data) => {
-			isHandleRaw && rawHandler[ANCHOR_LOT_AWARD.eventName]?.(data.data);
-			const parsedData = ANCHOR_LOT_AWARD.parser(data.data, roomId);
-			handler[ANCHOR_LOT_AWARD.handlerName]?.(normalizeDanmu(ANCHOR_LOT_AWARD.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[ANCHOR_LOT_START.handlerName] || rawHandlerNames.has(ANCHOR_LOT_START.eventName)) {
-		rawHandlerNames.delete(ANCHOR_LOT_START.eventName);
-		instance.on(ANCHOR_LOT_START.eventName, (data) => {
-			isHandleRaw && rawHandler[ANCHOR_LOT_START.eventName]?.(data.data);
-			const parsedData = ANCHOR_LOT_START.parser(data.data, roomId);
-			handler[ANCHOR_LOT_START.handlerName]?.(normalizeDanmu(ANCHOR_LOT_START.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[DANMU_MSG.handlerName] || rawHandlerNames.has(DANMU_MSG.eventName)) {
-		rawHandlerNames.delete(DANMU_MSG.eventName);
-		instance.on(DANMU_MSG.eventName, (data) => {
-			isHandleRaw && rawHandler[DANMU_MSG.eventName]?.(data.data);
-			const parsedData = DANMU_MSG.parser(data.data, roomId);
-			if (!parsedData) return;
-			handler[DANMU_MSG.handlerName]?.(normalizeDanmu(DANMU_MSG.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[GUARD_BUY.handlerName] || rawHandlerNames.has(GUARD_BUY.eventName)) {
-		rawHandlerNames.delete(GUARD_BUY.eventName);
-		instance.on(GUARD_BUY.eventName, (data) => {
-			isHandleRaw && rawHandler[GUARD_BUY.eventName]?.(data.data);
-			const parsedData = GUARD_BUY.parser(data.data);
-			handler[GUARD_BUY.handlerName]?.(normalizeDanmu(GUARD_BUY.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[INTERACT_WORD.handlerName] || handler[ENTRY_EFFECT.handlerName] || handler[LIKE_INFO_V3_CLICK.handlerName] || handler[INTERACT_WORD_V2.handlerName] || rawHandlerNames.has(INTERACT_WORD.eventName) || rawHandlerNames.has(ENTRY_EFFECT.eventName) || rawHandlerNames.has(LIKE_INFO_V3_CLICK.eventName) || rawHandlerNames.has(INTERACT_WORD_V2.eventName)) {
-		rawHandlerNames.delete(INTERACT_WORD.eventName);
-		rawHandlerNames.delete(ENTRY_EFFECT.eventName);
-		rawHandlerNames.delete(LIKE_INFO_V3_CLICK.eventName);
-		rawHandlerNames.delete(INTERACT_WORD_V2.eventName);
-		instance.on(INTERACT_WORD.eventName, (data) => {
-			isHandleRaw && rawHandler[INTERACT_WORD.eventName]?.(data.data);
-			const parsedData = INTERACT_WORD.parser(data.data, roomId);
-			handler[INTERACT_WORD.handlerName]?.(normalizeDanmu(INTERACT_WORD.eventName, parsedData, data.data));
-		});
-		instance.on(ENTRY_EFFECT.eventName, (data) => {
-			isHandleRaw && rawHandler[ENTRY_EFFECT.eventName]?.(data.data);
-			const parsedData = ENTRY_EFFECT.parser(data.data, roomId);
-			handler[ENTRY_EFFECT.handlerName]?.(normalizeDanmu(ENTRY_EFFECT.eventName, parsedData, data.data));
-		});
-		instance.on(LIKE_INFO_V3_CLICK.eventName, (data) => {
-			isHandleRaw && rawHandler[LIKE_INFO_V3_CLICK.eventName]?.(data.data);
-			const parsedData = LIKE_INFO_V3_CLICK.parser(data.data, roomId);
-			handler[LIKE_INFO_V3_CLICK.handlerName]?.(normalizeDanmu(LIKE_INFO_V3_CLICK.eventName, parsedData, data.data));
-		});
-		instance.on(INTERACT_WORD_V2.eventName, (data) => {
-			isHandleRaw && rawHandler[INTERACT_WORD_V2.eventName]?.(data.data);
-			const parsedData = INTERACT_WORD_V2.parser(data.data, roomId);
-			handler[INTERACT_WORD_V2.handlerName]?.(normalizeDanmu(INTERACT_WORD_V2.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[LIKE_INFO_V3_UPDATE.handlerName] || rawHandlerNames.has(LIKE_INFO_V3_UPDATE.eventName)) {
-		rawHandlerNames.delete(LIKE_INFO_V3_UPDATE.eventName);
-		instance.on(LIKE_INFO_V3_UPDATE.eventName, (data) => {
-			isHandleRaw && rawHandler[LIKE_INFO_V3_UPDATE.eventName]?.(data.data);
-			const parsedData = LIKE_INFO_V3_UPDATE.parser(data.data);
-			handler[LIKE_INFO_V3_UPDATE.handlerName]?.(normalizeDanmu(LIKE_INFO_V3_UPDATE.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[ONLINE_RANK_COUNT.handlerName] || rawHandlerNames.has(ONLINE_RANK_COUNT.eventName)) {
-		rawHandlerNames.delete(ONLINE_RANK_COUNT.eventName);
-		instance.on(ONLINE_RANK_COUNT.eventName, (data) => {
-			isHandleRaw && rawHandler[ONLINE_RANK_COUNT.eventName]?.(data.data);
-			const parsedData = ONLINE_RANK_COUNT.parser(data.data);
-			handler[ONLINE_RANK_COUNT.handlerName]?.(normalizeDanmu(ONLINE_RANK_COUNT.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[POPULARITY_RED_POCKET_START.handlerName] || rawHandlerNames.has(POPULARITY_RED_POCKET_START.eventName)) {
-		rawHandlerNames.delete(POPULARITY_RED_POCKET_START.eventName);
-		instance.on(POPULARITY_RED_POCKET_START.eventName, (data) => {
-			isHandleRaw && rawHandler[POPULARITY_RED_POCKET_START.eventName]?.(data.data);
-			const parsedData = POPULARITY_RED_POCKET_START.parser(data.data, roomId);
-			handler[POPULARITY_RED_POCKET_START.handlerName]?.(normalizeDanmu(POPULARITY_RED_POCKET_START.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[POPULARITY_RED_POCKET_WINNER_LIST.handlerName] || rawHandlerNames.has(POPULARITY_RED_POCKET_WINNER_LIST.eventName)) {
-		rawHandlerNames.delete(POPULARITY_RED_POCKET_WINNER_LIST.eventName);
-		instance.on(POPULARITY_RED_POCKET_WINNER_LIST.eventName, (data) => {
-			isHandleRaw && rawHandler[POPULARITY_RED_POCKET_WINNER_LIST.eventName]?.(data.data);
-			const parsedData = POPULARITY_RED_POCKET_WINNER_LIST.parser(data.data, roomId);
-			handler[POPULARITY_RED_POCKET_WINNER_LIST.handlerName]?.(normalizeDanmu(POPULARITY_RED_POCKET_WINNER_LIST.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[room_admin_entrance.handlerName] || handler[ROOM_ADMIN_REVOKE.handlerName] || rawHandlerNames.has(room_admin_entrance.eventName) || rawHandlerNames.has(ROOM_SILENT_OFF.eventName)) {
-		rawHandlerNames.delete(room_admin_entrance.eventName);
-		rawHandlerNames.delete(ROOM_ADMIN_REVOKE.eventName);
-		instance.on(room_admin_entrance.eventName, (data) => {
-			isHandleRaw && rawHandler[room_admin_entrance.eventName]?.(data.data);
-			const parsedData = room_admin_entrance.parser(data.data, roomId);
-			handler[room_admin_entrance.handlerName]?.(normalizeDanmu(room_admin_entrance.eventName, parsedData, data.data));
-		});
-		instance.on(ROOM_ADMIN_REVOKE.eventName, (data) => {
-			isHandleRaw && rawHandler[ROOM_ADMIN_REVOKE.eventName]?.(data.data);
-			const parsedData = ROOM_ADMIN_REVOKE.parser(data.data, roomId);
-			handler[ROOM_ADMIN_REVOKE.handlerName]?.(normalizeDanmu(ROOM_ADMIN_REVOKE.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[ROOM_CHANGE.handlerName] || rawHandlerNames.has(ROOM_CHANGE.eventName)) {
-		rawHandlerNames.delete(ROOM_CHANGE.eventName);
-		instance.on(ROOM_CHANGE.eventName, (data) => {
-			isHandleRaw && rawHandler[ROOM_CHANGE.eventName]?.(data.data);
-			const parsedData = ROOM_CHANGE.parser(data.data);
-			handler[ROOM_CHANGE.handlerName]?.(normalizeDanmu(ROOM_CHANGE.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[ROOM_SILENT_ON.handlerName] || handler[ROOM_SILENT_OFF.handlerName] || rawHandlerNames.has(ROOM_SILENT_ON.eventName) || rawHandlerNames.has(ROOM_SILENT_OFF.eventName)) {
-		rawHandlerNames.delete(ROOM_SILENT_ON.eventName);
-		rawHandlerNames.delete(ROOM_SILENT_OFF.eventName);
-		instance.on(ROOM_SILENT_ON.eventName, (data) => {
-			isHandleRaw && rawHandler[ROOM_SILENT_ON.eventName]?.(data.data);
-			const parsedData = ROOM_SILENT_ON.parser(data.data, roomId);
-			handler[ROOM_SILENT_ON.handlerName]?.(normalizeDanmu(ROOM_SILENT_ON.eventName, parsedData, data.data));
-		});
-		instance.on(ROOM_SILENT_OFF.eventName, (data) => {
-			isHandleRaw && rawHandler[ROOM_SILENT_OFF.eventName]?.(data.data);
-			const parsedData = ROOM_SILENT_OFF.parser(data.data, roomId);
-			handler[ROOM_SILENT_OFF.handlerName]?.(normalizeDanmu(ROOM_SILENT_OFF.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[SEND_GIFT.handlerName] || rawHandlerNames.has(SEND_GIFT.eventName)) {
-		rawHandlerNames.delete(SEND_GIFT.eventName);
-		instance.on(SEND_GIFT.eventName, (data) => {
-			isHandleRaw && rawHandler[SEND_GIFT.eventName]?.(data.data);
-			const parsedData = SEND_GIFT.parser(data.data);
-			handler[SEND_GIFT.handlerName]?.(normalizeDanmu(SEND_GIFT.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[SUPER_CHAT_MESSAGE.handlerName] || rawHandlerNames.has(SUPER_CHAT_MESSAGE.eventName)) {
-		rawHandlerNames.delete(SUPER_CHAT_MESSAGE.eventName);
-		instance.on(SUPER_CHAT_MESSAGE.eventName, (data) => {
-			isHandleRaw && rawHandler[SUPER_CHAT_MESSAGE.eventName]?.(data.data);
-			const parsedData = SUPER_CHAT_MESSAGE.parser(data.data, roomId);
-			handler[SUPER_CHAT_MESSAGE.handlerName]?.(normalizeDanmu(SUPER_CHAT_MESSAGE.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[WARNING.handlerName] || handler[CUT_OFF.handlerName] || rawHandlerNames.has(WARNING.eventName) || rawHandlerNames.has(CUT_OFF.eventName)) {
-		rawHandlerNames.delete(WARNING.eventName);
-		rawHandlerNames.delete(CUT_OFF.eventName);
-		instance.on(WARNING.eventName, (data) => {
-			isHandleRaw && rawHandler[WARNING.eventName]?.(data.data);
-			const parsedData = WARNING.parser(data.data, roomId);
-			handler[WARNING.handlerName]?.(normalizeDanmu(WARNING.eventName, parsedData, data.data));
-		});
-		instance.on(CUT_OFF.eventName, (data) => {
-			isHandleRaw && rawHandler[CUT_OFF.eventName]?.(data.data);
-			const parsedData = CUT_OFF.parser(data.data, roomId);
-			handler[CUT_OFF.handlerName]?.(normalizeDanmu(CUT_OFF.eventName, parsedData, data.data));
-		});
-	}
-	if (handler[WATCHED_CHANGE.handlerName] || rawHandlerNames.has(WATCHED_CHANGE.eventName)) {
-		rawHandlerNames.delete(WATCHED_CHANGE.eventName);
-		instance.on(WATCHED_CHANGE.eventName, (data) => {
-			isHandleRaw && rawHandler[WATCHED_CHANGE.eventName]?.(data.data);
-			const parsedData = WATCHED_CHANGE.parser(data.data);
-			handler[WATCHED_CHANGE.handlerName]?.(normalizeDanmu(WATCHED_CHANGE.eventName, parsedData, data.data));
-		});
-	}
-	for (const eventName of rawHandlerNames) instance.on(eventName, (data) => {
-		rawHandler[eventName]?.(data.data);
-	});
-};
-require_stream();
-require_extension();
-require_permessage_deflate();
-require_receiver();
-require_sender();
-require_subprotocol();
-var import_websocket = /* @__PURE__ */ __toESM(require_websocket(), 1);
-require_websocket_server();
-import_websocket.default;
+require_stream$1();
+require_extension$1();
+require_permessage_deflate$1();
+require_receiver$1();
+require_sender$1();
+require_subprotocol$1();
+var import_websocket$1 = /* @__PURE__ */ __toESM(require_websocket$1(), 1);
+require_websocket_server$1();
+import_websocket$1.default;
 var eventemitter3_default = (/* @__PURE__ */ __toESM((/* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var has = Object.prototype.hasOwnProperty, prefix = "~";
 	/**
@@ -270359,33 +262056,13 @@ var xe = class extends U {
 };
 //#endregion
 //#region ../../node_modules/blive-message-listener/dist/index.js
-var GuardLevel = /* @__PURE__ */ ((GuardLevel2) => {
+var GuardLevel$1 = /* @__PURE__ */ ((GuardLevel2) => {
 	GuardLevel2[GuardLevel2["None"] = 0] = "None";
 	GuardLevel2[GuardLevel2["Zongdu"] = 1] = "Zongdu";
 	GuardLevel2[GuardLevel2["Tidu"] = 2] = "Tidu";
 	GuardLevel2[GuardLevel2["Jianzhang"] = 3] = "Jianzhang";
 	return GuardLevel2;
-})(GuardLevel || {});
-var startListen = (roomId, handler, options) => {
-	const live = new xe(roomId, options?.ws);
-	listenAll(live, roomId, handler);
-	return {
-		live,
-		roomId: live.roomId,
-		get online() {
-			return live.online;
-		},
-		get closed() {
-			return live.closed;
-		},
-		close: () => live.close(),
-		getAttention: () => live.getOnline(),
-		getOnline: () => live.getOnline(),
-		reconnect: () => live.reconnect(),
-		heartbeat: () => live.heartbeat(),
-		send: (op, data) => live.send(op, data)
-	};
-};
+})(GuardLevel$1 || {});
 //#endregion
 //#region ../../node_modules/@vue/compiler-ssr/dist/compiler-ssr.cjs.js
 /**
@@ -271240,7 +262917,7 @@ var require_server_renderer_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) 
 		n.default = e;
 		return Object.freeze(n);
 	}
-	var Vue__namespace = /* @__PURE__ */ _interopNamespaceDefault(Vue);
+	var Vue__namespace = /*#__PURE__*/ _interopNamespaceDefault(Vue);
 	const shouldIgnoreProp = /* @__PURE__ */ shared.makeMap(`,key,ref,innerHTML,textContent,ref_key,ref_for`);
 	function ssrRenderAttrs(props, tag) {
 		let ret = "";
@@ -271411,7 +263088,7 @@ var require_server_renderer_cjs_prod = /* @__PURE__ */ __commonJSMin(((exports) 
 			default: return { value: model };
 		}
 	}
-	var helpers = /* @__PURE__ */ Object.freeze({
+	var helpers = /*#__PURE__*/ Object.freeze({
 		__proto__: null,
 		ssrGetDirectiveProps,
 		ssrGetDynamicModelProps,
@@ -271822,7 +263499,7 @@ var require_server_renderer_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 		n.default = e;
 		return Object.freeze(n);
 	}
-	var Vue__namespace = /* @__PURE__ */ _interopNamespaceDefault(Vue);
+	var Vue__namespace = /*#__PURE__*/ _interopNamespaceDefault(Vue);
 	const shouldIgnoreProp = /* @__PURE__ */ shared.makeMap(`,key,ref,innerHTML,textContent,ref_key,ref_for`);
 	function ssrRenderAttrs(props, tag) {
 		let ret = "";
@@ -271945,12 +263622,12 @@ var require_server_renderer_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 	function ssrInterpolate(value) {
 		return shared.escapeHtml(shared.toDisplayString(value));
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function toRaw(observed) {
 		const raw = observed && observed["__v_raw"];
 		return raw ? /* @__PURE__ */ toRaw(raw) : observed;
 	}
-	/* @__NO_SIDE_EFFECTS__ */
+	// @__NO_SIDE_EFFECTS__
 	function isRef(r) {
 		return r ? r["__v_isRef"] === true : false;
 	}
@@ -272209,7 +263886,7 @@ var require_server_renderer_cjs = /* @__PURE__ */ __commonJSMin(((exports) => {
 			default: return { value: model };
 		}
 	}
-	var helpers = /* @__PURE__ */ Object.freeze({
+	var helpers = /*#__PURE__*/ Object.freeze({
 		__proto__: null,
 		ssrGetDirectiveProps,
 		ssrGetDynamicModelProps,
@@ -272634,7 +264311,7 @@ const getDirname = () => path.dirname(getFilename());
 const __dirname = /* @__PURE__ */ getDirname();
 let unoPromise = null;
 function getUno() {
-	if (!unoPromise) unoPromise = Promise.all([import("./dist-TfyVsAcl.mjs"), import("./dist-DzWrISqi.mjs")]).then(([{ createGenerator }, { default: presetWind4 }]) => createGenerator({
+	if (!unoPromise) unoPromise = Promise.all([import("./dist-BWSaCUM3.mjs"), import("./dist-DKChJBDJ.mjs")]).then(([{ createGenerator }, { default: presetWind4 }]) => createGenerator({
 		presets: [presetWind4({ preflights: {
 			reset: true,
 			theme: true,
@@ -272665,10 +264342,10 @@ async function renderCard(component, props, options = {}) {
 	`;
 }
 const BG_COLORS = {
-	[GuardLevel.None]: ["#4ebcec", "#F9CCDF"],
-	[GuardLevel.Jianzhang]: ["#4ebcec", "#b494e5"],
-	[GuardLevel.Tidu]: ["#d8a0e6", "#b494e5"],
-	[GuardLevel.Zongdu]: ["#f2a053", "#ef5f5f"]
+	[GuardLevel$1.None]: ["#4ebcec", "#F9CCDF"],
+	[GuardLevel$1.Jianzhang]: ["#4ebcec", "#b494e5"],
+	[GuardLevel$1.Tidu]: ["#d8a0e6", "#b494e5"],
+	[GuardLevel$1.Zongdu]: ["#f2a053", "#ef5f5f"]
 };
 const SC_LEVELS = {
 	Level1: {
@@ -273830,10 +265507,10 @@ async function buildWordCloudHtml(masterName, words, dirname, masterAvatarUrl, c
 	return html.replace("</body>", `${initScript}</body>`);
 }
 const GUARD_LEVEL_IMG$1 = {
-	[GuardLevel.None]: "",
-	[GuardLevel.Jianzhang]: "https://s1.hdslb.com/bfs/static/blive/live-pay-mono/relation/relation/assets/captain-Bjw5Byb5.png",
-	[GuardLevel.Tidu]: "https://s1.hdslb.com/bfs/static/blive/live-pay-mono/relation/relation/assets/supervisor-u43ElIjU.png",
-	[GuardLevel.Zongdu]: "https://s1.hdslb.com/bfs/static/blive/live-pay-mono/relation/relation/assets/governor-DpDXKEdA.png"
+	[GuardLevel$1.None]: "",
+	[GuardLevel$1.Jianzhang]: "https://s1.hdslb.com/bfs/static/blive/live-pay-mono/relation/relation/assets/captain-Bjw5Byb5.png",
+	[GuardLevel$1.Tidu]: "https://s1.hdslb.com/bfs/static/blive/live-pay-mono/relation/relation/assets/supervisor-u43ElIjU.png",
+	[GuardLevel$1.Zongdu]: "https://s1.hdslb.com/bfs/static/blive/live-pay-mono/relation/relation/assets/governor-DpDXKEdA.png"
 };
 async function withRetry(fn, maxAttempts = 3, delayMs = 1e3) {
 	let lastError;
@@ -275208,6 +266885,7697 @@ var require_pool = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		};
 	}
 }));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/util/longbits.js
+var require_longbits$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = LongBits;
+	var util = require_minimal$1();
+	/**
+	* Constructs new long bits.
+	* @classdesc Helper class for working with the low and high bits of a 64 bit value.
+	* @memberof util
+	* @constructor
+	* @param {number} lo Low 32 bits, unsigned
+	* @param {number} hi High 32 bits, unsigned
+	*/
+	function LongBits(lo, hi) {
+		/**
+		* Low bits.
+		* @type {number}
+		*/
+		this.lo = lo >>> 0;
+		/**
+		* High bits.
+		* @type {number}
+		*/
+		this.hi = hi >>> 0;
+	}
+	/**
+	* Zero bits.
+	* @memberof util.LongBits
+	* @type {util.LongBits}
+	*/
+	var zero = LongBits.zero = new LongBits(0, 0);
+	zero.toNumber = function() {
+		return 0;
+	};
+	zero.zzEncode = zero.zzDecode = function() {
+		return this;
+	};
+	zero.length = function() {
+		return 1;
+	};
+	/**
+	* Zero hash.
+	* @memberof util.LongBits
+	* @type {string}
+	*/
+	var zeroHash = LongBits.zeroHash = "\0\0\0\0\0\0\0\0";
+	/**
+	* Constructs new long bits from the specified number.
+	* @param {number} value Value
+	* @returns {util.LongBits} Instance
+	*/
+	LongBits.fromNumber = function fromNumber(value) {
+		if (value === 0) return zero;
+		var sign = value < 0;
+		if (sign) value = -value;
+		var lo = value >>> 0, hi = (value - lo) / 4294967296 >>> 0;
+		if (sign) {
+			hi = ~hi >>> 0;
+			lo = ~lo >>> 0;
+			if (++lo > 4294967295) {
+				lo = 0;
+				if (++hi > 4294967295) hi = 0;
+			}
+		}
+		return new LongBits(lo, hi);
+	};
+	/**
+	* Constructs new long bits from a number, long or string.
+	* @param {Long|number|string} value Value
+	* @returns {util.LongBits} Instance
+	*/
+	LongBits.from = function from(value) {
+		if (typeof value === "number") return LongBits.fromNumber(value);
+		if (util.isString(value))
+ /* istanbul ignore else */
+		if (util.Long) value = util.Long.fromString(value);
+		else return LongBits.fromNumber(parseInt(value, 10));
+		return value.low || value.high ? new LongBits(value.low >>> 0, value.high >>> 0) : zero;
+	};
+	/**
+	* Converts this long bits to a possibly unsafe JavaScript number.
+	* @param {boolean} [unsigned=false] Whether unsigned or not
+	* @returns {number} Possibly unsafe number
+	*/
+	LongBits.prototype.toNumber = function toNumber(unsigned) {
+		if (!unsigned && this.hi >>> 31) {
+			var lo = ~this.lo + 1 >>> 0, hi = ~this.hi >>> 0;
+			if (!lo) hi = hi + 1 >>> 0;
+			return -(lo + hi * 4294967296);
+		}
+		return this.lo + this.hi * 4294967296;
+	};
+	/**
+	* Converts this long bits to a long.
+	* @param {boolean} [unsigned=false] Whether unsigned or not
+	* @returns {Long} Long
+	*/
+	LongBits.prototype.toLong = function toLong(unsigned) {
+		return util.Long ? new util.Long(this.lo | 0, this.hi | 0, Boolean(unsigned)) : {
+			low: this.lo | 0,
+			high: this.hi | 0,
+			unsigned: Boolean(unsigned)
+		};
+	};
+	var charCodeAt = String.prototype.charCodeAt;
+	/**
+	* Constructs new long bits from the specified 8 characters long hash.
+	* @param {string} hash Hash
+	* @returns {util.LongBits} Bits
+	*/
+	LongBits.fromHash = function fromHash(hash) {
+		if (hash === zeroHash) return zero;
+		return new LongBits((charCodeAt.call(hash, 0) | charCodeAt.call(hash, 1) << 8 | charCodeAt.call(hash, 2) << 16 | charCodeAt.call(hash, 3) << 24) >>> 0, (charCodeAt.call(hash, 4) | charCodeAt.call(hash, 5) << 8 | charCodeAt.call(hash, 6) << 16 | charCodeAt.call(hash, 7) << 24) >>> 0);
+	};
+	/**
+	* Converts this long bits to a 8 characters long hash.
+	* @returns {string} Hash
+	*/
+	LongBits.prototype.toHash = function toHash() {
+		return String.fromCharCode(this.lo & 255, this.lo >>> 8 & 255, this.lo >>> 16 & 255, this.lo >>> 24, this.hi & 255, this.hi >>> 8 & 255, this.hi >>> 16 & 255, this.hi >>> 24);
+	};
+	/**
+	* Zig-zag encodes this long bits.
+	* @returns {util.LongBits} `this`
+	*/
+	LongBits.prototype.zzEncode = function zzEncode() {
+		var mask = this.hi >> 31;
+		this.hi = ((this.hi << 1 | this.lo >>> 31) ^ mask) >>> 0;
+		this.lo = (this.lo << 1 ^ mask) >>> 0;
+		return this;
+	};
+	/**
+	* Zig-zag decodes this long bits.
+	* @returns {util.LongBits} `this`
+	*/
+	LongBits.prototype.zzDecode = function zzDecode() {
+		var mask = -(this.lo & 1);
+		this.lo = ((this.lo >>> 1 | this.hi << 31) ^ mask) >>> 0;
+		this.hi = (this.hi >>> 1 ^ mask) >>> 0;
+		return this;
+	};
+	/**
+	* Calculates the length of this longbits when encoded as a varint.
+	* @returns {number} Length
+	*/
+	LongBits.prototype.length = function length() {
+		var part0 = this.lo, part1 = (this.lo >>> 28 | this.hi << 4) >>> 0, part2 = this.hi >>> 24;
+		return part2 === 0 ? part1 === 0 ? part0 < 16384 ? part0 < 128 ? 1 : 2 : part0 < 2097152 ? 3 : 4 : part1 < 16384 ? part1 < 128 ? 5 : 6 : part1 < 2097152 ? 7 : 8 : part2 < 128 ? 9 : 10;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/util/minimal.js
+var require_minimal$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
+	var util = exports;
+	util.asPromise = require_aspromise();
+	util.base64 = require_base64();
+	util.EventEmitter = require_eventemitter();
+	util.float = require_float();
+	util.inquire = require_inquire();
+	util.utf8 = require_utf8();
+	util.pool = require_pool();
+	util.LongBits = require_longbits$1();
+	/**
+	* Whether running within node or not.
+	* @memberof util
+	* @type {boolean}
+	*/
+	util.isNode = Boolean(typeof global !== "undefined" && global && global.process && global.process.versions && global.process.versions.node);
+	/**
+	* Global object reference.
+	* @memberof util
+	* @type {Object}
+	*/
+	util.global = util.isNode && global || typeof window !== "undefined" && window || typeof self !== "undefined" && self || exports;
+	/**
+	* An immuable empty array.
+	* @memberof util
+	* @type {Array.<*>}
+	* @const
+	*/
+	util.emptyArray = Object.freeze ? Object.freeze([]) : 	/* istanbul ignore next */ [];
+	/**
+	* An immutable empty object.
+	* @type {Object}
+	* @const
+	*/
+	util.emptyObject = Object.freeze ? Object.freeze({}) : 	/* istanbul ignore next */ {};
+	/**
+	* Tests if the specified value is an integer.
+	* @function
+	* @param {*} value Value to test
+	* @returns {boolean} `true` if the value is an integer
+	*/
+	util.isInteger = Number.isInteger || function isInteger(value) {
+		return typeof value === "number" && isFinite(value) && Math.floor(value) === value;
+	};
+	/**
+	* Tests if the specified value is a string.
+	* @param {*} value Value to test
+	* @returns {boolean} `true` if the value is a string
+	*/
+	util.isString = function isString(value) {
+		return typeof value === "string" || value instanceof String;
+	};
+	/**
+	* Tests if the specified value is a non-null object.
+	* @param {*} value Value to test
+	* @returns {boolean} `true` if the value is a non-null object
+	*/
+	util.isObject = function isObject(value) {
+		return value && typeof value === "object";
+	};
+	/**
+	* Checks if a property on a message is considered to be present.
+	* This is an alias of {@link util.isSet}.
+	* @function
+	* @param {Object} obj Plain object or message instance
+	* @param {string} prop Property name
+	* @returns {boolean} `true` if considered to be present, otherwise `false`
+	*/
+	util.isset = util.isSet = function isSet(obj, prop) {
+		var value = obj[prop];
+		if (value != null && obj.hasOwnProperty(prop)) return typeof value !== "object" || (Array.isArray(value) ? value.length : Object.keys(value).length) > 0;
+		return false;
+	};
+	/**
+	* Any compatible Buffer instance.
+	* This is a minimal stand-alone definition of a Buffer instance. The actual type is that exported by node's typings.
+	* @interface Buffer
+	* @extends Uint8Array
+	*/
+	/**
+	* Node's Buffer class if available.
+	* @type {Constructor<Buffer>}
+	*/
+	util.Buffer = (function() {
+		try {
+			var Buffer = util.inquire("buffer").Buffer;
+			return Buffer.prototype.utf8Write ? Buffer : 			/* istanbul ignore next */ null;
+		} catch (e) {
+			/* istanbul ignore next */
+			return null;
+		}
+	})();
+	util._Buffer_from = null;
+	util._Buffer_allocUnsafe = null;
+	/**
+	* Creates a new buffer of whatever type supported by the environment.
+	* @param {number|number[]} [sizeOrArray=0] Buffer size or number array
+	* @returns {Uint8Array|Buffer} Buffer
+	*/
+	util.newBuffer = function newBuffer(sizeOrArray) {
+		/* istanbul ignore next */
+		return typeof sizeOrArray === "number" ? util.Buffer ? util._Buffer_allocUnsafe(sizeOrArray) : new util.Array(sizeOrArray) : util.Buffer ? util._Buffer_from(sizeOrArray) : typeof Uint8Array === "undefined" ? sizeOrArray : new Uint8Array(sizeOrArray);
+	};
+	/**
+	* Array implementation used in the browser. `Uint8Array` if supported, otherwise `Array`.
+	* @type {Constructor<Uint8Array>}
+	*/
+	util.Array = typeof Uint8Array !== "undefined" ? Uint8Array : Array;
+	/**
+	* Any compatible Long instance.
+	* This is a minimal stand-alone definition of a Long instance. The actual type is that exported by long.js.
+	* @interface Long
+	* @property {number} low Low bits
+	* @property {number} high High bits
+	* @property {boolean} unsigned Whether unsigned or not
+	*/
+	/**
+	* Long.js's Long class if available.
+	* @type {Constructor<Long>}
+	*/
+	util.Long = util.global.dcodeIO && util.global.dcodeIO.Long || util.global.Long || util.inquire("long");
+	/**
+	* Regular expression used to verify 2 bit (`bool`) map keys.
+	* @type {RegExp}
+	* @const
+	*/
+	util.key2Re = /^true|false|0|1$/;
+	/**
+	* Regular expression used to verify 32 bit (`int32` etc.) map keys.
+	* @type {RegExp}
+	* @const
+	*/
+	util.key32Re = /^-?(?:0|[1-9][0-9]*)$/;
+	/**
+	* Regular expression used to verify 64 bit (`int64` etc.) map keys.
+	* @type {RegExp}
+	* @const
+	*/
+	util.key64Re = /^(?:[\\x00-\\xff]{8}|-?(?:0|[1-9][0-9]*))$/;
+	/**
+	* Converts a number or long to an 8 characters long hash string.
+	* @param {Long|number} value Value to convert
+	* @returns {string} Hash
+	*/
+	util.longToHash = function longToHash(value) {
+		return value ? util.LongBits.from(value).toHash() : util.LongBits.zeroHash;
+	};
+	/**
+	* Converts an 8 characters long hash string to a long or number.
+	* @param {string} hash Hash
+	* @param {boolean} [unsigned=false] Whether unsigned or not
+	* @returns {Long|number} Original value
+	*/
+	util.longFromHash = function longFromHash(hash, unsigned) {
+		var bits = util.LongBits.fromHash(hash);
+		if (util.Long) return util.Long.fromBits(bits.lo, bits.hi, unsigned);
+		return bits.toNumber(Boolean(unsigned));
+	};
+	/**
+	* Merges the properties of the source object into the destination object.
+	* @memberof util
+	* @param {Object.<string,*>} dst Destination object
+	* @param {Object.<string,*>} src Source object
+	* @param {boolean} [ifNotSet=false] Merges only if the key is not already set
+	* @returns {Object.<string,*>} Destination object
+	*/
+	function merge(dst, src, ifNotSet) {
+		for (var keys = Object.keys(src), i = 0; i < keys.length; ++i) if (dst[keys[i]] === void 0 || !ifNotSet) dst[keys[i]] = src[keys[i]];
+		return dst;
+	}
+	util.merge = merge;
+	/**
+	* Converts the first character of a string to lower case.
+	* @param {string} str String to convert
+	* @returns {string} Converted string
+	*/
+	util.lcFirst = function lcFirst(str) {
+		return str.charAt(0).toLowerCase() + str.substring(1);
+	};
+	/**
+	* Creates a custom error constructor.
+	* @memberof util
+	* @param {string} name Error name
+	* @returns {Constructor<Error>} Custom error constructor
+	*/
+	function newError(name) {
+		function CustomError(message, properties) {
+			if (!(this instanceof CustomError)) return new CustomError(message, properties);
+			Object.defineProperty(this, "message", { get: function() {
+				return message;
+			} });
+			/* istanbul ignore next */
+			if (Error.captureStackTrace) Error.captureStackTrace(this, CustomError);
+			else Object.defineProperty(this, "stack", { value: (/* @__PURE__ */ new Error()).stack || "" });
+			if (properties) merge(this, properties);
+		}
+		CustomError.prototype = Object.create(Error.prototype, {
+			constructor: {
+				value: CustomError,
+				writable: true,
+				enumerable: false,
+				configurable: true
+			},
+			name: {
+				get: function get() {
+					return name;
+				},
+				set: void 0,
+				enumerable: false,
+				configurable: true
+			},
+			toString: {
+				value: function value() {
+					return this.name + ": " + this.message;
+				},
+				writable: true,
+				enumerable: false,
+				configurable: true
+			}
+		});
+		return CustomError;
+	}
+	util.newError = newError;
+	/**
+	* Constructs a new protocol error.
+	* @classdesc Error subclass indicating a protocol specifc error.
+	* @memberof util
+	* @extends Error
+	* @template T extends Message<T>
+	* @constructor
+	* @param {string} message Error message
+	* @param {Object.<string,*>} [properties] Additional properties
+	* @example
+	* try {
+	*     MyMessage.decode(someBuffer); // throws if required fields are missing
+	* } catch (e) {
+	*     if (e instanceof ProtocolError && e.instance)
+	*         console.log("decoded so far: " + JSON.stringify(e.instance));
+	* }
+	*/
+	util.ProtocolError = newError("ProtocolError");
+	/**
+	* So far decoded message instance.
+	* @name util.ProtocolError#instance
+	* @type {Message<T>}
+	*/
+	/**
+	* A OneOf getter as returned by {@link util.oneOfGetter}.
+	* @typedef OneOfGetter
+	* @type {function}
+	* @returns {string|undefined} Set field name, if any
+	*/
+	/**
+	* Builds a getter for a oneof's present field name.
+	* @param {string[]} fieldNames Field names
+	* @returns {OneOfGetter} Unbound getter
+	*/
+	util.oneOfGetter = function getOneOf(fieldNames) {
+		var fieldMap = {};
+		for (var i = 0; i < fieldNames.length; ++i) fieldMap[fieldNames[i]] = 1;
+		/**
+		* @returns {string|undefined} Set field name, if any
+		* @this Object
+		* @ignore
+		*/
+		return function() {
+			for (var keys = Object.keys(this), i = keys.length - 1; i > -1; --i) if (fieldMap[keys[i]] === 1 && this[keys[i]] !== void 0 && this[keys[i]] !== null) return keys[i];
+		};
+	};
+	/**
+	* A OneOf setter as returned by {@link util.oneOfSetter}.
+	* @typedef OneOfSetter
+	* @type {function}
+	* @param {string|undefined} value Field name
+	* @returns {undefined}
+	*/
+	/**
+	* Builds a setter for a oneof's present field name.
+	* @param {string[]} fieldNames Field names
+	* @returns {OneOfSetter} Unbound setter
+	*/
+	util.oneOfSetter = function setOneOf(fieldNames) {
+		/**
+		* @param {string} name Field name
+		* @returns {undefined}
+		* @this Object
+		* @ignore
+		*/
+		return function(name) {
+			for (var i = 0; i < fieldNames.length; ++i) if (fieldNames[i] !== name) delete this[fieldNames[i]];
+		};
+	};
+	/**
+	* Default conversion options used for {@link Message#toJSON} implementations.
+	*
+	* These options are close to proto3's JSON mapping with the exception that internal types like Any are handled just like messages. More precisely:
+	*
+	* - Longs become strings
+	* - Enums become string keys
+	* - Bytes become base64 encoded strings
+	* - (Sub-)Messages become plain objects
+	* - Maps become plain objects with all string keys
+	* - Repeated fields become arrays
+	* - NaN and Infinity for float and double fields become strings
+	*
+	* @type {IConversionOptions}
+	* @see https://developers.google.com/protocol-buffers/docs/proto3?hl=en#json
+	*/
+	util.toJSONOptions = {
+		longs: String,
+		enums: String,
+		bytes: String,
+		json: true
+	};
+	util._configure = function() {
+		var Buffer = util.Buffer;
+		/* istanbul ignore if */
+		if (!Buffer) {
+			util._Buffer_from = util._Buffer_allocUnsafe = null;
+			return;
+		}
+		util._Buffer_from = Buffer.from !== Uint8Array.from && Buffer.from || function Buffer_from(value, encoding) {
+			return new Buffer(value, encoding);
+		};
+		util._Buffer_allocUnsafe = Buffer.allocUnsafe || function Buffer_allocUnsafe(size) {
+			return new Buffer(size);
+		};
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/writer.js
+var require_writer$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Writer;
+	var util = require_minimal$1();
+	var BufferWriter;
+	var LongBits = util.LongBits, base64 = util.base64, utf8 = util.utf8;
+	/**
+	* Constructs a new writer operation instance.
+	* @classdesc Scheduled writer operation.
+	* @constructor
+	* @param {function(*, Uint8Array, number)} fn Function to call
+	* @param {number} len Value byte length
+	* @param {*} val Value to write
+	* @ignore
+	*/
+	function Op(fn, len, val) {
+		/**
+		* Function to call.
+		* @type {function(Uint8Array, number, *)}
+		*/
+		this.fn = fn;
+		/**
+		* Value byte length.
+		* @type {number}
+		*/
+		this.len = len;
+		/**
+		* Next operation.
+		* @type {Writer.Op|undefined}
+		*/
+		this.next = void 0;
+		/**
+		* Value to write.
+		* @type {*}
+		*/
+		this.val = val;
+	}
+	/* istanbul ignore next */
+	function noop() {}
+	/**
+	* Constructs a new writer state instance.
+	* @classdesc Copied writer state.
+	* @memberof Writer
+	* @constructor
+	* @param {Writer} writer Writer to copy state from
+	* @ignore
+	*/
+	function State(writer) {
+		/**
+		* Current head.
+		* @type {Writer.Op}
+		*/
+		this.head = writer.head;
+		/**
+		* Current tail.
+		* @type {Writer.Op}
+		*/
+		this.tail = writer.tail;
+		/**
+		* Current buffer length.
+		* @type {number}
+		*/
+		this.len = writer.len;
+		/**
+		* Next state.
+		* @type {State|null}
+		*/
+		this.next = writer.states;
+	}
+	/**
+	* Constructs a new writer instance.
+	* @classdesc Wire format writer using `Uint8Array` if available, otherwise `Array`.
+	* @constructor
+	*/
+	function Writer() {
+		/**
+		* Current length.
+		* @type {number}
+		*/
+		this.len = 0;
+		/**
+		* Operations head.
+		* @type {Object}
+		*/
+		this.head = new Op(noop, 0, 0);
+		/**
+		* Operations tail
+		* @type {Object}
+		*/
+		this.tail = this.head;
+		/**
+		* Linked forked states.
+		* @type {Object|null}
+		*/
+		this.states = null;
+	}
+	var create = function create() {
+		return util.Buffer ? function create_buffer_setup() {
+			return (Writer.create = function create_buffer() {
+				return new BufferWriter();
+			})();
+		} : function create_array() {
+			return new Writer();
+		};
+	};
+	/**
+	* Creates a new writer.
+	* @function
+	* @returns {BufferWriter|Writer} A {@link BufferWriter} when Buffers are supported, otherwise a {@link Writer}
+	*/
+	Writer.create = create();
+	/**
+	* Allocates a buffer of the specified size.
+	* @param {number} size Buffer size
+	* @returns {Uint8Array} Buffer
+	*/
+	Writer.alloc = function alloc(size) {
+		return new util.Array(size);
+	};
+	/* istanbul ignore else */
+	if (util.Array !== Array) Writer.alloc = util.pool(Writer.alloc, util.Array.prototype.subarray);
+	/**
+	* Pushes a new operation to the queue.
+	* @param {function(Uint8Array, number, *)} fn Function to call
+	* @param {number} len Value byte length
+	* @param {number} val Value to write
+	* @returns {Writer} `this`
+	* @private
+	*/
+	Writer.prototype._push = function push(fn, len, val) {
+		this.tail = this.tail.next = new Op(fn, len, val);
+		this.len += len;
+		return this;
+	};
+	function writeByte(val, buf, pos) {
+		buf[pos] = val & 255;
+	}
+	function writeVarint32(val, buf, pos) {
+		while (val > 127) {
+			buf[pos++] = val & 127 | 128;
+			val >>>= 7;
+		}
+		buf[pos] = val;
+	}
+	/**
+	* Constructs a new varint writer operation instance.
+	* @classdesc Scheduled varint writer operation.
+	* @extends Op
+	* @constructor
+	* @param {number} len Value byte length
+	* @param {number} val Value to write
+	* @ignore
+	*/
+	function VarintOp(len, val) {
+		this.len = len;
+		this.next = void 0;
+		this.val = val;
+	}
+	VarintOp.prototype = Object.create(Op.prototype);
+	VarintOp.prototype.fn = writeVarint32;
+	/**
+	* Writes an unsigned 32 bit value as a varint.
+	* @param {number} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.uint32 = function write_uint32(value) {
+		this.len += (this.tail = this.tail.next = new VarintOp((value = value >>> 0) < 128 ? 1 : value < 16384 ? 2 : value < 2097152 ? 3 : value < 268435456 ? 4 : 5, value)).len;
+		return this;
+	};
+	/**
+	* Writes a signed 32 bit value as a varint.
+	* @function
+	* @param {number} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.int32 = function write_int32(value) {
+		return value < 0 ? this._push(writeVarint64, 10, LongBits.fromNumber(value)) : this.uint32(value);
+	};
+	/**
+	* Writes a 32 bit value as a varint, zig-zag encoded.
+	* @param {number} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.sint32 = function write_sint32(value) {
+		return this.uint32((value << 1 ^ value >> 31) >>> 0);
+	};
+	function writeVarint64(val, buf, pos) {
+		while (val.hi) {
+			buf[pos++] = val.lo & 127 | 128;
+			val.lo = (val.lo >>> 7 | val.hi << 25) >>> 0;
+			val.hi >>>= 7;
+		}
+		while (val.lo > 127) {
+			buf[pos++] = val.lo & 127 | 128;
+			val.lo = val.lo >>> 7;
+		}
+		buf[pos++] = val.lo;
+	}
+	/**
+	* Writes an unsigned 64 bit value as a varint.
+	* @param {Long|number|string} value Value to write
+	* @returns {Writer} `this`
+	* @throws {TypeError} If `value` is a string and no long library is present.
+	*/
+	Writer.prototype.uint64 = function write_uint64(value) {
+		var bits = LongBits.from(value);
+		return this._push(writeVarint64, bits.length(), bits);
+	};
+	/**
+	* Writes a signed 64 bit value as a varint.
+	* @function
+	* @param {Long|number|string} value Value to write
+	* @returns {Writer} `this`
+	* @throws {TypeError} If `value` is a string and no long library is present.
+	*/
+	Writer.prototype.int64 = Writer.prototype.uint64;
+	/**
+	* Writes a signed 64 bit value as a varint, zig-zag encoded.
+	* @param {Long|number|string} value Value to write
+	* @returns {Writer} `this`
+	* @throws {TypeError} If `value` is a string and no long library is present.
+	*/
+	Writer.prototype.sint64 = function write_sint64(value) {
+		var bits = LongBits.from(value).zzEncode();
+		return this._push(writeVarint64, bits.length(), bits);
+	};
+	/**
+	* Writes a boolish value as a varint.
+	* @param {boolean} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.bool = function write_bool(value) {
+		return this._push(writeByte, 1, value ? 1 : 0);
+	};
+	function writeFixed32(val, buf, pos) {
+		buf[pos] = val & 255;
+		buf[pos + 1] = val >>> 8 & 255;
+		buf[pos + 2] = val >>> 16 & 255;
+		buf[pos + 3] = val >>> 24;
+	}
+	/**
+	* Writes an unsigned 32 bit value as fixed 32 bits.
+	* @param {number} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.fixed32 = function write_fixed32(value) {
+		return this._push(writeFixed32, 4, value >>> 0);
+	};
+	/**
+	* Writes a signed 32 bit value as fixed 32 bits.
+	* @function
+	* @param {number} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.sfixed32 = Writer.prototype.fixed32;
+	/**
+	* Writes an unsigned 64 bit value as fixed 64 bits.
+	* @param {Long|number|string} value Value to write
+	* @returns {Writer} `this`
+	* @throws {TypeError} If `value` is a string and no long library is present.
+	*/
+	Writer.prototype.fixed64 = function write_fixed64(value) {
+		var bits = LongBits.from(value);
+		return this._push(writeFixed32, 4, bits.lo)._push(writeFixed32, 4, bits.hi);
+	};
+	/**
+	* Writes a signed 64 bit value as fixed 64 bits.
+	* @function
+	* @param {Long|number|string} value Value to write
+	* @returns {Writer} `this`
+	* @throws {TypeError} If `value` is a string and no long library is present.
+	*/
+	Writer.prototype.sfixed64 = Writer.prototype.fixed64;
+	/**
+	* Writes a float (32 bit).
+	* @function
+	* @param {number} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.float = function write_float(value) {
+		return this._push(util.float.writeFloatLE, 4, value);
+	};
+	/**
+	* Writes a double (64 bit float).
+	* @function
+	* @param {number} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.double = function write_double(value) {
+		return this._push(util.float.writeDoubleLE, 8, value);
+	};
+	var writeBytes = util.Array.prototype.set ? function writeBytes_set(val, buf, pos) {
+		buf.set(val, pos);
+	} : function writeBytes_for(val, buf, pos) {
+		for (var i = 0; i < val.length; ++i) buf[pos + i] = val[i];
+	};
+	/**
+	* Writes a sequence of bytes.
+	* @param {Uint8Array|string} value Buffer or base64 encoded string to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.bytes = function write_bytes(value) {
+		var len = value.length >>> 0;
+		if (!len) return this._push(writeByte, 1, 0);
+		if (util.isString(value)) {
+			var buf = Writer.alloc(len = base64.length(value));
+			base64.decode(value, buf, 0);
+			value = buf;
+		}
+		return this.uint32(len)._push(writeBytes, len, value);
+	};
+	/**
+	* Writes a string.
+	* @param {string} value Value to write
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.string = function write_string(value) {
+		var len = utf8.length(value);
+		return len ? this.uint32(len)._push(utf8.write, len, value) : this._push(writeByte, 1, 0);
+	};
+	/**
+	* Forks this writer's state by pushing it to a stack.
+	* Calling {@link Writer#reset|reset} or {@link Writer#ldelim|ldelim} resets the writer to the previous state.
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.fork = function fork() {
+		this.states = new State(this);
+		this.head = this.tail = new Op(noop, 0, 0);
+		this.len = 0;
+		return this;
+	};
+	/**
+	* Resets this instance to the last state.
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.reset = function reset() {
+		if (this.states) {
+			this.head = this.states.head;
+			this.tail = this.states.tail;
+			this.len = this.states.len;
+			this.states = this.states.next;
+		} else {
+			this.head = this.tail = new Op(noop, 0, 0);
+			this.len = 0;
+		}
+		return this;
+	};
+	/**
+	* Resets to the last state and appends the fork state's current write length as a varint followed by its operations.
+	* @returns {Writer} `this`
+	*/
+	Writer.prototype.ldelim = function ldelim() {
+		var head = this.head, tail = this.tail, len = this.len;
+		this.reset().uint32(len);
+		if (len) {
+			this.tail.next = head.next;
+			this.tail = tail;
+			this.len += len;
+		}
+		return this;
+	};
+	/**
+	* Finishes the write operation.
+	* @returns {Uint8Array} Finished buffer
+	*/
+	Writer.prototype.finish = function finish() {
+		var head = this.head.next, buf = this.constructor.alloc(this.len), pos = 0;
+		while (head) {
+			head.fn(head.val, buf, pos);
+			pos += head.len;
+			head = head.next;
+		}
+		return buf;
+	};
+	Writer._configure = function(BufferWriter_) {
+		BufferWriter = BufferWriter_;
+		Writer.create = create();
+		BufferWriter._configure();
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/writer_buffer.js
+var require_writer_buffer$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = BufferWriter;
+	var Writer = require_writer$1();
+	(BufferWriter.prototype = Object.create(Writer.prototype)).constructor = BufferWriter;
+	var util = require_minimal$1();
+	/**
+	* Constructs a new buffer writer instance.
+	* @classdesc Wire format writer using node buffers.
+	* @extends Writer
+	* @constructor
+	*/
+	function BufferWriter() {
+		Writer.call(this);
+	}
+	BufferWriter._configure = function() {
+		/**
+		* Allocates a buffer of the specified size.
+		* @function
+		* @param {number} size Buffer size
+		* @returns {Buffer} Buffer
+		*/
+		BufferWriter.alloc = util._Buffer_allocUnsafe;
+		BufferWriter.writeBytesBuffer = util.Buffer && util.Buffer.prototype instanceof Uint8Array && util.Buffer.prototype.set.name === "set" ? function writeBytesBuffer_set(val, buf, pos) {
+			buf.set(val, pos);
+		} : function writeBytesBuffer_copy(val, buf, pos) {
+			if (val.copy) val.copy(buf, pos, 0, val.length);
+			else for (var i = 0; i < val.length;) buf[pos++] = val[i++];
+		};
+	};
+	/**
+	* @override
+	*/
+	BufferWriter.prototype.bytes = function write_bytes_buffer(value) {
+		if (util.isString(value)) value = util._Buffer_from(value, "base64");
+		var len = value.length >>> 0;
+		this.uint32(len);
+		if (len) this._push(BufferWriter.writeBytesBuffer, len, value);
+		return this;
+	};
+	function writeStringBuffer(val, buf, pos) {
+		if (val.length < 40) util.utf8.write(val, buf, pos);
+		else if (buf.utf8Write) buf.utf8Write(val, pos);
+		else buf.write(val, pos);
+	}
+	/**
+	* @override
+	*/
+	BufferWriter.prototype.string = function write_string_buffer(value) {
+		var len = util.Buffer.byteLength(value);
+		this.uint32(len);
+		if (len) this._push(writeStringBuffer, len, value);
+		return this;
+	};
+	/**
+	* Finishes the write operation.
+	* @name BufferWriter#finish
+	* @function
+	* @returns {Buffer} Finished buffer
+	*/
+	BufferWriter._configure();
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/reader.js
+var require_reader$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Reader;
+	var util = require_minimal$1();
+	var BufferReader;
+	var LongBits = util.LongBits, utf8 = util.utf8;
+	/* istanbul ignore next */
+	function indexOutOfRange(reader, writeLength) {
+		return RangeError("index out of range: " + reader.pos + " + " + (writeLength || 1) + " > " + reader.len);
+	}
+	/**
+	* Constructs a new reader instance using the specified buffer.
+	* @classdesc Wire format reader using `Uint8Array` if available, otherwise `Array`.
+	* @constructor
+	* @param {Uint8Array} buffer Buffer to read from
+	*/
+	function Reader(buffer) {
+		/**
+		* Read buffer.
+		* @type {Uint8Array}
+		*/
+		this.buf = buffer;
+		/**
+		* Read buffer position.
+		* @type {number}
+		*/
+		this.pos = 0;
+		/**
+		* Read buffer length.
+		* @type {number}
+		*/
+		this.len = buffer.length;
+	}
+	var create_array = typeof Uint8Array !== "undefined" ? function create_typed_array(buffer) {
+		if (buffer instanceof Uint8Array || Array.isArray(buffer)) return new Reader(buffer);
+		throw Error("illegal buffer");
+	} : function create_array(buffer) {
+		if (Array.isArray(buffer)) return new Reader(buffer);
+		throw Error("illegal buffer");
+	};
+	var create = function create() {
+		return util.Buffer ? function create_buffer_setup(buffer) {
+			return (Reader.create = function create_buffer(buffer) {
+				return util.Buffer.isBuffer(buffer) ? new BufferReader(buffer) : create_array(buffer);
+			})(buffer);
+		} : create_array;
+	};
+	/**
+	* Creates a new reader using the specified buffer.
+	* @function
+	* @param {Uint8Array|Buffer} buffer Buffer to read from
+	* @returns {Reader|BufferReader} A {@link BufferReader} if `buffer` is a Buffer, otherwise a {@link Reader}
+	* @throws {Error} If `buffer` is not a valid buffer
+	*/
+	Reader.create = create();
+	Reader.prototype._slice = util.Array.prototype.subarray || util.Array.prototype.slice;
+	/**
+	* Reads a varint as an unsigned 32 bit value.
+	* @function
+	* @returns {number} Value read
+	*/
+	Reader.prototype.uint32 = (function read_uint32_setup() {
+		var value = 4294967295;
+		return function read_uint32() {
+			value = (this.buf[this.pos] & 127) >>> 0;
+			if (this.buf[this.pos++] < 128) return value;
+			value = (value | (this.buf[this.pos] & 127) << 7) >>> 0;
+			if (this.buf[this.pos++] < 128) return value;
+			value = (value | (this.buf[this.pos] & 127) << 14) >>> 0;
+			if (this.buf[this.pos++] < 128) return value;
+			value = (value | (this.buf[this.pos] & 127) << 21) >>> 0;
+			if (this.buf[this.pos++] < 128) return value;
+			value = (value | (this.buf[this.pos] & 15) << 28) >>> 0;
+			if (this.buf[this.pos++] < 128) return value;
+			/* istanbul ignore if */
+			if ((this.pos += 5) > this.len) {
+				this.pos = this.len;
+				throw indexOutOfRange(this, 10);
+			}
+			return value;
+		};
+	})();
+	/**
+	* Reads a varint as a signed 32 bit value.
+	* @returns {number} Value read
+	*/
+	Reader.prototype.int32 = function read_int32() {
+		return this.uint32() | 0;
+	};
+	/**
+	* Reads a zig-zag encoded varint as a signed 32 bit value.
+	* @returns {number} Value read
+	*/
+	Reader.prototype.sint32 = function read_sint32() {
+		var value = this.uint32();
+		return value >>> 1 ^ -(value & 1) | 0;
+	};
+	function readLongVarint() {
+		var bits = new LongBits(0, 0);
+		var i = 0;
+		if (this.len - this.pos > 4) {
+			for (; i < 4; ++i) {
+				bits.lo = (bits.lo | (this.buf[this.pos] & 127) << i * 7) >>> 0;
+				if (this.buf[this.pos++] < 128) return bits;
+			}
+			bits.lo = (bits.lo | (this.buf[this.pos] & 127) << 28) >>> 0;
+			bits.hi = (bits.hi | (this.buf[this.pos] & 127) >> 4) >>> 0;
+			if (this.buf[this.pos++] < 128) return bits;
+			i = 0;
+		} else {
+			for (; i < 3; ++i) {
+				/* istanbul ignore if */
+				if (this.pos >= this.len) throw indexOutOfRange(this);
+				bits.lo = (bits.lo | (this.buf[this.pos] & 127) << i * 7) >>> 0;
+				if (this.buf[this.pos++] < 128) return bits;
+			}
+			bits.lo = (bits.lo | (this.buf[this.pos++] & 127) << i * 7) >>> 0;
+			return bits;
+		}
+		if (this.len - this.pos > 4) for (; i < 5; ++i) {
+			bits.hi = (bits.hi | (this.buf[this.pos] & 127) << i * 7 + 3) >>> 0;
+			if (this.buf[this.pos++] < 128) return bits;
+		}
+		else for (; i < 5; ++i) {
+			/* istanbul ignore if */
+			if (this.pos >= this.len) throw indexOutOfRange(this);
+			bits.hi = (bits.hi | (this.buf[this.pos] & 127) << i * 7 + 3) >>> 0;
+			if (this.buf[this.pos++] < 128) return bits;
+		}
+		/* istanbul ignore next */
+		throw Error("invalid varint encoding");
+	}
+	/**
+	* Reads a varint as a signed 64 bit value.
+	* @name Reader#int64
+	* @function
+	* @returns {Long} Value read
+	*/
+	/**
+	* Reads a varint as an unsigned 64 bit value.
+	* @name Reader#uint64
+	* @function
+	* @returns {Long} Value read
+	*/
+	/**
+	* Reads a zig-zag encoded varint as a signed 64 bit value.
+	* @name Reader#sint64
+	* @function
+	* @returns {Long} Value read
+	*/
+	/**
+	* Reads a varint as a boolean.
+	* @returns {boolean} Value read
+	*/
+	Reader.prototype.bool = function read_bool() {
+		return this.uint32() !== 0;
+	};
+	function readFixed32_end(buf, end) {
+		return (buf[end - 4] | buf[end - 3] << 8 | buf[end - 2] << 16 | buf[end - 1] << 24) >>> 0;
+	}
+	/**
+	* Reads fixed 32 bits as an unsigned 32 bit integer.
+	* @returns {number} Value read
+	*/
+	Reader.prototype.fixed32 = function read_fixed32() {
+		/* istanbul ignore if */
+		if (this.pos + 4 > this.len) throw indexOutOfRange(this, 4);
+		return readFixed32_end(this.buf, this.pos += 4);
+	};
+	/**
+	* Reads fixed 32 bits as a signed 32 bit integer.
+	* @returns {number} Value read
+	*/
+	Reader.prototype.sfixed32 = function read_sfixed32() {
+		/* istanbul ignore if */
+		if (this.pos + 4 > this.len) throw indexOutOfRange(this, 4);
+		return readFixed32_end(this.buf, this.pos += 4) | 0;
+	};
+	function readFixed64() {
+		/* istanbul ignore if */
+		if (this.pos + 8 > this.len) throw indexOutOfRange(this, 8);
+		return new LongBits(readFixed32_end(this.buf, this.pos += 4), readFixed32_end(this.buf, this.pos += 4));
+	}
+	/**
+	* Reads fixed 64 bits.
+	* @name Reader#fixed64
+	* @function
+	* @returns {Long} Value read
+	*/
+	/**
+	* Reads zig-zag encoded fixed 64 bits.
+	* @name Reader#sfixed64
+	* @function
+	* @returns {Long} Value read
+	*/
+	/**
+	* Reads a float (32 bit) as a number.
+	* @function
+	* @returns {number} Value read
+	*/
+	Reader.prototype.float = function read_float() {
+		/* istanbul ignore if */
+		if (this.pos + 4 > this.len) throw indexOutOfRange(this, 4);
+		var value = util.float.readFloatLE(this.buf, this.pos);
+		this.pos += 4;
+		return value;
+	};
+	/**
+	* Reads a double (64 bit float) as a number.
+	* @function
+	* @returns {number} Value read
+	*/
+	Reader.prototype.double = function read_double() {
+		/* istanbul ignore if */
+		if (this.pos + 8 > this.len) throw indexOutOfRange(this, 4);
+		var value = util.float.readDoubleLE(this.buf, this.pos);
+		this.pos += 8;
+		return value;
+	};
+	/**
+	* Reads a sequence of bytes preceeded by its length as a varint.
+	* @returns {Uint8Array} Value read
+	*/
+	Reader.prototype.bytes = function read_bytes() {
+		var length = this.uint32(), start = this.pos, end = this.pos + length;
+		/* istanbul ignore if */
+		if (end > this.len) throw indexOutOfRange(this, length);
+		this.pos += length;
+		if (Array.isArray(this.buf)) return this.buf.slice(start, end);
+		if (start === end) {
+			var nativeBuffer = util.Buffer;
+			return nativeBuffer ? nativeBuffer.alloc(0) : new this.buf.constructor(0);
+		}
+		return this._slice.call(this.buf, start, end);
+	};
+	/**
+	* Reads a string preceeded by its byte length as a varint.
+	* @returns {string} Value read
+	*/
+	Reader.prototype.string = function read_string() {
+		var bytes = this.bytes();
+		return utf8.read(bytes, 0, bytes.length);
+	};
+	/**
+	* Skips the specified number of bytes if specified, otherwise skips a varint.
+	* @param {number} [length] Length if known, otherwise a varint is assumed
+	* @returns {Reader} `this`
+	*/
+	Reader.prototype.skip = function skip(length) {
+		if (typeof length === "number") {
+			/* istanbul ignore if */
+			if (this.pos + length > this.len) throw indexOutOfRange(this, length);
+			this.pos += length;
+		} else do
+			/* istanbul ignore if */
+			if (this.pos >= this.len) throw indexOutOfRange(this);
+		while (this.buf[this.pos++] & 128);
+		return this;
+	};
+	/**
+	* Skips the next element of the specified wire type.
+	* @param {number} wireType Wire type received
+	* @returns {Reader} `this`
+	*/
+	Reader.prototype.skipType = function(wireType) {
+		switch (wireType) {
+			case 0:
+				this.skip();
+				break;
+			case 1:
+				this.skip(8);
+				break;
+			case 2:
+				this.skip(this.uint32());
+				break;
+			case 3:
+				while ((wireType = this.uint32() & 7) !== 4) this.skipType(wireType);
+				break;
+			case 5:
+				this.skip(4);
+				break;
+			/* istanbul ignore next */
+			default: throw Error("invalid wire type " + wireType + " at offset " + this.pos);
+		}
+		return this;
+	};
+	Reader._configure = function(BufferReader_) {
+		BufferReader = BufferReader_;
+		Reader.create = create();
+		BufferReader._configure();
+		var fn = util.Long ? "toLong" : 		/* istanbul ignore next */ "toNumber";
+		util.merge(Reader.prototype, {
+			int64: function read_int64() {
+				return readLongVarint.call(this)[fn](false);
+			},
+			uint64: function read_uint64() {
+				return readLongVarint.call(this)[fn](true);
+			},
+			sint64: function read_sint64() {
+				return readLongVarint.call(this).zzDecode()[fn](false);
+			},
+			fixed64: function read_fixed64() {
+				return readFixed64.call(this)[fn](true);
+			},
+			sfixed64: function read_sfixed64() {
+				return readFixed64.call(this)[fn](false);
+			}
+		});
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/reader_buffer.js
+var require_reader_buffer$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = BufferReader;
+	var Reader = require_reader$1();
+	(BufferReader.prototype = Object.create(Reader.prototype)).constructor = BufferReader;
+	var util = require_minimal$1();
+	/**
+	* Constructs a new buffer reader instance.
+	* @classdesc Wire format reader using node buffers.
+	* @extends Reader
+	* @constructor
+	* @param {Buffer} buffer Buffer to read from
+	*/
+	function BufferReader(buffer) {
+		Reader.call(this, buffer);
+		/**
+		* Read buffer.
+		* @name BufferReader#buf
+		* @type {Buffer}
+		*/
+	}
+	BufferReader._configure = function() {
+		/* istanbul ignore else */
+		if (util.Buffer) BufferReader.prototype._slice = util.Buffer.prototype.slice;
+	};
+	/**
+	* @override
+	*/
+	BufferReader.prototype.string = function read_string_buffer() {
+		var len = this.uint32();
+		return this.buf.utf8Slice ? this.buf.utf8Slice(this.pos, this.pos = Math.min(this.pos + len, this.len)) : this.buf.toString("utf-8", this.pos, this.pos = Math.min(this.pos + len, this.len));
+	};
+	/**
+	* Reads a sequence of bytes preceeded by its length as a varint.
+	* @name BufferReader#bytes
+	* @function
+	* @returns {Buffer} Value read
+	*/
+	BufferReader._configure();
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/rpc/service.js
+var require_service$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Service;
+	var util = require_minimal$1();
+	(Service.prototype = Object.create(util.EventEmitter.prototype)).constructor = Service;
+	/**
+	* A service method callback as used by {@link rpc.ServiceMethod|ServiceMethod}.
+	*
+	* Differs from {@link RPCImplCallback} in that it is an actual callback of a service method which may not return `response = null`.
+	* @typedef rpc.ServiceMethodCallback
+	* @template TRes extends Message<TRes>
+	* @type {function}
+	* @param {Error|null} error Error, if any
+	* @param {TRes} [response] Response message
+	* @returns {undefined}
+	*/
+	/**
+	* A service method part of a {@link rpc.Service} as created by {@link Service.create}.
+	* @typedef rpc.ServiceMethod
+	* @template TReq extends Message<TReq>
+	* @template TRes extends Message<TRes>
+	* @type {function}
+	* @param {TReq|Properties<TReq>} request Request message or plain object
+	* @param {rpc.ServiceMethodCallback<TRes>} [callback] Node-style callback called with the error, if any, and the response message
+	* @returns {Promise<Message<TRes>>} Promise if `callback` has been omitted, otherwise `undefined`
+	*/
+	/**
+	* Constructs a new RPC service instance.
+	* @classdesc An RPC service as returned by {@link Service#create}.
+	* @exports rpc.Service
+	* @extends util.EventEmitter
+	* @constructor
+	* @param {RPCImpl} rpcImpl RPC implementation
+	* @param {boolean} [requestDelimited=false] Whether requests are length-delimited
+	* @param {boolean} [responseDelimited=false] Whether responses are length-delimited
+	*/
+	function Service(rpcImpl, requestDelimited, responseDelimited) {
+		if (typeof rpcImpl !== "function") throw TypeError("rpcImpl must be a function");
+		util.EventEmitter.call(this);
+		/**
+		* RPC implementation. Becomes `null` once the service is ended.
+		* @type {RPCImpl|null}
+		*/
+		this.rpcImpl = rpcImpl;
+		/**
+		* Whether requests are length-delimited.
+		* @type {boolean}
+		*/
+		this.requestDelimited = Boolean(requestDelimited);
+		/**
+		* Whether responses are length-delimited.
+		* @type {boolean}
+		*/
+		this.responseDelimited = Boolean(responseDelimited);
+	}
+	/**
+	* Calls a service method through {@link rpc.Service#rpcImpl|rpcImpl}.
+	* @param {Method|rpc.ServiceMethod<TReq,TRes>} method Reflected or static method
+	* @param {Constructor<TReq>} requestCtor Request constructor
+	* @param {Constructor<TRes>} responseCtor Response constructor
+	* @param {TReq|Properties<TReq>} request Request message or plain object
+	* @param {rpc.ServiceMethodCallback<TRes>} callback Service callback
+	* @returns {undefined}
+	* @template TReq extends Message<TReq>
+	* @template TRes extends Message<TRes>
+	*/
+	Service.prototype.rpcCall = function rpcCall(method, requestCtor, responseCtor, request, callback) {
+		if (!request) throw TypeError("request must be specified");
+		var self = this;
+		if (!callback) return util.asPromise(rpcCall, self, method, requestCtor, responseCtor, request);
+		if (!self.rpcImpl) {
+			setTimeout(function() {
+				callback(Error("already ended"));
+			}, 0);
+			return;
+		}
+		try {
+			return self.rpcImpl(method, requestCtor[self.requestDelimited ? "encodeDelimited" : "encode"](request).finish(), function rpcCallback(err, response) {
+				if (err) {
+					self.emit("error", err, method);
+					return callback(err);
+				}
+				if (response === null) {
+					self.end(true);
+					return;
+				}
+				if (!(response instanceof responseCtor)) try {
+					response = responseCtor[self.responseDelimited ? "decodeDelimited" : "decode"](response);
+				} catch (err) {
+					self.emit("error", err, method);
+					return callback(err);
+				}
+				self.emit("data", response, method);
+				return callback(null, response);
+			});
+		} catch (err) {
+			self.emit("error", err, method);
+			setTimeout(function() {
+				callback(err);
+			}, 0);
+			return;
+		}
+	};
+	/**
+	* Ends this service and emits the `end` event.
+	* @param {boolean} [endedByRPC=false] Whether the service has been ended by the RPC implementation.
+	* @returns {rpc.Service} `this`
+	*/
+	Service.prototype.end = function end(endedByRPC) {
+		if (this.rpcImpl) {
+			if (!endedByRPC) this.rpcImpl(null, null, null);
+			this.rpcImpl = null;
+			this.emit("end").off();
+		}
+		return this;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/rpc.js
+var require_rpc$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
+	/**
+	* Streaming RPC helpers.
+	* @namespace
+	*/
+	var rpc = exports;
+	/**
+	* RPC implementation passed to {@link Service#create} performing a service request on network level, i.e. by utilizing http requests or websockets.
+	* @typedef RPCImpl
+	* @type {function}
+	* @param {Method|rpc.ServiceMethod<Message<{}>,Message<{}>>} method Reflected or static method being called
+	* @param {Uint8Array} requestData Request data
+	* @param {RPCImplCallback} callback Callback function
+	* @returns {undefined}
+	* @example
+	* function rpcImpl(method, requestData, callback) {
+	*     if (protobuf.util.lcFirst(method.name) !== "myMethod") // compatible with static code
+	*         throw Error("no such method");
+	*     asynchronouslyObtainAResponse(requestData, function(err, responseData) {
+	*         callback(err, responseData);
+	*     });
+	* }
+	*/
+	/**
+	* Node-style callback as used by {@link RPCImpl}.
+	* @typedef RPCImplCallback
+	* @type {function}
+	* @param {Error|null} error Error, if any, otherwise `null`
+	* @param {Uint8Array|null} [response] Response data or `null` to signal end of stream, if there hasn't been an error
+	* @returns {undefined}
+	*/
+	rpc.Service = require_service$3();
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/roots.js
+var require_roots$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = {};
+}));
+/**
+* Named roots.
+* This is where pbjs stores generated structures (the option `-r, --root` specifies a name).
+* Can also be used manually to make roots available across modules.
+* @name roots
+* @type {Object.<string,Root>}
+* @example
+* // pbjs -r myroot -o compiled.js ...
+*
+* // in another module:
+* require("./compiled.js");
+*
+* // in any subsequent module:
+* var root = protobuf.roots["myroot"];
+*/
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/index-minimal.js
+var require_index_minimal$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
+	var protobuf = exports;
+	/**
+	* Build type, one of `"full"`, `"light"` or `"minimal"`.
+	* @name build
+	* @type {string}
+	* @const
+	*/
+	protobuf.build = "minimal";
+	protobuf.Writer = require_writer$1();
+	protobuf.BufferWriter = require_writer_buffer$1();
+	protobuf.Reader = require_reader$1();
+	protobuf.BufferReader = require_reader_buffer$1();
+	protobuf.util = require_minimal$1();
+	protobuf.rpc = require_rpc$1();
+	protobuf.roots = require_roots$1();
+	protobuf.configure = configure;
+	/* istanbul ignore next */
+	/**
+	* Reconfigures the library according to the environment.
+	* @returns {undefined}
+	*/
+	function configure() {
+		protobuf.util._configure();
+		protobuf.Writer._configure(protobuf.BufferWriter);
+		protobuf.Reader._configure(protobuf.BufferReader);
+	}
+	configure();
+}));
+//#endregion
+//#region ../../node_modules/@protobufjs/codegen/index.js
+var require_codegen = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = codegen;
+	var reservedRe = /^(?:do|if|in|for|let|new|try|var|case|else|enum|eval|false|null|this|true|void|with|break|catch|class|const|super|throw|while|yield|delete|export|import|public|return|static|switch|typeof|default|extends|finally|package|private|continue|debugger|function|arguments|interface|protected|implements|instanceof)$/;
+	/**
+	* Begins generating a function.
+	* @memberof util
+	* @param {string[]} functionParams Function parameter names
+	* @param {string} [functionName] Function name if not anonymous
+	* @returns {Codegen} Appender that appends code to the function's body
+	*/
+	function codegen(functionParams, functionName) {
+		/* istanbul ignore if */
+		if (typeof functionParams === "string") {
+			functionName = functionParams;
+			functionParams = void 0;
+		}
+		var body = [];
+		/**
+		* Appends code to the function's body or finishes generation.
+		* @typedef Codegen
+		* @type {function}
+		* @param {string|Object.<string,*>} [formatStringOrScope] Format string or, to finish the function, an object of additional scope variables, if any
+		* @param {...*} [formatParams] Format parameters
+		* @returns {Codegen|Function} Itself or the generated function if finished
+		* @throws {Error} If format parameter counts do not match
+		*/
+		function Codegen(formatStringOrScope) {
+			if (typeof formatStringOrScope !== "string") {
+				var source = toString();
+				if (codegen.verbose) console.log("codegen: " + source);
+				source = "return " + source;
+				if (formatStringOrScope) {
+					var scopeKeys = Object.keys(formatStringOrScope), scopeParams = new Array(scopeKeys.length + 1), scopeValues = new Array(scopeKeys.length), scopeOffset = 0;
+					while (scopeOffset < scopeKeys.length) {
+						scopeParams[scopeOffset] = scopeKeys[scopeOffset];
+						scopeValues[scopeOffset] = formatStringOrScope[scopeKeys[scopeOffset++]];
+					}
+					scopeParams[scopeOffset] = source;
+					return Function.apply(null, scopeParams).apply(null, scopeValues);
+				}
+				return Function(source)();
+			}
+			var formatParams = new Array(arguments.length - 1), formatOffset = 0;
+			while (formatOffset < formatParams.length) formatParams[formatOffset] = arguments[++formatOffset];
+			formatOffset = 0;
+			formatStringOrScope = formatStringOrScope.replace(/%([%dfijs])/g, function replace($0, $1) {
+				var value = formatParams[formatOffset++];
+				switch ($1) {
+					case "d":
+					case "f": return String(Number(value));
+					case "i": return String(Math.floor(value));
+					case "j": return JSON.stringify(value);
+					case "s": return String(value);
+				}
+				return "%";
+			});
+			if (formatOffset !== formatParams.length) throw Error("parameter count mismatch");
+			body.push(formatStringOrScope);
+			return Codegen;
+		}
+		function toString(functionNameOverride) {
+			return "function " + safeFunctionName(functionNameOverride || functionName) + "(" + (functionParams && functionParams.join(",") || "") + "){\n  " + body.join("\n  ") + "\n}";
+		}
+		Codegen.toString = toString;
+		return Codegen;
+	}
+	/**
+	* Begins generating a function.
+	* @memberof util
+	* @function codegen
+	* @param {string} [functionName] Function name if not anonymous
+	* @returns {Codegen} Appender that appends code to the function's body
+	* @variation 2
+	*/
+	/**
+	* When set to `true`, codegen will log generated code to console. Useful for debugging.
+	* @name util.codegen.verbose
+	* @type {boolean}
+	*/
+	codegen.verbose = false;
+	function safeFunctionName(name) {
+		if (!name) return "";
+		name = String(name).replace(/[^\w$]/g, "");
+		if (!name) return "";
+		if (/^\d/.test(name)) name = "_" + name;
+		return reservedRe.test(name) ? name + "_" : name;
+	}
+}));
+//#endregion
+//#region ../../node_modules/@protobufjs/fetch/index.js
+var require_fetch = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = fetch;
+	var asPromise = require_aspromise();
+	var fs = require_inquire()("fs");
+	/**
+	* Node-style callback as used by {@link util.fetch}.
+	* @typedef FetchCallback
+	* @type {function}
+	* @param {?Error} error Error, if any, otherwise `null`
+	* @param {string} [contents] File contents, if there hasn't been an error
+	* @returns {undefined}
+	*/
+	/**
+	* Options as used by {@link util.fetch}.
+	* @typedef FetchOptions
+	* @type {Object}
+	* @property {boolean} [binary=false] Whether expecting a binary response
+	* @property {boolean} [xhr=false] If `true`, forces the use of XMLHttpRequest
+	*/
+	/**
+	* Fetches the contents of a file.
+	* @memberof util
+	* @param {string} filename File path or url
+	* @param {FetchOptions} options Fetch options
+	* @param {FetchCallback} callback Callback function
+	* @returns {undefined}
+	*/
+	function fetch(filename, options, callback) {
+		if (typeof options === "function") {
+			callback = options;
+			options = {};
+		} else if (!options) options = {};
+		if (!callback) return asPromise(fetch, this, filename, options);
+		if (!options.xhr && fs && fs.readFile) return fs.readFile(filename, function fetchReadFileCallback(err, contents) {
+			return err && typeof XMLHttpRequest !== "undefined" ? fetch.xhr(filename, options, callback) : err ? callback(err) : callback(null, options.binary ? contents : contents.toString("utf8"));
+		});
+		return fetch.xhr(filename, options, callback);
+	}
+	/**
+	* Fetches the contents of a file.
+	* @name util.fetch
+	* @function
+	* @param {string} path File path or url
+	* @param {FetchCallback} callback Callback function
+	* @returns {undefined}
+	* @variation 2
+	*/
+	/**
+	* Fetches the contents of a file.
+	* @name util.fetch
+	* @function
+	* @param {string} path File path or url
+	* @param {FetchOptions} [options] Fetch options
+	* @returns {Promise<string|Uint8Array>} Promise
+	* @variation 3
+	*/
+	fetch.xhr = function fetch_xhr(filename, options, callback) {
+		var xhr = new XMLHttpRequest();
+		xhr.onreadystatechange = function fetchOnReadyStateChange() {
+			if (xhr.readyState !== 4) return void 0;
+			if (xhr.status !== 0 && xhr.status !== 200) return callback(Error("status " + xhr.status));
+			if (options.binary) {
+				var buffer = xhr.response;
+				if (!buffer) {
+					buffer = [];
+					for (var i = 0; i < xhr.responseText.length; ++i) buffer.push(xhr.responseText.charCodeAt(i) & 255);
+				}
+				return callback(null, typeof Uint8Array !== "undefined" ? new Uint8Array(buffer) : buffer);
+			}
+			return callback(null, xhr.responseText);
+		};
+		if (options.binary) {
+			if ("overrideMimeType" in xhr) xhr.overrideMimeType("text/plain; charset=x-user-defined");
+			xhr.responseType = "arraybuffer";
+		}
+		xhr.open("GET", filename);
+		xhr.send();
+	};
+}));
+//#endregion
+//#region ../../node_modules/@protobufjs/path/index.js
+var require_path = /* @__PURE__ */ __commonJSMin(((exports) => {
+	/**
+	* A minimal path module to resolve Unix, Windows and URL paths alike.
+	* @memberof util
+	* @namespace
+	*/
+	var path = exports;
+	var isAbsolute = path.isAbsolute = function isAbsolute(path) {
+		return /^(?:\/|\w+:)/.test(path);
+	};
+	var normalize = path.normalize = function normalize(path) {
+		path = path.replace(/\\/g, "/").replace(/\/{2,}/g, "/");
+		var parts = path.split("/"), absolute = isAbsolute(path), prefix = "";
+		if (absolute) prefix = parts.shift() + "/";
+		for (var i = 0; i < parts.length;) if (parts[i] === "..") if (i > 0 && parts[i - 1] !== "..") parts.splice(--i, 2);
+		else if (absolute) parts.splice(i, 1);
+		else ++i;
+		else if (parts[i] === ".") parts.splice(i, 1);
+		else ++i;
+		return prefix + parts.join("/");
+	};
+	/**
+	* Resolves the specified include path against the specified origin path.
+	* @param {string} originPath Path to the origin file
+	* @param {string} includePath Include path relative to origin path
+	* @param {boolean} [alreadyNormalized=false] `true` if both paths are already known to be normalized
+	* @returns {string} Path to the include file
+	*/
+	path.resolve = function resolve(originPath, includePath, alreadyNormalized) {
+		if (!alreadyNormalized) includePath = normalize(includePath);
+		if (isAbsolute(includePath)) return includePath;
+		if (!alreadyNormalized) originPath = normalize(originPath);
+		return (originPath = originPath.replace(/(?:\/|^)[^/]+$/, "")).length ? normalize(originPath + "/" + includePath) : includePath;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/namespace.js
+var require_namespace$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Namespace;
+	var ReflectionObject = require_object$1();
+	((Namespace.prototype = Object.create(ReflectionObject.prototype)).constructor = Namespace).className = "Namespace";
+	var Field = require_field$1(), util = require_util$1(), OneOf = require_oneof$1();
+	var Type, Service, Enum;
+	/**
+	* Constructs a new namespace instance.
+	* @name Namespace
+	* @classdesc Reflected namespace.
+	* @extends NamespaceBase
+	* @constructor
+	* @param {string} name Namespace name
+	* @param {Object.<string,*>} [options] Declared options
+	*/
+	/**
+	* Constructs a namespace from JSON.
+	* @memberof Namespace
+	* @function
+	* @param {string} name Namespace name
+	* @param {Object.<string,*>} json JSON object
+	* @returns {Namespace} Created namespace
+	* @throws {TypeError} If arguments are invalid
+	*/
+	Namespace.fromJSON = function fromJSON(name, json) {
+		return new Namespace(name, json.options).addJSON(json.nested);
+	};
+	/**
+	* Converts an array of reflection objects to JSON.
+	* @memberof Namespace
+	* @param {ReflectionObject[]} array Object array
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {Object.<string,*>|undefined} JSON object or `undefined` when array is empty
+	*/
+	function arrayToJSON(array, toJSONOptions) {
+		if (!(array && array.length)) return void 0;
+		var obj = {};
+		for (var i = 0; i < array.length; ++i) obj[array[i].name] = array[i].toJSON(toJSONOptions);
+		return obj;
+	}
+	Namespace.arrayToJSON = arrayToJSON;
+	/**
+	* Tests if the specified id is reserved.
+	* @param {Array.<number[]|string>|undefined} reserved Array of reserved ranges and names
+	* @param {number} id Id to test
+	* @returns {boolean} `true` if reserved, otherwise `false`
+	*/
+	Namespace.isReservedId = function isReservedId(reserved, id) {
+		if (reserved) {
+			for (var i = 0; i < reserved.length; ++i) if (typeof reserved[i] !== "string" && reserved[i][0] <= id && reserved[i][1] > id) return true;
+		}
+		return false;
+	};
+	/**
+	* Tests if the specified name is reserved.
+	* @param {Array.<number[]|string>|undefined} reserved Array of reserved ranges and names
+	* @param {string} name Name to test
+	* @returns {boolean} `true` if reserved, otherwise `false`
+	*/
+	Namespace.isReservedName = function isReservedName(reserved, name) {
+		if (reserved) {
+			for (var i = 0; i < reserved.length; ++i) if (reserved[i] === name) return true;
+		}
+		return false;
+	};
+	/**
+	* Not an actual constructor. Use {@link Namespace} instead.
+	* @classdesc Base class of all reflection objects containing nested objects. This is not an actual class but here for the sake of having consistent type definitions.
+	* @exports NamespaceBase
+	* @extends ReflectionObject
+	* @abstract
+	* @constructor
+	* @param {string} name Namespace name
+	* @param {Object.<string,*>} [options] Declared options
+	* @see {@link Namespace}
+	*/
+	function Namespace(name, options) {
+		ReflectionObject.call(this, name, options);
+		/**
+		* Nested objects by name.
+		* @type {Object.<string,ReflectionObject>|undefined}
+		*/
+		this.nested = void 0;
+		/**
+		* Cached nested objects as an array.
+		* @type {ReflectionObject[]|null}
+		* @private
+		*/
+		this._nestedArray = null;
+		/**
+		* Cache lookup calls for any objects contains anywhere under this namespace.
+		* This drastically speeds up resolve for large cross-linked protos where the same
+		* types are looked up repeatedly.
+		* @type {Object.<string,ReflectionObject|null>}
+		* @private
+		*/
+		this._lookupCache = {};
+		/**
+		* Whether or not objects contained in this namespace need feature resolution.
+		* @type {boolean}
+		* @protected
+		*/
+		this._needsRecursiveFeatureResolution = true;
+		/**
+		* Whether or not objects contained in this namespace need a resolve.
+		* @type {boolean}
+		* @protected
+		*/
+		this._needsRecursiveResolve = true;
+	}
+	function clearCache(namespace) {
+		namespace._nestedArray = null;
+		namespace._lookupCache = {};
+		var parent = namespace;
+		while (parent = parent.parent) parent._lookupCache = {};
+		return namespace;
+	}
+	/**
+	* Nested objects of this namespace as an array for iteration.
+	* @name NamespaceBase#nestedArray
+	* @type {ReflectionObject[]}
+	* @readonly
+	*/
+	Object.defineProperty(Namespace.prototype, "nestedArray", { get: function() {
+		return this._nestedArray || (this._nestedArray = util.toArray(this.nested));
+	} });
+	/**
+	* Namespace descriptor.
+	* @interface INamespace
+	* @property {Object.<string,*>} [options] Namespace options
+	* @property {Object.<string,AnyNestedObject>} [nested] Nested object descriptors
+	*/
+	/**
+	* Any extension field descriptor.
+	* @typedef AnyExtensionField
+	* @type {IExtensionField|IExtensionMapField}
+	*/
+	/**
+	* Any nested object descriptor.
+	* @typedef AnyNestedObject
+	* @type {IEnum|IType|IService|AnyExtensionField|INamespace|IOneOf}
+	*/
+	/**
+	* Converts this namespace to a namespace descriptor.
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {INamespace} Namespace descriptor
+	*/
+	Namespace.prototype.toJSON = function toJSON(toJSONOptions) {
+		return util.toObject([
+			"options",
+			this.options,
+			"nested",
+			arrayToJSON(this.nestedArray, toJSONOptions)
+		]);
+	};
+	/**
+	* Adds nested objects to this namespace from nested object descriptors.
+	* @param {Object.<string,AnyNestedObject>} nestedJson Any nested object descriptors
+	* @returns {Namespace} `this`
+	*/
+	Namespace.prototype.addJSON = function addJSON(nestedJson) {
+		var ns = this;
+		/* istanbul ignore else */
+		if (nestedJson) for (var names = Object.keys(nestedJson), i = 0, nested; i < names.length; ++i) {
+			nested = nestedJson[names[i]];
+			ns.add((nested.fields !== void 0 ? Type.fromJSON : nested.values !== void 0 ? Enum.fromJSON : nested.methods !== void 0 ? Service.fromJSON : nested.id !== void 0 ? Field.fromJSON : Namespace.fromJSON)(names[i], nested));
+		}
+		return this;
+	};
+	/**
+	* Gets the nested object of the specified name.
+	* @param {string} name Nested object name
+	* @returns {ReflectionObject|null} The reflection object or `null` if it doesn't exist
+	*/
+	Namespace.prototype.get = function get(name) {
+		return this.nested && this.nested[name] || null;
+	};
+	/**
+	* Gets the values of the nested {@link Enum|enum} of the specified name.
+	* This methods differs from {@link Namespace#get|get} in that it returns an enum's values directly and throws instead of returning `null`.
+	* @param {string} name Nested enum name
+	* @returns {Object.<string,number>} Enum values
+	* @throws {Error} If there is no such enum
+	*/
+	Namespace.prototype.getEnum = function getEnum(name) {
+		if (this.nested && this.nested[name] instanceof Enum) return this.nested[name].values;
+		throw Error("no such enum: " + name);
+	};
+	/**
+	* Adds a nested object to this namespace.
+	* @param {ReflectionObject} object Nested object to add
+	* @returns {Namespace} `this`
+	* @throws {TypeError} If arguments are invalid
+	* @throws {Error} If there is already a nested object with this name
+	*/
+	Namespace.prototype.add = function add(object) {
+		if (!(object instanceof Field && object.extend !== void 0 || object instanceof Type || object instanceof OneOf || object instanceof Enum || object instanceof Service || object instanceof Namespace)) throw TypeError("object must be a valid nested object");
+		if (!this.nested) this.nested = {};
+		else {
+			var prev = this.get(object.name);
+			if (prev) if (prev instanceof Namespace && object instanceof Namespace && !(prev instanceof Type || prev instanceof Service)) {
+				var nested = prev.nestedArray;
+				for (var i = 0; i < nested.length; ++i) object.add(nested[i]);
+				this.remove(prev);
+				if (!this.nested) this.nested = {};
+				object.setOptions(prev.options, true);
+			} else throw Error("duplicate name '" + object.name + "' in " + this);
+		}
+		this.nested[object.name] = object;
+		if (!(this instanceof Type || this instanceof Service || this instanceof Enum || this instanceof Field)) {
+			if (!object._edition) object._edition = object._defaultEdition;
+		}
+		this._needsRecursiveFeatureResolution = true;
+		this._needsRecursiveResolve = true;
+		var parent = this;
+		while (parent = parent.parent) {
+			parent._needsRecursiveFeatureResolution = true;
+			parent._needsRecursiveResolve = true;
+		}
+		object.onAdd(this);
+		return clearCache(this);
+	};
+	/**
+	* Removes a nested object from this namespace.
+	* @param {ReflectionObject} object Nested object to remove
+	* @returns {Namespace} `this`
+	* @throws {TypeError} If arguments are invalid
+	* @throws {Error} If `object` is not a member of this namespace
+	*/
+	Namespace.prototype.remove = function remove(object) {
+		if (!(object instanceof ReflectionObject)) throw TypeError("object must be a ReflectionObject");
+		if (object.parent !== this) throw Error(object + " is not a member of " + this);
+		delete this.nested[object.name];
+		if (!Object.keys(this.nested).length) this.nested = void 0;
+		object.onRemove(this);
+		return clearCache(this);
+	};
+	/**
+	* Defines additial namespaces within this one if not yet existing.
+	* @param {string|string[]} path Path to create
+	* @param {*} [json] Nested types to create from JSON
+	* @returns {Namespace} Pointer to the last namespace created or `this` if path is empty
+	*/
+	Namespace.prototype.define = function define(path, json) {
+		if (util.isString(path)) path = path.split(".");
+		else if (!Array.isArray(path)) throw TypeError("illegal path");
+		if (path && path.length && path[0] === "") throw Error("path must be relative");
+		var ptr = this;
+		while (path.length > 0) {
+			var part = path.shift();
+			if (ptr.nested && ptr.nested[part]) {
+				ptr = ptr.nested[part];
+				if (!(ptr instanceof Namespace)) throw Error("path conflicts with non-namespace objects");
+			} else ptr.add(ptr = new Namespace(part));
+		}
+		if (json) ptr.addJSON(json);
+		return ptr;
+	};
+	/**
+	* Resolves this namespace's and all its nested objects' type references. Useful to validate a reflection tree, but comes at a cost.
+	* @returns {Namespace} `this`
+	*/
+	Namespace.prototype.resolveAll = function resolveAll() {
+		if (!this._needsRecursiveResolve) return this;
+		this._resolveFeaturesRecursive(this._edition);
+		var nested = this.nestedArray, i = 0;
+		this.resolve();
+		while (i < nested.length) if (nested[i] instanceof Namespace) nested[i++].resolveAll();
+		else nested[i++].resolve();
+		this._needsRecursiveResolve = false;
+		return this;
+	};
+	/**
+	* @override
+	*/
+	Namespace.prototype._resolveFeaturesRecursive = function _resolveFeaturesRecursive(edition) {
+		if (!this._needsRecursiveFeatureResolution) return this;
+		this._needsRecursiveFeatureResolution = false;
+		edition = this._edition || edition;
+		ReflectionObject.prototype._resolveFeaturesRecursive.call(this, edition);
+		this.nestedArray.forEach((nested) => {
+			nested._resolveFeaturesRecursive(edition);
+		});
+		return this;
+	};
+	/**
+	* Recursively looks up the reflection object matching the specified path in the scope of this namespace.
+	* @param {string|string[]} path Path to look up
+	* @param {*|Array.<*>} filterTypes Filter types, any combination of the constructors of `protobuf.Type`, `protobuf.Enum`, `protobuf.Service` etc.
+	* @param {boolean} [parentAlreadyChecked=false] If known, whether the parent has already been checked
+	* @returns {ReflectionObject|null} Looked up object or `null` if none could be found
+	*/
+	Namespace.prototype.lookup = function lookup(path, filterTypes, parentAlreadyChecked) {
+		/* istanbul ignore next */
+		if (typeof filterTypes === "boolean") {
+			parentAlreadyChecked = filterTypes;
+			filterTypes = void 0;
+		} else if (filterTypes && !Array.isArray(filterTypes)) filterTypes = [filterTypes];
+		if (util.isString(path) && path.length) {
+			if (path === ".") return this.root;
+			path = path.split(".");
+		} else if (!path.length) return this;
+		var flatPath = path.join(".");
+		if (path[0] === "") return this.root.lookup(path.slice(1), filterTypes);
+		var found = this.root._fullyQualifiedObjects && this.root._fullyQualifiedObjects["." + flatPath];
+		if (found && (!filterTypes || filterTypes.indexOf(found.constructor) > -1)) return found;
+		found = this._lookupImpl(path, flatPath);
+		if (found && (!filterTypes || filterTypes.indexOf(found.constructor) > -1)) return found;
+		if (parentAlreadyChecked) return null;
+		var current = this;
+		while (current.parent) {
+			found = current.parent._lookupImpl(path, flatPath);
+			if (found && (!filterTypes || filterTypes.indexOf(found.constructor) > -1)) return found;
+			current = current.parent;
+		}
+		return null;
+	};
+	/**
+	* Internal helper for lookup that handles searching just at this namespace and below along with caching.
+	* @param {string[]} path Path to look up
+	* @param {string} flatPath Flattened version of the path to use as a cache key
+	* @returns {ReflectionObject|null} Looked up object or `null` if none could be found
+	* @private
+	*/
+	Namespace.prototype._lookupImpl = function lookup(path, flatPath) {
+		if (Object.prototype.hasOwnProperty.call(this._lookupCache, flatPath)) return this._lookupCache[flatPath];
+		var found = this.get(path[0]);
+		var exact = null;
+		if (found) {
+			if (path.length === 1) exact = found;
+			else if (found instanceof Namespace) {
+				path = path.slice(1);
+				exact = found._lookupImpl(path, path.join("."));
+			}
+		} else for (var i = 0; i < this.nestedArray.length; ++i) if (this._nestedArray[i] instanceof Namespace && (found = this._nestedArray[i]._lookupImpl(path, flatPath))) exact = found;
+		this._lookupCache[flatPath] = exact;
+		return exact;
+	};
+	/**
+	* Looks up the reflection object at the specified path, relative to this namespace.
+	* @name NamespaceBase#lookup
+	* @function
+	* @param {string|string[]} path Path to look up
+	* @param {boolean} [parentAlreadyChecked=false] Whether the parent has already been checked
+	* @returns {ReflectionObject|null} Looked up object or `null` if none could be found
+	* @variation 2
+	*/
+	/**
+	* Looks up the {@link Type|type} at the specified path, relative to this namespace.
+	* Besides its signature, this methods differs from {@link Namespace#lookup|lookup} in that it throws instead of returning `null`.
+	* @param {string|string[]} path Path to look up
+	* @returns {Type} Looked up type
+	* @throws {Error} If `path` does not point to a type
+	*/
+	Namespace.prototype.lookupType = function lookupType(path) {
+		var found = this.lookup(path, [Type]);
+		if (!found) throw Error("no such type: " + path);
+		return found;
+	};
+	/**
+	* Looks up the values of the {@link Enum|enum} at the specified path, relative to this namespace.
+	* Besides its signature, this methods differs from {@link Namespace#lookup|lookup} in that it throws instead of returning `null`.
+	* @param {string|string[]} path Path to look up
+	* @returns {Enum} Looked up enum
+	* @throws {Error} If `path` does not point to an enum
+	*/
+	Namespace.prototype.lookupEnum = function lookupEnum(path) {
+		var found = this.lookup(path, [Enum]);
+		if (!found) throw Error("no such Enum '" + path + "' in " + this);
+		return found;
+	};
+	/**
+	* Looks up the {@link Type|type} or {@link Enum|enum} at the specified path, relative to this namespace.
+	* Besides its signature, this methods differs from {@link Namespace#lookup|lookup} in that it throws instead of returning `null`.
+	* @param {string|string[]} path Path to look up
+	* @returns {Type} Looked up type or enum
+	* @throws {Error} If `path` does not point to a type or enum
+	*/
+	Namespace.prototype.lookupTypeOrEnum = function lookupTypeOrEnum(path) {
+		var found = this.lookup(path, [Type, Enum]);
+		if (!found) throw Error("no such Type or Enum '" + path + "' in " + this);
+		return found;
+	};
+	/**
+	* Looks up the {@link Service|service} at the specified path, relative to this namespace.
+	* Besides its signature, this methods differs from {@link Namespace#lookup|lookup} in that it throws instead of returning `null`.
+	* @param {string|string[]} path Path to look up
+	* @returns {Service} Looked up service
+	* @throws {Error} If `path` does not point to a service
+	*/
+	Namespace.prototype.lookupService = function lookupService(path) {
+		var found = this.lookup(path, [Service]);
+		if (!found) throw Error("no such Service '" + path + "' in " + this);
+		return found;
+	};
+	Namespace._configure = function(Type_, Service_, Enum_) {
+		Type = Type_;
+		Service = Service_;
+		Enum = Enum_;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/mapfield.js
+var require_mapfield$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = MapField;
+	var Field = require_field$1();
+	((MapField.prototype = Object.create(Field.prototype)).constructor = MapField).className = "MapField";
+	var types = require_types$1(), util = require_util$1();
+	/**
+	* Constructs a new map field instance.
+	* @classdesc Reflected map field.
+	* @extends FieldBase
+	* @constructor
+	* @param {string} name Unique name within its namespace
+	* @param {number} id Unique id within its namespace
+	* @param {string} keyType Key type
+	* @param {string} type Value type
+	* @param {Object.<string,*>} [options] Declared options
+	* @param {string} [comment] Comment associated with this field
+	*/
+	function MapField(name, id, keyType, type, options, comment) {
+		Field.call(this, name, id, type, void 0, void 0, options, comment);
+		/* istanbul ignore if */
+		if (!util.isString(keyType)) throw TypeError("keyType must be a string");
+		/**
+		* Key type.
+		* @type {string}
+		*/
+		this.keyType = keyType;
+		/**
+		* Resolved key type if not a basic type.
+		* @type {ReflectionObject|null}
+		*/
+		this.resolvedKeyType = null;
+		this.map = true;
+	}
+	/**
+	* Map field descriptor.
+	* @interface IMapField
+	* @extends {IField}
+	* @property {string} keyType Key type
+	*/
+	/**
+	* Extension map field descriptor.
+	* @interface IExtensionMapField
+	* @extends IMapField
+	* @property {string} extend Extended type
+	*/
+	/**
+	* Constructs a map field from a map field descriptor.
+	* @param {string} name Field name
+	* @param {IMapField} json Map field descriptor
+	* @returns {MapField} Created map field
+	* @throws {TypeError} If arguments are invalid
+	*/
+	MapField.fromJSON = function fromJSON(name, json) {
+		return new MapField(name, json.id, json.keyType, json.type, json.options, json.comment);
+	};
+	/**
+	* Converts this map field to a map field descriptor.
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {IMapField} Map field descriptor
+	*/
+	MapField.prototype.toJSON = function toJSON(toJSONOptions) {
+		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
+		return util.toObject([
+			"keyType",
+			this.keyType,
+			"type",
+			this.type,
+			"id",
+			this.id,
+			"extend",
+			this.extend,
+			"options",
+			this.options,
+			"comment",
+			keepComments ? this.comment : void 0
+		]);
+	};
+	/**
+	* @override
+	*/
+	MapField.prototype.resolve = function resolve() {
+		if (this.resolved) return this;
+		if (types.mapKey[this.keyType] === void 0) throw Error("invalid key type: " + this.keyType);
+		return Field.prototype.resolve.call(this);
+	};
+	/**
+	* Map field decorator (TypeScript).
+	* @name MapField.d
+	* @function
+	* @param {number} fieldId Field id
+	* @param {"int32"|"uint32"|"sint32"|"fixed32"|"sfixed32"|"int64"|"uint64"|"sint64"|"fixed64"|"sfixed64"|"bool"|"string"} fieldKeyType Field key type
+	* @param {"double"|"float"|"int32"|"uint32"|"sint32"|"fixed32"|"sfixed32"|"int64"|"uint64"|"sint64"|"fixed64"|"sfixed64"|"bool"|"string"|"bytes"|Object|Constructor<{}>} fieldValueType Field value type
+	* @returns {FieldDecorator} Decorator function
+	* @template T extends { [key: string]: number | Long | string | boolean | Uint8Array | Buffer | number[] | Message<{}> }
+	*/
+	MapField.d = function decorateMapField(fieldId, fieldKeyType, fieldValueType) {
+		if (typeof fieldValueType === "function") fieldValueType = util.decorateType(fieldValueType).name;
+		else if (fieldValueType && typeof fieldValueType === "object") fieldValueType = util.decorateEnum(fieldValueType).name;
+		return function mapFieldDecorator(prototype, fieldName) {
+			util.decorateType(prototype.constructor).add(new MapField(fieldName, fieldId, fieldKeyType, fieldValueType));
+		};
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/method.js
+var require_method$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Method;
+	var ReflectionObject = require_object$1();
+	((Method.prototype = Object.create(ReflectionObject.prototype)).constructor = Method).className = "Method";
+	var util = require_util$1();
+	/**
+	* Constructs a new service method instance.
+	* @classdesc Reflected service method.
+	* @extends ReflectionObject
+	* @constructor
+	* @param {string} name Method name
+	* @param {string|undefined} type Method type, usually `"rpc"`
+	* @param {string} requestType Request message type
+	* @param {string} responseType Response message type
+	* @param {boolean|Object.<string,*>} [requestStream] Whether the request is streamed
+	* @param {boolean|Object.<string,*>} [responseStream] Whether the response is streamed
+	* @param {Object.<string,*>} [options] Declared options
+	* @param {string} [comment] The comment for this method
+	* @param {Object.<string,*>} [parsedOptions] Declared options, properly parsed into an object
+	*/
+	function Method(name, type, requestType, responseType, requestStream, responseStream, options, comment, parsedOptions) {
+		/* istanbul ignore next */
+		if (util.isObject(requestStream)) {
+			options = requestStream;
+			requestStream = responseStream = void 0;
+		} else if (util.isObject(responseStream)) {
+			options = responseStream;
+			responseStream = void 0;
+		}
+		/* istanbul ignore if */
+		if (!(type === void 0 || util.isString(type))) throw TypeError("type must be a string");
+		/* istanbul ignore if */
+		if (!util.isString(requestType)) throw TypeError("requestType must be a string");
+		/* istanbul ignore if */
+		if (!util.isString(responseType)) throw TypeError("responseType must be a string");
+		ReflectionObject.call(this, name, options);
+		/**
+		* Method type.
+		* @type {string}
+		*/
+		this.type = type || "rpc";
+		/**
+		* Request type.
+		* @type {string}
+		*/
+		this.requestType = requestType;
+		/**
+		* Whether requests are streamed or not.
+		* @type {boolean|undefined}
+		*/
+		this.requestStream = requestStream ? true : void 0;
+		/**
+		* Response type.
+		* @type {string}
+		*/
+		this.responseType = responseType;
+		/**
+		* Whether responses are streamed or not.
+		* @type {boolean|undefined}
+		*/
+		this.responseStream = responseStream ? true : void 0;
+		/**
+		* Resolved request type.
+		* @type {Type|null}
+		*/
+		this.resolvedRequestType = null;
+		/**
+		* Resolved response type.
+		* @type {Type|null}
+		*/
+		this.resolvedResponseType = null;
+		/**
+		* Comment for this method
+		* @type {string|null}
+		*/
+		this.comment = comment;
+		/**
+		* Options properly parsed into an object
+		*/
+		this.parsedOptions = parsedOptions;
+	}
+	/**
+	* Method descriptor.
+	* @interface IMethod
+	* @property {string} [type="rpc"] Method type
+	* @property {string} requestType Request type
+	* @property {string} responseType Response type
+	* @property {boolean} [requestStream=false] Whether requests are streamed
+	* @property {boolean} [responseStream=false] Whether responses are streamed
+	* @property {Object.<string,*>} [options] Method options
+	* @property {string} comment Method comments
+	* @property {Object.<string,*>} [parsedOptions] Method options properly parsed into an object
+	*/
+	/**
+	* Constructs a method from a method descriptor.
+	* @param {string} name Method name
+	* @param {IMethod} json Method descriptor
+	* @returns {Method} Created method
+	* @throws {TypeError} If arguments are invalid
+	*/
+	Method.fromJSON = function fromJSON(name, json) {
+		return new Method(name, json.type, json.requestType, json.responseType, json.requestStream, json.responseStream, json.options, json.comment, json.parsedOptions);
+	};
+	/**
+	* Converts this method to a method descriptor.
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {IMethod} Method descriptor
+	*/
+	Method.prototype.toJSON = function toJSON(toJSONOptions) {
+		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
+		return util.toObject([
+			"type",
+			this.type !== "rpc" && this.type || void 0,
+			"requestType",
+			this.requestType,
+			"requestStream",
+			this.requestStream,
+			"responseType",
+			this.responseType,
+			"responseStream",
+			this.responseStream,
+			"options",
+			this.options,
+			"comment",
+			keepComments ? this.comment : void 0,
+			"parsedOptions",
+			this.parsedOptions
+		]);
+	};
+	/**
+	* @override
+	*/
+	Method.prototype.resolve = function resolve() {
+		/* istanbul ignore if */
+		if (this.resolved) return this;
+		this.resolvedRequestType = this.parent.lookupType(this.requestType);
+		this.resolvedResponseType = this.parent.lookupType(this.responseType);
+		return ReflectionObject.prototype.resolve.call(this);
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/service.js
+var require_service$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Service;
+	var Namespace = require_namespace$1();
+	((Service.prototype = Object.create(Namespace.prototype)).constructor = Service).className = "Service";
+	var Method = require_method$1(), util = require_util$1(), rpc = require_rpc$1();
+	/**
+	* Constructs a new service instance.
+	* @classdesc Reflected service.
+	* @extends NamespaceBase
+	* @constructor
+	* @param {string} name Service name
+	* @param {Object.<string,*>} [options] Service options
+	* @throws {TypeError} If arguments are invalid
+	*/
+	function Service(name, options) {
+		Namespace.call(this, name, options);
+		/**
+		* Service methods.
+		* @type {Object.<string,Method>}
+		*/
+		this.methods = {};
+		/**
+		* Cached methods as an array.
+		* @type {Method[]|null}
+		* @private
+		*/
+		this._methodsArray = null;
+	}
+	/**
+	* Service descriptor.
+	* @interface IService
+	* @extends INamespace
+	* @property {Object.<string,IMethod>} methods Method descriptors
+	*/
+	/**
+	* Constructs a service from a service descriptor.
+	* @param {string} name Service name
+	* @param {IService} json Service descriptor
+	* @returns {Service} Created service
+	* @throws {TypeError} If arguments are invalid
+	*/
+	Service.fromJSON = function fromJSON(name, json) {
+		var service = new Service(name, json.options);
+		/* istanbul ignore else */
+		if (json.methods) for (var names = Object.keys(json.methods), i = 0; i < names.length; ++i) service.add(Method.fromJSON(names[i], json.methods[names[i]]));
+		if (json.nested) service.addJSON(json.nested);
+		if (json.edition) service._edition = json.edition;
+		service.comment = json.comment;
+		service._defaultEdition = "proto3";
+		return service;
+	};
+	/**
+	* Converts this service to a service descriptor.
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {IService} Service descriptor
+	*/
+	Service.prototype.toJSON = function toJSON(toJSONOptions) {
+		var inherited = Namespace.prototype.toJSON.call(this, toJSONOptions);
+		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
+		return util.toObject([
+			"edition",
+			this._editionToJSON(),
+			"options",
+			inherited && inherited.options || void 0,
+			"methods",
+			Namespace.arrayToJSON(this.methodsArray, toJSONOptions) || (			/* istanbul ignore next */ {}),
+			"nested",
+			inherited && inherited.nested || void 0,
+			"comment",
+			keepComments ? this.comment : void 0
+		]);
+	};
+	/**
+	* Methods of this service as an array for iteration.
+	* @name Service#methodsArray
+	* @type {Method[]}
+	* @readonly
+	*/
+	Object.defineProperty(Service.prototype, "methodsArray", { get: function() {
+		return this._methodsArray || (this._methodsArray = util.toArray(this.methods));
+	} });
+	function clearCache(service) {
+		service._methodsArray = null;
+		return service;
+	}
+	/**
+	* @override
+	*/
+	Service.prototype.get = function get(name) {
+		return this.methods[name] || Namespace.prototype.get.call(this, name);
+	};
+	/**
+	* @override
+	*/
+	Service.prototype.resolveAll = function resolveAll() {
+		if (!this._needsRecursiveResolve) return this;
+		Namespace.prototype.resolve.call(this);
+		var methods = this.methodsArray;
+		for (var i = 0; i < methods.length; ++i) methods[i].resolve();
+		return this;
+	};
+	/**
+	* @override
+	*/
+	Service.prototype._resolveFeaturesRecursive = function _resolveFeaturesRecursive(edition) {
+		if (!this._needsRecursiveFeatureResolution) return this;
+		edition = this._edition || edition;
+		Namespace.prototype._resolveFeaturesRecursive.call(this, edition);
+		this.methodsArray.forEach((method) => {
+			method._resolveFeaturesRecursive(edition);
+		});
+		return this;
+	};
+	/**
+	* @override
+	*/
+	Service.prototype.add = function add(object) {
+		/* istanbul ignore if */
+		if (this.get(object.name)) throw Error("duplicate name '" + object.name + "' in " + this);
+		if (object instanceof Method) {
+			this.methods[object.name] = object;
+			object.parent = this;
+			return clearCache(this);
+		}
+		return Namespace.prototype.add.call(this, object);
+	};
+	/**
+	* @override
+	*/
+	Service.prototype.remove = function remove(object) {
+		if (object instanceof Method) {
+			/* istanbul ignore if */
+			if (this.methods[object.name] !== object) throw Error(object + " is not a member of " + this);
+			delete this.methods[object.name];
+			object.parent = null;
+			return clearCache(this);
+		}
+		return Namespace.prototype.remove.call(this, object);
+	};
+	/**
+	* Creates a runtime service using the specified rpc implementation.
+	* @param {RPCImpl} rpcImpl RPC implementation
+	* @param {boolean} [requestDelimited=false] Whether requests are length-delimited
+	* @param {boolean} [responseDelimited=false] Whether responses are length-delimited
+	* @returns {rpc.Service} RPC service. Useful where requests and/or responses are streamed.
+	*/
+	Service.prototype.create = function create(rpcImpl, requestDelimited, responseDelimited) {
+		var rpcService = new rpc.Service(rpcImpl, requestDelimited, responseDelimited);
+		for (var i = 0, method; i < this.methodsArray.length; ++i) {
+			var methodName = util.lcFirst((method = this._methodsArray[i]).resolve().name).replace(/[^$\w_]/g, "");
+			rpcService[methodName] = util.codegen(["r", "c"], util.isReserved(methodName) ? methodName + "_" : methodName)("return this.rpcCall(m,q,s,r,c)")({
+				m: method,
+				q: method.resolvedRequestType.ctor,
+				s: method.resolvedResponseType.ctor
+			});
+		}
+		return rpcService;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/message.js
+var require_message$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Message;
+	var util = require_minimal$1();
+	/**
+	* Constructs a new message instance.
+	* @classdesc Abstract runtime message.
+	* @constructor
+	* @param {Properties<T>} [properties] Properties to set
+	* @template T extends object = object
+	*/
+	function Message(properties) {
+		if (properties) for (var keys = Object.keys(properties), i = 0; i < keys.length; ++i) this[keys[i]] = properties[keys[i]];
+	}
+	/**
+	* Reference to the reflected type.
+	* @name Message.$type
+	* @type {Type}
+	* @readonly
+	*/
+	/**
+	* Reference to the reflected type.
+	* @name Message#$type
+	* @type {Type}
+	* @readonly
+	*/
+	/**
+	* Creates a new message of this type using the specified properties.
+	* @param {Object.<string,*>} [properties] Properties to set
+	* @returns {Message<T>} Message instance
+	* @template T extends Message<T>
+	* @this Constructor<T>
+	*/
+	Message.create = function create(properties) {
+		return this.$type.create(properties);
+	};
+	/**
+	* Encodes a message of this type.
+	* @param {T|Object.<string,*>} message Message to encode
+	* @param {Writer} [writer] Writer to use
+	* @returns {Writer} Writer
+	* @template T extends Message<T>
+	* @this Constructor<T>
+	*/
+	Message.encode = function encode(message, writer) {
+		return this.$type.encode(message, writer);
+	};
+	/**
+	* Encodes a message of this type preceeded by its length as a varint.
+	* @param {T|Object.<string,*>} message Message to encode
+	* @param {Writer} [writer] Writer to use
+	* @returns {Writer} Writer
+	* @template T extends Message<T>
+	* @this Constructor<T>
+	*/
+	Message.encodeDelimited = function encodeDelimited(message, writer) {
+		return this.$type.encodeDelimited(message, writer);
+	};
+	/**
+	* Decodes a message of this type.
+	* @name Message.decode
+	* @function
+	* @param {Reader|Uint8Array} reader Reader or buffer to decode
+	* @returns {T} Decoded message
+	* @template T extends Message<T>
+	* @this Constructor<T>
+	*/
+	Message.decode = function decode(reader) {
+		return this.$type.decode(reader);
+	};
+	/**
+	* Decodes a message of this type preceeded by its length as a varint.
+	* @name Message.decodeDelimited
+	* @function
+	* @param {Reader|Uint8Array} reader Reader or buffer to decode
+	* @returns {T} Decoded message
+	* @template T extends Message<T>
+	* @this Constructor<T>
+	*/
+	Message.decodeDelimited = function decodeDelimited(reader) {
+		return this.$type.decodeDelimited(reader);
+	};
+	/**
+	* Verifies a message of this type.
+	* @name Message.verify
+	* @function
+	* @param {Object.<string,*>} message Plain object to verify
+	* @returns {string|null} `null` if valid, otherwise the reason why it is not
+	*/
+	Message.verify = function verify(message) {
+		return this.$type.verify(message);
+	};
+	/**
+	* Creates a new message of this type from a plain object. Also converts values to their respective internal types.
+	* @param {Object.<string,*>} object Plain object
+	* @returns {T} Message instance
+	* @template T extends Message<T>
+	* @this Constructor<T>
+	*/
+	Message.fromObject = function fromObject(object) {
+		return this.$type.fromObject(object);
+	};
+	/**
+	* Creates a plain object from a message of this type. Also converts values to other types if specified.
+	* @param {T} message Message instance
+	* @param {IConversionOptions} [options] Conversion options
+	* @returns {Object.<string,*>} Plain object
+	* @template T extends Message<T>
+	* @this Constructor<T>
+	*/
+	Message.toObject = function toObject(message, options) {
+		return this.$type.toObject(message, options);
+	};
+	/**
+	* Converts this message to JSON.
+	* @returns {Object.<string,*>} JSON object
+	*/
+	Message.prototype.toJSON = function toJSON() {
+		return this.$type.toObject(this, util.toJSONOptions);
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/decoder.js
+var require_decoder$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = decoder;
+	var Enum = require_enum$1(), types = require_types$1(), util = require_util$1();
+	function missing(field) {
+		return "missing required '" + field.name + "'";
+	}
+	/**
+	* Generates a decoder specific to the specified message type.
+	* @param {Type} mtype Message type
+	* @returns {Codegen} Codegen instance
+	*/
+	function decoder(mtype) {
+		var gen = util.codegen([
+			"r",
+			"l",
+			"e"
+		], mtype.name + "$decode")("if(!(r instanceof Reader))")("r=Reader.create(r)")("var c=l===undefined?r.len:r.pos+l,m=new this.ctor" + (mtype.fieldsArray.filter(function(field) {
+			return field.map;
+		}).length ? ",k,value" : ""))("while(r.pos<c){")("var t=r.uint32()")("if(t===e)")("break")("switch(t>>>3){");
+		var i = 0;
+		for (; i < mtype.fieldsArray.length; ++i) {
+			var field = mtype._fieldsArray[i].resolve(), type = field.resolvedType instanceof Enum ? "int32" : field.type, ref = "m" + util.safeProp(field.name);
+			gen("case %i: {", field.id);
+			if (field.map) {
+				gen("if(%s===util.emptyObject)", ref)("%s={}", ref)("var c2 = r.uint32()+r.pos");
+				if (types.defaults[field.keyType] !== void 0) gen("k=%j", types.defaults[field.keyType]);
+				else gen("k=null");
+				if (types.defaults[type] !== void 0) gen("value=%j", types.defaults[type]);
+				else gen("value=null");
+				gen("while(r.pos<c2){")("var tag2=r.uint32()")("switch(tag2>>>3){")("case 1: k=r.%s(); break", field.keyType)("case 2:");
+				if (types.basic[type] === void 0) gen("value=types[%i].decode(r,r.uint32())", i);
+				else gen("value=r.%s()", type);
+				gen("break")("default:")("r.skipType(tag2&7)")("break")("}")("}");
+				if (types.long[field.keyType] !== void 0) gen("%s[typeof k===\"object\"?util.longToHash(k):k]=value", ref);
+				else gen("%s[k]=value", ref);
+			} else if (field.repeated) {
+				gen("if(!(%s&&%s.length))", ref, ref)("%s=[]", ref);
+				if (types.packed[type] !== void 0) gen("if((t&7)===2){")("var c2=r.uint32()+r.pos")("while(r.pos<c2)")("%s.push(r.%s())", ref, type)("}else");
+				if (types.basic[type] === void 0) gen(field.delimited ? "%s.push(types[%i].decode(r,undefined,((t&~7)|4)))" : "%s.push(types[%i].decode(r,r.uint32()))", ref, i);
+				else gen("%s.push(r.%s())", ref, type);
+			} else if (types.basic[type] === void 0) gen(field.delimited ? "%s=types[%i].decode(r,undefined,((t&~7)|4))" : "%s=types[%i].decode(r,r.uint32())", ref, i);
+			else gen("%s=r.%s()", ref, type);
+			gen("break")("}");
+		}
+		gen("default:")("r.skipType(t&7)")("break")("}")("}");
+		for (i = 0; i < mtype._fieldsArray.length; ++i) {
+			var rfield = mtype._fieldsArray[i];
+			if (rfield.required) gen("if(!m.hasOwnProperty(%j))", rfield.name)("throw util.ProtocolError(%j,{instance:m})", missing(rfield));
+		}
+		return gen("return m");
+	}
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/verifier.js
+var require_verifier$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = verifier;
+	var Enum = require_enum$1(), util = require_util$1();
+	function invalid(field, expected) {
+		return field.name + ": " + expected + (field.repeated && expected !== "array" ? "[]" : field.map && expected !== "object" ? "{k:" + field.keyType + "}" : "") + " expected";
+	}
+	/**
+	* Generates a partial value verifier.
+	* @param {Codegen} gen Codegen instance
+	* @param {Field} field Reflected field
+	* @param {number} fieldIndex Field index
+	* @param {string} ref Variable reference
+	* @returns {Codegen} Codegen instance
+	* @ignore
+	*/
+	function genVerifyValue(gen, field, fieldIndex, ref) {
+		if (field.resolvedType) if (field.resolvedType instanceof Enum) {
+			gen("switch(%s){", ref)("default:")("return%j", invalid(field, "enum value"));
+			for (var keys = Object.keys(field.resolvedType.values), j = 0; j < keys.length; ++j) gen("case %i:", field.resolvedType.values[keys[j]]);
+			gen("break")("}");
+		} else gen("{")("var e=types[%i].verify(%s);", fieldIndex, ref)("if(e)")("return%j+e", field.name + ".")("}");
+		else switch (field.type) {
+			case "int32":
+			case "uint32":
+			case "sint32":
+			case "fixed32":
+			case "sfixed32":
+				gen("if(!util.isInteger(%s))", ref)("return%j", invalid(field, "integer"));
+				break;
+			case "int64":
+			case "uint64":
+			case "sint64":
+			case "fixed64":
+			case "sfixed64":
+				gen("if(!util.isInteger(%s)&&!(%s&&util.isInteger(%s.low)&&util.isInteger(%s.high)))", ref, ref, ref, ref)("return%j", invalid(field, "integer|Long"));
+				break;
+			case "float":
+			case "double":
+				gen("if(typeof %s!==\"number\")", ref)("return%j", invalid(field, "number"));
+				break;
+			case "bool":
+				gen("if(typeof %s!==\"boolean\")", ref)("return%j", invalid(field, "boolean"));
+				break;
+			case "string":
+				gen("if(!util.isString(%s))", ref)("return%j", invalid(field, "string"));
+				break;
+			case "bytes":
+				gen("if(!(%s&&typeof %s.length===\"number\"||util.isString(%s)))", ref, ref, ref)("return%j", invalid(field, "buffer"));
+				break;
+		}
+		return gen;
+	}
+	/**
+	* Generates a partial key verifier.
+	* @param {Codegen} gen Codegen instance
+	* @param {Field} field Reflected field
+	* @param {string} ref Variable reference
+	* @returns {Codegen} Codegen instance
+	* @ignore
+	*/
+	function genVerifyKey(gen, field, ref) {
+		switch (field.keyType) {
+			case "int32":
+			case "uint32":
+			case "sint32":
+			case "fixed32":
+			case "sfixed32":
+				gen("if(!util.key32Re.test(%s))", ref)("return%j", invalid(field, "integer key"));
+				break;
+			case "int64":
+			case "uint64":
+			case "sint64":
+			case "fixed64":
+			case "sfixed64":
+				gen("if(!util.key64Re.test(%s))", ref)("return%j", invalid(field, "integer|Long key"));
+				break;
+			case "bool":
+				gen("if(!util.key2Re.test(%s))", ref)("return%j", invalid(field, "boolean key"));
+				break;
+		}
+		return gen;
+	}
+	/**
+	* Generates a verifier specific to the specified message type.
+	* @param {Type} mtype Message type
+	* @returns {Codegen} Codegen instance
+	*/
+	function verifier(mtype) {
+		var gen = util.codegen(["m"], mtype.name + "$verify")("if(typeof m!==\"object\"||m===null)")("return%j", "object expected");
+		var oneofs = mtype.oneofsArray, seenFirstField = {};
+		if (oneofs.length) gen("var p={}");
+		for (var i = 0; i < mtype.fieldsArray.length; ++i) {
+			var field = mtype._fieldsArray[i].resolve(), ref = "m" + util.safeProp(field.name);
+			if (field.optional) gen("if(%s!=null&&m.hasOwnProperty(%j)){", ref, field.name);
+			if (field.map) {
+				gen("if(!util.isObject(%s))", ref)("return%j", invalid(field, "object"))("var k=Object.keys(%s)", ref)("for(var i=0;i<k.length;++i){");
+				genVerifyKey(gen, field, "k[i]");
+				genVerifyValue(gen, field, i, ref + "[k[i]]")("}");
+			} else if (field.repeated) {
+				gen("if(!Array.isArray(%s))", ref)("return%j", invalid(field, "array"))("for(var i=0;i<%s.length;++i){", ref);
+				genVerifyValue(gen, field, i, ref + "[i]")("}");
+			} else {
+				if (field.partOf) {
+					var oneofProp = util.safeProp(field.partOf.name);
+					if (seenFirstField[field.partOf.name] === 1) gen("if(p%s===1)", oneofProp)("return%j", field.partOf.name + ": multiple values");
+					seenFirstField[field.partOf.name] = 1;
+					gen("p%s=1", oneofProp);
+				}
+				genVerifyValue(gen, field, i, ref);
+			}
+			if (field.optional) gen("}");
+		}
+		return gen("return null");
+	}
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/converter.js
+var require_converter$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
+	/**
+	* Runtime message from/to plain object converters.
+	* @namespace
+	*/
+	var converter = exports;
+	var Enum = require_enum$1(), util = require_util$1();
+	/**
+	* Generates a partial value fromObject conveter.
+	* @param {Codegen} gen Codegen instance
+	* @param {Field} field Reflected field
+	* @param {number} fieldIndex Field index
+	* @param {string} prop Property reference
+	* @returns {Codegen} Codegen instance
+	* @ignore
+	*/
+	function genValuePartial_fromObject(gen, field, fieldIndex, prop) {
+		var defaultAlreadyEmitted = false;
+		if (field.resolvedType) if (field.resolvedType instanceof Enum) {
+			gen("switch(d%s){", prop);
+			for (var values = field.resolvedType.values, keys = Object.keys(values), i = 0; i < keys.length; ++i) {
+				if (values[keys[i]] === field.typeDefault && !defaultAlreadyEmitted) {
+					gen("default:")("if(typeof(d%s)===\"number\"){m%s=d%s;break}", prop, prop, prop);
+					if (!field.repeated) gen("break");
+					defaultAlreadyEmitted = true;
+				}
+				gen("case%j:", keys[i])("case %i:", values[keys[i]])("m%s=%j", prop, values[keys[i]])("break");
+			}
+			gen("}");
+		} else gen("if(typeof d%s!==\"object\")", prop)("throw TypeError(%j)", field.fullName + ": object expected")("m%s=types[%i].fromObject(d%s)", prop, fieldIndex, prop);
+		else {
+			var isUnsigned = false;
+			switch (field.type) {
+				case "double":
+				case "float":
+					gen("m%s=Number(d%s)", prop, prop);
+					break;
+				case "uint32":
+				case "fixed32":
+					gen("m%s=d%s>>>0", prop, prop);
+					break;
+				case "int32":
+				case "sint32":
+				case "sfixed32":
+					gen("m%s=d%s|0", prop, prop);
+					break;
+				case "uint64": isUnsigned = true;
+				case "int64":
+				case "sint64":
+				case "fixed64":
+				case "sfixed64":
+					gen("if(util.Long)")("(m%s=util.Long.fromValue(d%s)).unsigned=%j", prop, prop, isUnsigned)("else if(typeof d%s===\"string\")", prop)("m%s=parseInt(d%s,10)", prop, prop)("else if(typeof d%s===\"number\")", prop)("m%s=d%s", prop, prop)("else if(typeof d%s===\"object\")", prop)("m%s=new util.LongBits(d%s.low>>>0,d%s.high>>>0).toNumber(%s)", prop, prop, prop, isUnsigned ? "true" : "");
+					break;
+				case "bytes":
+					gen("if(typeof d%s===\"string\")", prop)("util.base64.decode(d%s,m%s=util.newBuffer(util.base64.length(d%s)),0)", prop, prop, prop)("else if(d%s.length >= 0)", prop)("m%s=d%s", prop, prop);
+					break;
+				case "string":
+					gen("m%s=String(d%s)", prop, prop);
+					break;
+				case "bool":
+					gen("m%s=Boolean(d%s)", prop, prop);
+					break;
+			}
+		}
+		return gen;
+	}
+	/**
+	* Generates a plain object to runtime message converter specific to the specified message type.
+	* @param {Type} mtype Message type
+	* @returns {Codegen} Codegen instance
+	*/
+	converter.fromObject = function fromObject(mtype) {
+		var fields = mtype.fieldsArray;
+		var gen = util.codegen(["d"], mtype.name + "$fromObject")("if(d instanceof this.ctor)")("return d");
+		if (!fields.length) return gen("return new this.ctor");
+		gen("var m=new this.ctor");
+		for (var i = 0; i < fields.length; ++i) {
+			var field = fields[i].resolve(), prop = util.safeProp(field.name);
+			if (field.map) {
+				gen("if(d%s){", prop)("if(typeof d%s!==\"object\")", prop)("throw TypeError(%j)", field.fullName + ": object expected")("m%s={}", prop)("for(var ks=Object.keys(d%s),i=0;i<ks.length;++i){", prop);
+				genValuePartial_fromObject(gen, field, i, prop + "[ks[i]]")("}")("}");
+			} else if (field.repeated) {
+				gen("if(d%s){", prop)("if(!Array.isArray(d%s))", prop)("throw TypeError(%j)", field.fullName + ": array expected")("m%s=[]", prop)("for(var i=0;i<d%s.length;++i){", prop);
+				genValuePartial_fromObject(gen, field, i, prop + "[i]")("}")("}");
+			} else {
+				if (!(field.resolvedType instanceof Enum)) gen("if(d%s!=null){", prop);
+				genValuePartial_fromObject(gen, field, i, prop);
+				if (!(field.resolvedType instanceof Enum)) gen("}");
+			}
+		}
+		return gen("return m");
+	};
+	/**
+	* Generates a partial value toObject converter.
+	* @param {Codegen} gen Codegen instance
+	* @param {Field} field Reflected field
+	* @param {number} fieldIndex Field index
+	* @param {string} prop Property reference
+	* @returns {Codegen} Codegen instance
+	* @ignore
+	*/
+	function genValuePartial_toObject(gen, field, fieldIndex, prop) {
+		if (field.resolvedType) if (field.resolvedType instanceof Enum) gen("d%s=o.enums===String?(types[%i].values[m%s]===undefined?m%s:types[%i].values[m%s]):m%s", prop, fieldIndex, prop, prop, fieldIndex, prop, prop);
+		else gen("d%s=types[%i].toObject(m%s,o)", prop, fieldIndex, prop);
+		else {
+			var isUnsigned = false;
+			switch (field.type) {
+				case "double":
+				case "float":
+					gen("d%s=o.json&&!isFinite(m%s)?String(m%s):m%s", prop, prop, prop, prop);
+					break;
+				case "uint64": isUnsigned = true;
+				case "int64":
+				case "sint64":
+				case "fixed64":
+				case "sfixed64":
+					gen("if(typeof m%s===\"number\")", prop)("d%s=o.longs===String?String(m%s):m%s", prop, prop, prop)("else")("d%s=o.longs===String?util.Long.prototype.toString.call(m%s):o.longs===Number?new util.LongBits(m%s.low>>>0,m%s.high>>>0).toNumber(%s):m%s", prop, prop, prop, prop, isUnsigned ? "true" : "", prop);
+					break;
+				case "bytes":
+					gen("d%s=o.bytes===String?util.base64.encode(m%s,0,m%s.length):o.bytes===Array?Array.prototype.slice.call(m%s):m%s", prop, prop, prop, prop, prop);
+					break;
+				default:
+					gen("d%s=m%s", prop, prop);
+					break;
+			}
+		}
+		return gen;
+	}
+	/**
+	* Generates a runtime message to plain object converter specific to the specified message type.
+	* @param {Type} mtype Message type
+	* @returns {Codegen} Codegen instance
+	*/
+	converter.toObject = function toObject(mtype) {
+		var fields = mtype.fieldsArray.slice().sort(util.compareFieldsById);
+		if (!fields.length) return util.codegen()("return {}");
+		var gen = util.codegen(["m", "o"], mtype.name + "$toObject")("if(!o)")("o={}")("var d={}");
+		var repeatedFields = [], mapFields = [], normalFields = [], i = 0;
+		for (; i < fields.length; ++i) if (!fields[i].partOf) (fields[i].resolve().repeated ? repeatedFields : fields[i].map ? mapFields : normalFields).push(fields[i]);
+		if (repeatedFields.length) {
+			gen("if(o.arrays||o.defaults){");
+			for (i = 0; i < repeatedFields.length; ++i) gen("d%s=[]", util.safeProp(repeatedFields[i].name));
+			gen("}");
+		}
+		if (mapFields.length) {
+			gen("if(o.objects||o.defaults){");
+			for (i = 0; i < mapFields.length; ++i) gen("d%s={}", util.safeProp(mapFields[i].name));
+			gen("}");
+		}
+		if (normalFields.length) {
+			gen("if(o.defaults){");
+			for (i = 0; i < normalFields.length; ++i) {
+				var field = normalFields[i], prop = util.safeProp(field.name);
+				if (field.resolvedType instanceof Enum) gen("d%s=o.enums===String?%j:%j", prop, field.resolvedType.valuesById[field.typeDefault], field.typeDefault);
+				else if (field.long) gen("if(util.Long){")("var n=new util.Long(%i,%i,%j)", field.typeDefault.low, field.typeDefault.high, field.typeDefault.unsigned)("d%s=o.longs===String?n.toString():o.longs===Number?n.toNumber():n", prop)("}else")("d%s=o.longs===String?%j:%i", prop, field.typeDefault.toString(), field.typeDefault.toNumber());
+				else if (field.bytes) {
+					var arrayDefault = "[" + Array.prototype.slice.call(field.typeDefault).join(",") + "]";
+					gen("if(o.bytes===String)d%s=%j", prop, String.fromCharCode.apply(String, field.typeDefault))("else{")("d%s=%s", prop, arrayDefault)("if(o.bytes!==Array)d%s=util.newBuffer(d%s)", prop, prop)("}");
+				} else gen("d%s=%j", prop, field.typeDefault);
+			}
+			gen("}");
+		}
+		var hasKs2 = false;
+		for (i = 0; i < fields.length; ++i) {
+			var field = fields[i], index = mtype._fieldsArray.indexOf(field), prop = util.safeProp(field.name);
+			if (field.map) {
+				if (!hasKs2) {
+					hasKs2 = true;
+					gen("var ks2");
+				}
+				gen("if(m%s&&(ks2=Object.keys(m%s)).length){", prop, prop)("d%s={}", prop)("for(var j=0;j<ks2.length;++j){");
+				genValuePartial_toObject(gen, field, index, prop + "[ks2[j]]")("}");
+			} else if (field.repeated) {
+				gen("if(m%s&&m%s.length){", prop, prop)("d%s=[]", prop)("for(var j=0;j<m%s.length;++j){", prop);
+				genValuePartial_toObject(gen, field, index, prop + "[j]")("}");
+			} else {
+				gen("if(m%s!=null&&m.hasOwnProperty(%j)){", prop, field.name);
+				genValuePartial_toObject(gen, field, index, prop);
+				if (field.partOf) gen("if(o.oneofs)")("d%s=%j", util.safeProp(field.partOf.name), field.name);
+			}
+			gen("}");
+		}
+		return gen("return d");
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/wrappers.js
+var require_wrappers$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
+	/**
+	* Wrappers for common types.
+	* @type {Object.<string,IWrapper>}
+	* @const
+	*/
+	var wrappers = exports;
+	var Message = require_message$1();
+	/**
+	* From object converter part of an {@link IWrapper}.
+	* @typedef WrapperFromObjectConverter
+	* @type {function}
+	* @param {Object.<string,*>} object Plain object
+	* @returns {Message<{}>} Message instance
+	* @this Type
+	*/
+	/**
+	* To object converter part of an {@link IWrapper}.
+	* @typedef WrapperToObjectConverter
+	* @type {function}
+	* @param {Message<{}>} message Message instance
+	* @param {IConversionOptions} [options] Conversion options
+	* @returns {Object.<string,*>} Plain object
+	* @this Type
+	*/
+	/**
+	* Common type wrapper part of {@link wrappers}.
+	* @interface IWrapper
+	* @property {WrapperFromObjectConverter} [fromObject] From object converter
+	* @property {WrapperToObjectConverter} [toObject] To object converter
+	*/
+	wrappers[".google.protobuf.Any"] = {
+		fromObject: function(object) {
+			if (object && object["@type"]) {
+				var name = object["@type"].substring(object["@type"].lastIndexOf("/") + 1);
+				var type = this.lookup(name);
+				/* istanbul ignore else */
+				if (type) {
+					var type_url = object["@type"].charAt(0) === "." ? object["@type"].slice(1) : object["@type"];
+					if (type_url.indexOf("/") === -1) type_url = "/" + type_url;
+					return this.create({
+						type_url,
+						value: type.encode(type.fromObject(object)).finish()
+					});
+				}
+			}
+			return this.fromObject(object);
+		},
+		toObject: function(message, options) {
+			var googleApi = "type.googleapis.com/";
+			var prefix = "";
+			var name = "";
+			if (options && options.json && message.type_url && message.value) {
+				name = message.type_url.substring(message.type_url.lastIndexOf("/") + 1);
+				prefix = message.type_url.substring(0, message.type_url.lastIndexOf("/") + 1);
+				var type = this.lookup(name);
+				/* istanbul ignore else */
+				if (type) message = type.decode(message.value);
+			}
+			if (!(message instanceof this.ctor) && message instanceof Message) {
+				var object = message.$type.toObject(message, options);
+				var messageName = message.$type.fullName[0] === "." ? message.$type.fullName.slice(1) : message.$type.fullName;
+				if (prefix === "") prefix = googleApi;
+				name = prefix + messageName;
+				object["@type"] = name;
+				return object;
+			}
+			return this.toObject(message, options);
+		}
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/type.js
+var require_type$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Type;
+	var Namespace = require_namespace$1();
+	((Type.prototype = Object.create(Namespace.prototype)).constructor = Type).className = "Type";
+	var Enum = require_enum$1(), OneOf = require_oneof$1(), Field = require_field$1(), MapField = require_mapfield$1(), Service = require_service$2(), Message = require_message$1(), Reader = require_reader$1(), Writer = require_writer$1(), util = require_util$1(), encoder = require_encoder$1(), decoder = require_decoder$1(), verifier = require_verifier$1(), converter = require_converter$1(), wrappers = require_wrappers$1();
+	/**
+	* Constructs a new reflected message type instance.
+	* @classdesc Reflected message type.
+	* @extends NamespaceBase
+	* @constructor
+	* @param {string} name Message name
+	* @param {Object.<string,*>} [options] Declared options
+	*/
+	function Type(name, options) {
+		Namespace.call(this, name, options);
+		/**
+		* Message fields.
+		* @type {Object.<string,Field>}
+		*/
+		this.fields = {};
+		/**
+		* Oneofs declared within this namespace, if any.
+		* @type {Object.<string,OneOf>}
+		*/
+		this.oneofs = void 0;
+		/**
+		* Extension ranges, if any.
+		* @type {number[][]}
+		*/
+		this.extensions = void 0;
+		/**
+		* Reserved ranges, if any.
+		* @type {Array.<number[]|string>}
+		*/
+		this.reserved = void 0;
+		this.group = void 0;
+		/**
+		* Cached fields by id.
+		* @type {Object.<number,Field>|null}
+		* @private
+		*/
+		this._fieldsById = null;
+		/**
+		* Cached fields as an array.
+		* @type {Field[]|null}
+		* @private
+		*/
+		this._fieldsArray = null;
+		/**
+		* Cached oneofs as an array.
+		* @type {OneOf[]|null}
+		* @private
+		*/
+		this._oneofsArray = null;
+		/**
+		* Cached constructor.
+		* @type {Constructor<{}>}
+		* @private
+		*/
+		this._ctor = null;
+	}
+	Object.defineProperties(Type.prototype, {
+		/**
+		* Message fields by id.
+		* @name Type#fieldsById
+		* @type {Object.<number,Field>}
+		* @readonly
+		*/
+		fieldsById: { get: function() {
+			/* istanbul ignore if */
+			if (this._fieldsById) return this._fieldsById;
+			this._fieldsById = {};
+			for (var names = Object.keys(this.fields), i = 0; i < names.length; ++i) {
+				var field = this.fields[names[i]], id = field.id;
+				/* istanbul ignore if */
+				if (this._fieldsById[id]) throw Error("duplicate id " + id + " in " + this);
+				this._fieldsById[id] = field;
+			}
+			return this._fieldsById;
+		} },
+		/**
+		* Fields of this message as an array for iteration.
+		* @name Type#fieldsArray
+		* @type {Field[]}
+		* @readonly
+		*/
+		fieldsArray: { get: function() {
+			return this._fieldsArray || (this._fieldsArray = util.toArray(this.fields));
+		} },
+		/**
+		* Oneofs of this message as an array for iteration.
+		* @name Type#oneofsArray
+		* @type {OneOf[]}
+		* @readonly
+		*/
+		oneofsArray: { get: function() {
+			return this._oneofsArray || (this._oneofsArray = util.toArray(this.oneofs));
+		} },
+		/**
+		* The registered constructor, if any registered, otherwise a generic constructor.
+		* Assigning a function replaces the internal constructor. If the function does not extend {@link Message} yet, its prototype will be setup accordingly and static methods will be populated. If it already extends {@link Message}, it will just replace the internal constructor.
+		* @name Type#ctor
+		* @type {Constructor<{}>}
+		*/
+		ctor: {
+			get: function() {
+				return this._ctor || (this.ctor = Type.generateConstructor(this)());
+			},
+			set: function(ctor) {
+				var prototype = ctor.prototype;
+				if (!(prototype instanceof Message)) {
+					(ctor.prototype = new Message()).constructor = ctor;
+					util.merge(ctor.prototype, prototype);
+				}
+				ctor.$type = ctor.prototype.$type = this;
+				util.merge(ctor, Message, true);
+				this._ctor = ctor;
+				var i = 0;
+				for (; i < this.fieldsArray.length; ++i) this._fieldsArray[i].resolve();
+				var ctorProperties = {};
+				for (i = 0; i < this.oneofsArray.length; ++i) ctorProperties[this._oneofsArray[i].resolve().name] = {
+					get: util.oneOfGetter(this._oneofsArray[i].oneof),
+					set: util.oneOfSetter(this._oneofsArray[i].oneof)
+				};
+				if (i) Object.defineProperties(ctor.prototype, ctorProperties);
+			}
+		}
+	});
+	/**
+	* Generates a constructor function for the specified type.
+	* @param {Type} mtype Message type
+	* @returns {Codegen} Codegen instance
+	*/
+	Type.generateConstructor = function generateConstructor(mtype) {
+		var gen = util.codegen(["p"], mtype.name);
+		for (var i = 0, field; i < mtype.fieldsArray.length; ++i) if ((field = mtype._fieldsArray[i]).map) gen("this%s={}", util.safeProp(field.name));
+		else if (field.repeated) gen("this%s=[]", util.safeProp(field.name));
+		return gen("if(p)for(var ks=Object.keys(p),i=0;i<ks.length;++i)if(p[ks[i]]!=null)")("this[ks[i]]=p[ks[i]]");
+	};
+	function clearCache(type) {
+		type._fieldsById = type._fieldsArray = type._oneofsArray = null;
+		delete type.encode;
+		delete type.decode;
+		delete type.verify;
+		return type;
+	}
+	/**
+	* Message type descriptor.
+	* @interface IType
+	* @extends INamespace
+	* @property {Object.<string,IOneOf>} [oneofs] Oneof descriptors
+	* @property {Object.<string,IField>} fields Field descriptors
+	* @property {number[][]} [extensions] Extension ranges
+	* @property {Array.<number[]|string>} [reserved] Reserved ranges
+	* @property {boolean} [group=false] Whether a legacy group or not
+	*/
+	/**
+	* Creates a message type from a message type descriptor.
+	* @param {string} name Message name
+	* @param {IType} json Message type descriptor
+	* @returns {Type} Created message type
+	*/
+	Type.fromJSON = function fromJSON(name, json) {
+		var type = new Type(name, json.options);
+		type.extensions = json.extensions;
+		type.reserved = json.reserved;
+		var names = Object.keys(json.fields), i = 0;
+		for (; i < names.length; ++i) type.add((typeof json.fields[names[i]].keyType !== "undefined" ? MapField.fromJSON : Field.fromJSON)(names[i], json.fields[names[i]]));
+		if (json.oneofs) for (names = Object.keys(json.oneofs), i = 0; i < names.length; ++i) type.add(OneOf.fromJSON(names[i], json.oneofs[names[i]]));
+		if (json.nested) for (names = Object.keys(json.nested), i = 0; i < names.length; ++i) {
+			var nested = json.nested[names[i]];
+			type.add((nested.id !== void 0 ? Field.fromJSON : nested.fields !== void 0 ? Type.fromJSON : nested.values !== void 0 ? Enum.fromJSON : nested.methods !== void 0 ? Service.fromJSON : Namespace.fromJSON)(names[i], nested));
+		}
+		if (json.extensions && json.extensions.length) type.extensions = json.extensions;
+		if (json.reserved && json.reserved.length) type.reserved = json.reserved;
+		if (json.group) type.group = true;
+		if (json.comment) type.comment = json.comment;
+		if (json.edition) type._edition = json.edition;
+		type._defaultEdition = "proto3";
+		return type;
+	};
+	/**
+	* Converts this message type to a message type descriptor.
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {IType} Message type descriptor
+	*/
+	Type.prototype.toJSON = function toJSON(toJSONOptions) {
+		var inherited = Namespace.prototype.toJSON.call(this, toJSONOptions);
+		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
+		return util.toObject([
+			"edition",
+			this._editionToJSON(),
+			"options",
+			inherited && inherited.options || void 0,
+			"oneofs",
+			Namespace.arrayToJSON(this.oneofsArray, toJSONOptions),
+			"fields",
+			Namespace.arrayToJSON(this.fieldsArray.filter(function(obj) {
+				return !obj.declaringField;
+			}), toJSONOptions) || {},
+			"extensions",
+			this.extensions && this.extensions.length ? this.extensions : void 0,
+			"reserved",
+			this.reserved && this.reserved.length ? this.reserved : void 0,
+			"group",
+			this.group || void 0,
+			"nested",
+			inherited && inherited.nested || void 0,
+			"comment",
+			keepComments ? this.comment : void 0
+		]);
+	};
+	/**
+	* @override
+	*/
+	Type.prototype.resolveAll = function resolveAll() {
+		if (!this._needsRecursiveResolve) return this;
+		Namespace.prototype.resolveAll.call(this);
+		var oneofs = this.oneofsArray;
+		i = 0;
+		while (i < oneofs.length) oneofs[i++].resolve();
+		var fields = this.fieldsArray, i = 0;
+		while (i < fields.length) fields[i++].resolve();
+		return this;
+	};
+	/**
+	* @override
+	*/
+	Type.prototype._resolveFeaturesRecursive = function _resolveFeaturesRecursive(edition) {
+		if (!this._needsRecursiveFeatureResolution) return this;
+		edition = this._edition || edition;
+		Namespace.prototype._resolveFeaturesRecursive.call(this, edition);
+		this.oneofsArray.forEach((oneof) => {
+			oneof._resolveFeatures(edition);
+		});
+		this.fieldsArray.forEach((field) => {
+			field._resolveFeatures(edition);
+		});
+		return this;
+	};
+	/**
+	* @override
+	*/
+	Type.prototype.get = function get(name) {
+		return this.fields[name] || this.oneofs && this.oneofs[name] || this.nested && this.nested[name] || null;
+	};
+	/**
+	* Adds a nested object to this type.
+	* @param {ReflectionObject} object Nested object to add
+	* @returns {Type} `this`
+	* @throws {TypeError} If arguments are invalid
+	* @throws {Error} If there is already a nested object with this name or, if a field, when there is already a field with this id
+	*/
+	Type.prototype.add = function add(object) {
+		if (this.get(object.name)) throw Error("duplicate name '" + object.name + "' in " + this);
+		if (object instanceof Field && object.extend === void 0) {
+			if (this._fieldsById ? this._fieldsById[object.id] : this.fieldsById[object.id]) throw Error("duplicate id " + object.id + " in " + this);
+			if (this.isReservedId(object.id)) throw Error("id " + object.id + " is reserved in " + this);
+			if (this.isReservedName(object.name)) throw Error("name '" + object.name + "' is reserved in " + this);
+			if (object.parent) object.parent.remove(object);
+			this.fields[object.name] = object;
+			object.message = this;
+			object.onAdd(this);
+			return clearCache(this);
+		}
+		if (object instanceof OneOf) {
+			if (!this.oneofs) this.oneofs = {};
+			this.oneofs[object.name] = object;
+			object.onAdd(this);
+			return clearCache(this);
+		}
+		return Namespace.prototype.add.call(this, object);
+	};
+	/**
+	* Removes a nested object from this type.
+	* @param {ReflectionObject} object Nested object to remove
+	* @returns {Type} `this`
+	* @throws {TypeError} If arguments are invalid
+	* @throws {Error} If `object` is not a member of this type
+	*/
+	Type.prototype.remove = function remove(object) {
+		if (object instanceof Field && object.extend === void 0) {
+			/* istanbul ignore if */
+			if (!this.fields || this.fields[object.name] !== object) throw Error(object + " is not a member of " + this);
+			delete this.fields[object.name];
+			object.parent = null;
+			object.onRemove(this);
+			return clearCache(this);
+		}
+		if (object instanceof OneOf) {
+			/* istanbul ignore if */
+			if (!this.oneofs || this.oneofs[object.name] !== object) throw Error(object + " is not a member of " + this);
+			delete this.oneofs[object.name];
+			object.parent = null;
+			object.onRemove(this);
+			return clearCache(this);
+		}
+		return Namespace.prototype.remove.call(this, object);
+	};
+	/**
+	* Tests if the specified id is reserved.
+	* @param {number} id Id to test
+	* @returns {boolean} `true` if reserved, otherwise `false`
+	*/
+	Type.prototype.isReservedId = function isReservedId(id) {
+		return Namespace.isReservedId(this.reserved, id);
+	};
+	/**
+	* Tests if the specified name is reserved.
+	* @param {string} name Name to test
+	* @returns {boolean} `true` if reserved, otherwise `false`
+	*/
+	Type.prototype.isReservedName = function isReservedName(name) {
+		return Namespace.isReservedName(this.reserved, name);
+	};
+	/**
+	* Creates a new message of this type using the specified properties.
+	* @param {Object.<string,*>} [properties] Properties to set
+	* @returns {Message<{}>} Message instance
+	*/
+	Type.prototype.create = function create(properties) {
+		return new this.ctor(properties);
+	};
+	/**
+	* Sets up {@link Type#encode|encode}, {@link Type#decode|decode} and {@link Type#verify|verify}.
+	* @returns {Type} `this`
+	*/
+	Type.prototype.setup = function setup() {
+		var fullName = this.fullName, types = [];
+		for (var i = 0; i < this.fieldsArray.length; ++i) types.push(this._fieldsArray[i].resolve().resolvedType);
+		this.encode = encoder(this)({
+			Writer,
+			types,
+			util
+		});
+		this.decode = decoder(this)({
+			Reader,
+			types,
+			util
+		});
+		this.verify = verifier(this)({
+			types,
+			util
+		});
+		this.fromObject = converter.fromObject(this)({
+			types,
+			util
+		});
+		this.toObject = converter.toObject(this)({
+			types,
+			util
+		});
+		var wrapper = wrappers[fullName];
+		if (wrapper) {
+			var originalThis = Object.create(this);
+			originalThis.fromObject = this.fromObject;
+			this.fromObject = wrapper.fromObject.bind(originalThis);
+			originalThis.toObject = this.toObject;
+			this.toObject = wrapper.toObject.bind(originalThis);
+		}
+		return this;
+	};
+	/**
+	* Encodes a message of this type. Does not implicitly {@link Type#verify|verify} messages.
+	* @param {Message<{}>|Object.<string,*>} message Message instance or plain object
+	* @param {Writer} [writer] Writer to encode to
+	* @returns {Writer} writer
+	*/
+	Type.prototype.encode = function encode_setup(message, writer) {
+		return this.setup().encode(message, writer);
+	};
+	/**
+	* Encodes a message of this type preceeded by its byte length as a varint. Does not implicitly {@link Type#verify|verify} messages.
+	* @param {Message<{}>|Object.<string,*>} message Message instance or plain object
+	* @param {Writer} [writer] Writer to encode to
+	* @returns {Writer} writer
+	*/
+	Type.prototype.encodeDelimited = function encodeDelimited(message, writer) {
+		return this.encode(message, writer && writer.len ? writer.fork() : writer).ldelim();
+	};
+	/**
+	* Decodes a message of this type.
+	* @param {Reader|Uint8Array} reader Reader or buffer to decode from
+	* @param {number} [length] Length of the message, if known beforehand
+	* @returns {Message<{}>} Decoded message
+	* @throws {Error} If the payload is not a reader or valid buffer
+	* @throws {util.ProtocolError<{}>} If required fields are missing
+	*/
+	Type.prototype.decode = function decode_setup(reader, length) {
+		return this.setup().decode(reader, length);
+	};
+	/**
+	* Decodes a message of this type preceeded by its byte length as a varint.
+	* @param {Reader|Uint8Array} reader Reader or buffer to decode from
+	* @returns {Message<{}>} Decoded message
+	* @throws {Error} If the payload is not a reader or valid buffer
+	* @throws {util.ProtocolError} If required fields are missing
+	*/
+	Type.prototype.decodeDelimited = function decodeDelimited(reader) {
+		if (!(reader instanceof Reader)) reader = Reader.create(reader);
+		return this.decode(reader, reader.uint32());
+	};
+	/**
+	* Verifies that field values are valid and that required fields are present.
+	* @param {Object.<string,*>} message Plain object to verify
+	* @returns {null|string} `null` if valid, otherwise the reason why it is not
+	*/
+	Type.prototype.verify = function verify_setup(message) {
+		return this.setup().verify(message);
+	};
+	/**
+	* Creates a new message of this type from a plain object. Also converts values to their respective internal types.
+	* @param {Object.<string,*>} object Plain object to convert
+	* @returns {Message<{}>} Message instance
+	*/
+	Type.prototype.fromObject = function fromObject(object) {
+		return this.setup().fromObject(object);
+	};
+	/**
+	* Conversion options as used by {@link Type#toObject} and {@link Message.toObject}.
+	* @interface IConversionOptions
+	* @property {Function} [longs] Long conversion type.
+	* Valid values are `String` and `Number` (the global types).
+	* Defaults to copy the present value, which is a possibly unsafe number without and a {@link Long} with a long library.
+	* @property {Function} [enums] Enum value conversion type.
+	* Only valid value is `String` (the global type).
+	* Defaults to copy the present value, which is the numeric id.
+	* @property {Function} [bytes] Bytes value conversion type.
+	* Valid values are `Array` and (a base64 encoded) `String` (the global types).
+	* Defaults to copy the present value, which usually is a Buffer under node and an Uint8Array in the browser.
+	* @property {boolean} [defaults=false] Also sets default values on the resulting object
+	* @property {boolean} [arrays=false] Sets empty arrays for missing repeated fields even if `defaults=false`
+	* @property {boolean} [objects=false] Sets empty objects for missing map fields even if `defaults=false`
+	* @property {boolean} [oneofs=false] Includes virtual oneof properties set to the present field's name, if any
+	* @property {boolean} [json=false] Performs additional JSON compatibility conversions, i.e. NaN and Infinity to strings
+	*/
+	/**
+	* Creates a plain object from a message of this type. Also converts values to other types if specified.
+	* @param {Message<{}>} message Message instance
+	* @param {IConversionOptions} [options] Conversion options
+	* @returns {Object.<string,*>} Plain object
+	*/
+	Type.prototype.toObject = function toObject(message, options) {
+		return this.setup().toObject(message, options);
+	};
+	/**
+	* Decorator function as returned by {@link Type.d} (TypeScript).
+	* @typedef TypeDecorator
+	* @type {function}
+	* @param {Constructor<T>} target Target constructor
+	* @returns {undefined}
+	* @template T extends Message<T>
+	*/
+	/**
+	* Type decorator (TypeScript).
+	* @param {string} [typeName] Type name, defaults to the constructor's name
+	* @returns {TypeDecorator<T>} Decorator function
+	* @template T extends Message<T>
+	*/
+	Type.d = function decorateType(typeName) {
+		return function typeDecorator(target) {
+			util.decorateType(target, typeName);
+		};
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/root.js
+var require_root$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Root;
+	var Namespace = require_namespace$1();
+	((Root.prototype = Object.create(Namespace.prototype)).constructor = Root).className = "Root";
+	var Field = require_field$1(), Enum = require_enum$1(), OneOf = require_oneof$1(), util = require_util$1();
+	var Type, parse, common;
+	/**
+	* Constructs a new root namespace instance.
+	* @classdesc Root namespace wrapping all types, enums, services, sub-namespaces etc. that belong together.
+	* @extends NamespaceBase
+	* @constructor
+	* @param {Object.<string,*>} [options] Top level options
+	*/
+	function Root(options) {
+		Namespace.call(this, "", options);
+		/**
+		* Deferred extension fields.
+		* @type {Field[]}
+		*/
+		this.deferred = [];
+		/**
+		* Resolved file names of loaded files.
+		* @type {string[]}
+		*/
+		this.files = [];
+		/**
+		* Edition, defaults to proto2 if unspecified.
+		* @type {string}
+		* @private
+		*/
+		this._edition = "proto2";
+		/**
+		* Global lookup cache of fully qualified names.
+		* @type {Object.<string,ReflectionObject>}
+		* @private
+		*/
+		this._fullyQualifiedObjects = {};
+	}
+	/**
+	* Loads a namespace descriptor into a root namespace.
+	* @param {INamespace} json Namespace descriptor
+	* @param {Root} [root] Root namespace, defaults to create a new one if omitted
+	* @returns {Root} Root namespace
+	*/
+	Root.fromJSON = function fromJSON(json, root) {
+		if (!root) root = new Root();
+		if (json.options) root.setOptions(json.options);
+		return root.addJSON(json.nested).resolveAll();
+	};
+	/**
+	* Resolves the path of an imported file, relative to the importing origin.
+	* This method exists so you can override it with your own logic in case your imports are scattered over multiple directories.
+	* @function
+	* @param {string} origin The file name of the importing file
+	* @param {string} target The file name being imported
+	* @returns {string|null} Resolved path to `target` or `null` to skip the file
+	*/
+	Root.prototype.resolvePath = util.path.resolve;
+	/**
+	* Fetch content from file path or url
+	* This method exists so you can override it with your own logic.
+	* @function
+	* @param {string} path File path or url
+	* @param {FetchCallback} callback Callback function
+	* @returns {undefined}
+	*/
+	Root.prototype.fetch = util.fetch;
+	/* istanbul ignore next */
+	function SYNC() {}
+	/**
+	* Loads one or multiple .proto or preprocessed .json files into this root namespace and calls the callback.
+	* @param {string|string[]} filename Names of one or multiple files to load
+	* @param {IParseOptions} options Parse options
+	* @param {LoadCallback} callback Callback function
+	* @returns {undefined}
+	*/
+	Root.prototype.load = function load(filename, options, callback) {
+		if (typeof options === "function") {
+			callback = options;
+			options = void 0;
+		}
+		var self = this;
+		if (!callback) return util.asPromise(load, self, filename, options);
+		var sync = callback === SYNC;
+		function finish(err, root) {
+			/* istanbul ignore if */
+			if (!callback) return;
+			if (sync) throw err;
+			if (root) root.resolveAll();
+			var cb = callback;
+			callback = null;
+			cb(err, root);
+		}
+		function getBundledFileName(filename) {
+			var idx = filename.lastIndexOf("google/protobuf/");
+			if (idx > -1) {
+				var altname = filename.substring(idx);
+				if (altname in common) return altname;
+			}
+			return null;
+		}
+		function process(filename, source) {
+			try {
+				if (util.isString(source) && source.charAt(0) === "{") source = JSON.parse(source);
+				if (!util.isString(source)) self.setOptions(source.options).addJSON(source.nested);
+				else {
+					parse.filename = filename;
+					var parsed = parse(source, self, options), resolved, i = 0;
+					if (parsed.imports) {
+						for (; i < parsed.imports.length; ++i) if (resolved = getBundledFileName(parsed.imports[i]) || self.resolvePath(filename, parsed.imports[i])) fetch(resolved);
+					}
+					if (parsed.weakImports) {
+						for (i = 0; i < parsed.weakImports.length; ++i) if (resolved = getBundledFileName(parsed.weakImports[i]) || self.resolvePath(filename, parsed.weakImports[i])) fetch(resolved, true);
+					}
+				}
+			} catch (err) {
+				finish(err);
+			}
+			if (!sync && !queued) finish(null, self);
+		}
+		function fetch(filename, weak) {
+			filename = getBundledFileName(filename) || filename;
+			if (self.files.indexOf(filename) > -1) return;
+			self.files.push(filename);
+			if (filename in common) {
+				if (sync) process(filename, common[filename]);
+				else {
+					++queued;
+					setTimeout(function() {
+						--queued;
+						process(filename, common[filename]);
+					});
+				}
+				return;
+			}
+			if (sync) {
+				var source;
+				try {
+					source = util.fs.readFileSync(filename).toString("utf8");
+				} catch (err) {
+					if (!weak) finish(err);
+					return;
+				}
+				process(filename, source);
+			} else {
+				++queued;
+				self.fetch(filename, function(err, source) {
+					--queued;
+					/* istanbul ignore if */
+					if (!callback) return;
+					if (err) {
+						/* istanbul ignore else */
+						if (!weak) finish(err);
+						else if (!queued) finish(null, self);
+						return;
+					}
+					process(filename, source);
+				});
+			}
+		}
+		var queued = 0;
+		if (util.isString(filename)) filename = [filename];
+		for (var i = 0, resolved; i < filename.length; ++i) if (resolved = self.resolvePath("", filename[i])) fetch(resolved);
+		if (sync) {
+			self.resolveAll();
+			return self;
+		}
+		if (!queued) finish(null, self);
+		return self;
+	};
+	/**
+	* Loads one or multiple .proto or preprocessed .json files into this root namespace and calls the callback.
+	* @function Root#load
+	* @param {string|string[]} filename Names of one or multiple files to load
+	* @param {LoadCallback} callback Callback function
+	* @returns {undefined}
+	* @variation 2
+	*/
+	/**
+	* Loads one or multiple .proto or preprocessed .json files into this root namespace and returns a promise.
+	* @function Root#load
+	* @param {string|string[]} filename Names of one or multiple files to load
+	* @param {IParseOptions} [options] Parse options. Defaults to {@link parse.defaults} when omitted.
+	* @returns {Promise<Root>} Promise
+	* @variation 3
+	*/
+	/**
+	* Synchronously loads one or multiple .proto or preprocessed .json files into this root namespace (node only).
+	* @function Root#loadSync
+	* @param {string|string[]} filename Names of one or multiple files to load
+	* @param {IParseOptions} [options] Parse options. Defaults to {@link parse.defaults} when omitted.
+	* @returns {Root} Root namespace
+	* @throws {Error} If synchronous fetching is not supported (i.e. in browsers) or if a file's syntax is invalid
+	*/
+	Root.prototype.loadSync = function loadSync(filename, options) {
+		if (!util.isNode) throw Error("not supported");
+		return this.load(filename, options, SYNC);
+	};
+	/**
+	* @override
+	*/
+	Root.prototype.resolveAll = function resolveAll() {
+		if (!this._needsRecursiveResolve) return this;
+		if (this.deferred.length) throw Error("unresolvable extensions: " + this.deferred.map(function(field) {
+			return "'extend " + field.extend + "' in " + field.parent.fullName;
+		}).join(", "));
+		return Namespace.prototype.resolveAll.call(this);
+	};
+	var exposeRe = /^[A-Z]/;
+	/**
+	* Handles a deferred declaring extension field by creating a sister field to represent it within its extended type.
+	* @param {Root} root Root instance
+	* @param {Field} field Declaring extension field witin the declaring type
+	* @returns {boolean} `true` if successfully added to the extended type, `false` otherwise
+	* @inner
+	* @ignore
+	*/
+	function tryHandleExtension(root, field) {
+		var extendedType = field.parent.lookup(field.extend);
+		if (extendedType) {
+			var sisterField = new Field(field.fullName, field.id, field.type, field.rule, void 0, field.options);
+			if (extendedType.get(sisterField.name)) return true;
+			sisterField.declaringField = field;
+			field.extensionField = sisterField;
+			extendedType.add(sisterField);
+			return true;
+		}
+		return false;
+	}
+	/**
+	* Called when any object is added to this root or its sub-namespaces.
+	* @param {ReflectionObject} object Object added
+	* @returns {undefined}
+	* @private
+	*/
+	Root.prototype._handleAdd = function _handleAdd(object) {
+		if (object instanceof Field) {
+			if (object.extend !== void 0 && !object.extensionField) {
+				if (!tryHandleExtension(this, object)) this.deferred.push(object);
+			}
+		} else if (object instanceof Enum) {
+			if (exposeRe.test(object.name)) object.parent[object.name] = object.values;
+		} else if (!(object instanceof OneOf)) {
+			if (object instanceof Type) for (var i = 0; i < this.deferred.length;) if (tryHandleExtension(this, this.deferred[i])) this.deferred.splice(i, 1);
+			else ++i;
+			for (var j = 0; j < object.nestedArray.length; ++j) this._handleAdd(object._nestedArray[j]);
+			if (exposeRe.test(object.name)) object.parent[object.name] = object;
+		}
+		if (object instanceof Type || object instanceof Enum || object instanceof Field) this._fullyQualifiedObjects[object.fullName] = object;
+	};
+	/**
+	* Called when any object is removed from this root or its sub-namespaces.
+	* @param {ReflectionObject} object Object removed
+	* @returns {undefined}
+	* @private
+	*/
+	Root.prototype._handleRemove = function _handleRemove(object) {
+		if (object instanceof Field) {
+			if (object.extend !== void 0) if (object.extensionField) {
+				object.extensionField.parent.remove(object.extensionField);
+				object.extensionField = null;
+			} else {
+				var index = this.deferred.indexOf(object);
+				/* istanbul ignore else */
+				if (index > -1) this.deferred.splice(index, 1);
+			}
+		} else if (object instanceof Enum) {
+			if (exposeRe.test(object.name)) delete object.parent[object.name];
+		} else if (object instanceof Namespace) {
+			for (var i = 0; i < object.nestedArray.length; ++i) this._handleRemove(object._nestedArray[i]);
+			if (exposeRe.test(object.name)) delete object.parent[object.name];
+		}
+		delete this._fullyQualifiedObjects[object.fullName];
+	};
+	Root._configure = function(Type_, parse_, common_) {
+		Type = Type_;
+		parse = parse_;
+		common = common_;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/util.js
+var require_util$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	/**
+	* Various utility functions.
+	* @namespace
+	*/
+	var util = module.exports = require_minimal$1();
+	var roots = require_roots$1();
+	var Type, Enum;
+	util.codegen = require_codegen();
+	util.fetch = require_fetch();
+	util.path = require_path();
+	/**
+	* Node's fs module if available.
+	* @type {Object.<string,*>}
+	*/
+	util.fs = util.inquire("fs");
+	/**
+	* Converts an object's values to an array.
+	* @param {Object.<string,*>} object Object to convert
+	* @returns {Array.<*>} Converted array
+	*/
+	util.toArray = function toArray(object) {
+		if (object) {
+			var keys = Object.keys(object), array = new Array(keys.length), index = 0;
+			while (index < keys.length) array[index] = object[keys[index++]];
+			return array;
+		}
+		return [];
+	};
+	/**
+	* Converts an array of keys immediately followed by their respective value to an object, omitting undefined values.
+	* @param {Array.<*>} array Array to convert
+	* @returns {Object.<string,*>} Converted object
+	*/
+	util.toObject = function toObject(array) {
+		var object = {}, index = 0;
+		while (index < array.length) {
+			var key = array[index++], val = array[index++];
+			if (val !== void 0) object[key] = val;
+		}
+		return object;
+	};
+	var safePropBackslashRe = /\\/g, safePropQuoteRe = /"/g;
+	/**
+	* Tests whether the specified name is a reserved word in JS.
+	* @param {string} name Name to test
+	* @returns {boolean} `true` if reserved, otherwise `false`
+	*/
+	util.isReserved = function isReserved(name) {
+		return /^(?:do|if|in|for|let|new|try|var|case|else|enum|eval|false|null|this|true|void|with|break|catch|class|const|super|throw|while|yield|delete|export|import|public|return|static|switch|typeof|default|extends|finally|package|private|continue|debugger|function|arguments|interface|protected|implements|instanceof)$/.test(name);
+	};
+	/**
+	* Returns a safe property accessor for the specified property name.
+	* @param {string} prop Property name
+	* @returns {string} Safe accessor
+	*/
+	util.safeProp = function safeProp(prop) {
+		if (!/^[$\w_]+$/.test(prop) || util.isReserved(prop)) return "[\"" + prop.replace(safePropBackslashRe, "\\\\").replace(safePropQuoteRe, "\\\"") + "\"]";
+		return "." + prop;
+	};
+	/**
+	* Converts the first character of a string to upper case.
+	* @param {string} str String to convert
+	* @returns {string} Converted string
+	*/
+	util.ucFirst = function ucFirst(str) {
+		return str.charAt(0).toUpperCase() + str.substring(1);
+	};
+	var camelCaseRe = /_([a-z])/g;
+	/**
+	* Converts a string to camel case.
+	* @param {string} str String to convert
+	* @returns {string} Converted string
+	*/
+	util.camelCase = function camelCase(str) {
+		return str.substring(0, 1) + str.substring(1).replace(camelCaseRe, function($0, $1) {
+			return $1.toUpperCase();
+		});
+	};
+	/**
+	* Compares reflected fields by id.
+	* @param {Field} a First field
+	* @param {Field} b Second field
+	* @returns {number} Comparison value
+	*/
+	util.compareFieldsById = function compareFieldsById(a, b) {
+		return a.id - b.id;
+	};
+	/**
+	* Decorator helper for types (TypeScript).
+	* @param {Constructor<T>} ctor Constructor function
+	* @param {string} [typeName] Type name, defaults to the constructor's name
+	* @returns {Type} Reflected type
+	* @template T extends Message<T>
+	* @property {Root} root Decorators root
+	*/
+	util.decorateType = function decorateType(ctor, typeName) {
+		/* istanbul ignore if */
+		if (ctor.$type) {
+			if (typeName && ctor.$type.name !== typeName) {
+				util.decorateRoot.remove(ctor.$type);
+				ctor.$type.name = typeName;
+				util.decorateRoot.add(ctor.$type);
+			}
+			return ctor.$type;
+		}
+		/* istanbul ignore next */
+		if (!Type) Type = require_type$1();
+		var type = new Type(typeName || ctor.name);
+		util.decorateRoot.add(type);
+		type.ctor = ctor;
+		Object.defineProperty(ctor, "$type", {
+			value: type,
+			enumerable: false
+		});
+		Object.defineProperty(ctor.prototype, "$type", {
+			value: type,
+			enumerable: false
+		});
+		return type;
+	};
+	var decorateEnumIndex = 0;
+	/**
+	* Decorator helper for enums (TypeScript).
+	* @param {Object} object Enum object
+	* @returns {Enum} Reflected enum
+	*/
+	util.decorateEnum = function decorateEnum(object) {
+		/* istanbul ignore if */
+		if (object.$type) return object.$type;
+		/* istanbul ignore next */
+		if (!Enum) Enum = require_enum$1();
+		var enm = new Enum("Enum" + decorateEnumIndex++, object);
+		util.decorateRoot.add(enm);
+		Object.defineProperty(object, "$type", {
+			value: enm,
+			enumerable: false
+		});
+		return enm;
+	};
+	/**
+	* Sets the value of a property by property path. If a value already exists, it is turned to an array
+	* @param {Object.<string,*>} dst Destination object
+	* @param {string} path dot '.' delimited path of the property to set
+	* @param {Object} value the value to set
+	* @param {boolean|undefined} [ifNotSet] Sets the option only if it isn't currently set
+	* @returns {Object.<string,*>} Destination object
+	*/
+	util.setProperty = function setProperty(dst, path, value, ifNotSet) {
+		function setProp(dst, path, value) {
+			var part = path.shift();
+			if (part === "__proto__" || part === "prototype") return dst;
+			if (path.length > 0) dst[part] = setProp(dst[part] || {}, path, value);
+			else {
+				var prevValue = dst[part];
+				if (prevValue && ifNotSet) return dst;
+				if (prevValue) value = [].concat(prevValue).concat(value);
+				dst[part] = value;
+			}
+			return dst;
+		}
+		if (typeof dst !== "object") throw TypeError("dst must be an object");
+		if (!path) throw TypeError("path must be specified");
+		path = path.split(".");
+		return setProp(dst, path, value);
+	};
+	/**
+	* Decorator root (TypeScript).
+	* @name util.decorateRoot
+	* @type {Root}
+	* @readonly
+	*/
+	Object.defineProperty(util, "decorateRoot", { get: function() {
+		return roots["decorated"] || (roots["decorated"] = new (require_root$1())());
+	} });
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/types.js
+var require_types$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
+	/**
+	* Common type constants.
+	* @namespace
+	*/
+	var types = exports;
+	var util = require_util$1();
+	var s = [
+		"double",
+		"float",
+		"int32",
+		"uint32",
+		"sint32",
+		"fixed32",
+		"sfixed32",
+		"int64",
+		"uint64",
+		"sint64",
+		"fixed64",
+		"sfixed64",
+		"bool",
+		"string",
+		"bytes"
+	];
+	function bake(values, offset) {
+		var i = 0, o = {};
+		offset |= 0;
+		while (i < values.length) o[s[i + offset]] = values[i++];
+		return o;
+	}
+	/**
+	* Basic type wire types.
+	* @type {Object.<string,number>}
+	* @const
+	* @property {number} double=1 Fixed64 wire type
+	* @property {number} float=5 Fixed32 wire type
+	* @property {number} int32=0 Varint wire type
+	* @property {number} uint32=0 Varint wire type
+	* @property {number} sint32=0 Varint wire type
+	* @property {number} fixed32=5 Fixed32 wire type
+	* @property {number} sfixed32=5 Fixed32 wire type
+	* @property {number} int64=0 Varint wire type
+	* @property {number} uint64=0 Varint wire type
+	* @property {number} sint64=0 Varint wire type
+	* @property {number} fixed64=1 Fixed64 wire type
+	* @property {number} sfixed64=1 Fixed64 wire type
+	* @property {number} bool=0 Varint wire type
+	* @property {number} string=2 Ldelim wire type
+	* @property {number} bytes=2 Ldelim wire type
+	*/
+	types.basic = bake([
+		1,
+		5,
+		0,
+		0,
+		0,
+		5,
+		5,
+		0,
+		0,
+		0,
+		1,
+		1,
+		0,
+		2,
+		2
+	]);
+	/**
+	* Basic type defaults.
+	* @type {Object.<string,*>}
+	* @const
+	* @property {number} double=0 Double default
+	* @property {number} float=0 Float default
+	* @property {number} int32=0 Int32 default
+	* @property {number} uint32=0 Uint32 default
+	* @property {number} sint32=0 Sint32 default
+	* @property {number} fixed32=0 Fixed32 default
+	* @property {number} sfixed32=0 Sfixed32 default
+	* @property {number} int64=0 Int64 default
+	* @property {number} uint64=0 Uint64 default
+	* @property {number} sint64=0 Sint32 default
+	* @property {number} fixed64=0 Fixed64 default
+	* @property {number} sfixed64=0 Sfixed64 default
+	* @property {boolean} bool=false Bool default
+	* @property {string} string="" String default
+	* @property {Array.<number>} bytes=Array(0) Bytes default
+	* @property {null} message=null Message default
+	*/
+	types.defaults = bake([
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		false,
+		"",
+		util.emptyArray,
+		null
+	]);
+	/**
+	* Basic long type wire types.
+	* @type {Object.<string,number>}
+	* @const
+	* @property {number} int64=0 Varint wire type
+	* @property {number} uint64=0 Varint wire type
+	* @property {number} sint64=0 Varint wire type
+	* @property {number} fixed64=1 Fixed64 wire type
+	* @property {number} sfixed64=1 Fixed64 wire type
+	*/
+	types.long = bake([
+		0,
+		0,
+		0,
+		1,
+		1
+	], 7);
+	/**
+	* Allowed types for map keys with their associated wire type.
+	* @type {Object.<string,number>}
+	* @const
+	* @property {number} int32=0 Varint wire type
+	* @property {number} uint32=0 Varint wire type
+	* @property {number} sint32=0 Varint wire type
+	* @property {number} fixed32=5 Fixed32 wire type
+	* @property {number} sfixed32=5 Fixed32 wire type
+	* @property {number} int64=0 Varint wire type
+	* @property {number} uint64=0 Varint wire type
+	* @property {number} sint64=0 Varint wire type
+	* @property {number} fixed64=1 Fixed64 wire type
+	* @property {number} sfixed64=1 Fixed64 wire type
+	* @property {number} bool=0 Varint wire type
+	* @property {number} string=2 Ldelim wire type
+	*/
+	types.mapKey = bake([
+		0,
+		0,
+		0,
+		5,
+		5,
+		0,
+		0,
+		0,
+		1,
+		1,
+		0,
+		2
+	], 2);
+	/**
+	* Allowed types for packed repeated fields with their associated wire type.
+	* @type {Object.<string,number>}
+	* @const
+	* @property {number} double=1 Fixed64 wire type
+	* @property {number} float=5 Fixed32 wire type
+	* @property {number} int32=0 Varint wire type
+	* @property {number} uint32=0 Varint wire type
+	* @property {number} sint32=0 Varint wire type
+	* @property {number} fixed32=5 Fixed32 wire type
+	* @property {number} sfixed32=5 Fixed32 wire type
+	* @property {number} int64=0 Varint wire type
+	* @property {number} uint64=0 Varint wire type
+	* @property {number} sint64=0 Varint wire type
+	* @property {number} fixed64=1 Fixed64 wire type
+	* @property {number} sfixed64=1 Fixed64 wire type
+	* @property {number} bool=0 Varint wire type
+	*/
+	types.packed = bake([
+		1,
+		5,
+		0,
+		0,
+		0,
+		5,
+		5,
+		0,
+		0,
+		0,
+		1,
+		1,
+		0
+	]);
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/field.js
+var require_field$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Field;
+	var ReflectionObject = require_object$1();
+	((Field.prototype = Object.create(ReflectionObject.prototype)).constructor = Field).className = "Field";
+	var Enum = require_enum$1(), types = require_types$1(), util = require_util$1();
+	var Type;
+	var ruleRe = /^required|optional|repeated$/;
+	/**
+	* Constructs a new message field instance. Note that {@link MapField|map fields} have their own class.
+	* @name Field
+	* @classdesc Reflected message field.
+	* @extends FieldBase
+	* @constructor
+	* @param {string} name Unique name within its namespace
+	* @param {number} id Unique id within its namespace
+	* @param {string} type Value type
+	* @param {string|Object.<string,*>} [rule="optional"] Field rule
+	* @param {string|Object.<string,*>} [extend] Extended type if different from parent
+	* @param {Object.<string,*>} [options] Declared options
+	*/
+	/**
+	* Constructs a field from a field descriptor.
+	* @param {string} name Field name
+	* @param {IField} json Field descriptor
+	* @returns {Field} Created field
+	* @throws {TypeError} If arguments are invalid
+	*/
+	Field.fromJSON = function fromJSON(name, json) {
+		var field = new Field(name, json.id, json.type, json.rule, json.extend, json.options, json.comment);
+		if (json.edition) field._edition = json.edition;
+		field._defaultEdition = "proto3";
+		return field;
+	};
+	/**
+	* Not an actual constructor. Use {@link Field} instead.
+	* @classdesc Base class of all reflected message fields. This is not an actual class but here for the sake of having consistent type definitions.
+	* @exports FieldBase
+	* @extends ReflectionObject
+	* @constructor
+	* @param {string} name Unique name within its namespace
+	* @param {number} id Unique id within its namespace
+	* @param {string} type Value type
+	* @param {string|Object.<string,*>} [rule="optional"] Field rule
+	* @param {string|Object.<string,*>} [extend] Extended type if different from parent
+	* @param {Object.<string,*>} [options] Declared options
+	* @param {string} [comment] Comment associated with this field
+	*/
+	function Field(name, id, type, rule, extend, options, comment) {
+		if (util.isObject(rule)) {
+			comment = extend;
+			options = rule;
+			rule = extend = void 0;
+		} else if (util.isObject(extend)) {
+			comment = options;
+			options = extend;
+			extend = void 0;
+		}
+		ReflectionObject.call(this, name, options);
+		if (!util.isInteger(id) || id < 0) throw TypeError("id must be a non-negative integer");
+		if (!util.isString(type)) throw TypeError("type must be a string");
+		if (rule !== void 0 && !ruleRe.test(rule = rule.toString().toLowerCase())) throw TypeError("rule must be a string rule");
+		if (extend !== void 0 && !util.isString(extend)) throw TypeError("extend must be a string");
+		/**
+		* Field rule, if any.
+		* @type {string|undefined}
+		*/
+		if (rule === "proto3_optional") rule = "optional";
+		this.rule = rule && rule !== "optional" ? rule : void 0;
+		/**
+		* Field type.
+		* @type {string}
+		*/
+		this.type = type;
+		/**
+		* Unique field id.
+		* @type {number}
+		*/
+		this.id = id;
+		/**
+		* Extended type if different from parent.
+		* @type {string|undefined}
+		*/
+		this.extend = extend || void 0;
+		/**
+		* Whether this field is repeated.
+		* @type {boolean}
+		*/
+		this.repeated = rule === "repeated";
+		/**
+		* Whether this field is a map or not.
+		* @type {boolean}
+		*/
+		this.map = false;
+		/**
+		* Message this field belongs to.
+		* @type {Type|null}
+		*/
+		this.message = null;
+		/**
+		* OneOf this field belongs to, if any,
+		* @type {OneOf|null}
+		*/
+		this.partOf = null;
+		/**
+		* The field type's default value.
+		* @type {*}
+		*/
+		this.typeDefault = null;
+		/**
+		* The field's default value on prototypes.
+		* @type {*}
+		*/
+		this.defaultValue = null;
+		/**
+		* Whether this field's value should be treated as a long.
+		* @type {boolean}
+		*/
+		this.long = util.Long ? types.long[type] !== void 0 : 		/* istanbul ignore next */ false;
+		/**
+		* Whether this field's value is a buffer.
+		* @type {boolean}
+		*/
+		this.bytes = type === "bytes";
+		/**
+		* Resolved type if not a basic type.
+		* @type {Type|Enum|null}
+		*/
+		this.resolvedType = null;
+		/**
+		* Sister-field within the extended type if a declaring extension field.
+		* @type {Field|null}
+		*/
+		this.extensionField = null;
+		/**
+		* Sister-field within the declaring namespace if an extended field.
+		* @type {Field|null}
+		*/
+		this.declaringField = null;
+		/**
+		* Comment for this field.
+		* @type {string|null}
+		*/
+		this.comment = comment;
+	}
+	/**
+	* Determines whether this field is required.
+	* @name Field#required
+	* @type {boolean}
+	* @readonly
+	*/
+	Object.defineProperty(Field.prototype, "required", { get: function() {
+		return this._features.field_presence === "LEGACY_REQUIRED";
+	} });
+	/**
+	* Determines whether this field is not required.
+	* @name Field#optional
+	* @type {boolean}
+	* @readonly
+	*/
+	Object.defineProperty(Field.prototype, "optional", { get: function() {
+		return !this.required;
+	} });
+	/**
+	* Determines whether this field uses tag-delimited encoding.  In proto2 this
+	* corresponded to group syntax.
+	* @name Field#delimited
+	* @type {boolean}
+	* @readonly
+	*/
+	Object.defineProperty(Field.prototype, "delimited", { get: function() {
+		return this.resolvedType instanceof Type && this._features.message_encoding === "DELIMITED";
+	} });
+	/**
+	* Determines whether this field is packed. Only relevant when repeated.
+	* @name Field#packed
+	* @type {boolean}
+	* @readonly
+	*/
+	Object.defineProperty(Field.prototype, "packed", { get: function() {
+		return this._features.repeated_field_encoding === "PACKED";
+	} });
+	/**
+	* Determines whether this field tracks presence.
+	* @name Field#hasPresence
+	* @type {boolean}
+	* @readonly
+	*/
+	Object.defineProperty(Field.prototype, "hasPresence", { get: function() {
+		if (this.repeated || this.map) return false;
+		return this.partOf || this.declaringField || this.extensionField || this._features.field_presence !== "IMPLICIT";
+	} });
+	/**
+	* @override
+	*/
+	Field.prototype.setOption = function setOption(name, value, ifNotSet) {
+		return ReflectionObject.prototype.setOption.call(this, name, value, ifNotSet);
+	};
+	/**
+	* Field descriptor.
+	* @interface IField
+	* @property {string} [rule="optional"] Field rule
+	* @property {string} type Field type
+	* @property {number} id Field id
+	* @property {Object.<string,*>} [options] Field options
+	*/
+	/**
+	* Extension field descriptor.
+	* @interface IExtensionField
+	* @extends IField
+	* @property {string} extend Extended type
+	*/
+	/**
+	* Converts this field to a field descriptor.
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {IField} Field descriptor
+	*/
+	Field.prototype.toJSON = function toJSON(toJSONOptions) {
+		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
+		return util.toObject([
+			"edition",
+			this._editionToJSON(),
+			"rule",
+			this.rule !== "optional" && this.rule || void 0,
+			"type",
+			this.type,
+			"id",
+			this.id,
+			"extend",
+			this.extend,
+			"options",
+			this.options,
+			"comment",
+			keepComments ? this.comment : void 0
+		]);
+	};
+	/**
+	* Resolves this field's type references.
+	* @returns {Field} `this`
+	* @throws {Error} If any reference cannot be resolved
+	*/
+	Field.prototype.resolve = function resolve() {
+		if (this.resolved) return this;
+		if ((this.typeDefault = types.defaults[this.type]) === void 0) {
+			this.resolvedType = (this.declaringField ? this.declaringField.parent : this.parent).lookupTypeOrEnum(this.type);
+			if (this.resolvedType instanceof Type) this.typeDefault = null;
+			else this.typeDefault = this.resolvedType.values[Object.keys(this.resolvedType.values)[0]];
+		} else if (this.options && this.options.proto3_optional) this.typeDefault = null;
+		if (this.options && this.options["default"] != null) {
+			this.typeDefault = this.options["default"];
+			if (this.resolvedType instanceof Enum && typeof this.typeDefault === "string") this.typeDefault = this.resolvedType.values[this.typeDefault];
+		}
+		if (this.options) {
+			if (this.options.packed !== void 0 && this.resolvedType && !(this.resolvedType instanceof Enum)) delete this.options.packed;
+			if (!Object.keys(this.options).length) this.options = void 0;
+		}
+		if (this.long) {
+			this.typeDefault = util.Long.fromNumber(this.typeDefault, this.type.charAt(0) === "u");
+			/* istanbul ignore else */
+			if (Object.freeze) Object.freeze(this.typeDefault);
+		} else if (this.bytes && typeof this.typeDefault === "string") {
+			var buf;
+			if (util.base64.test(this.typeDefault)) util.base64.decode(this.typeDefault, buf = util.newBuffer(util.base64.length(this.typeDefault)), 0);
+			else util.utf8.write(this.typeDefault, buf = util.newBuffer(util.utf8.length(this.typeDefault)), 0);
+			this.typeDefault = buf;
+		}
+		if (this.map) this.defaultValue = util.emptyObject;
+		else if (this.repeated) this.defaultValue = util.emptyArray;
+		else this.defaultValue = this.typeDefault;
+		if (this.parent instanceof Type) this.parent.ctor.prototype[this.name] = this.defaultValue;
+		return ReflectionObject.prototype.resolve.call(this);
+	};
+	/**
+	* Infers field features from legacy syntax that may have been specified differently.
+	* in older editions.
+	* @param {string|undefined} edition The edition this proto is on, or undefined if pre-editions
+	* @returns {object} The feature values to override
+	*/
+	Field.prototype._inferLegacyProtoFeatures = function _inferLegacyProtoFeatures(edition) {
+		if (edition !== "proto2" && edition !== "proto3") return {};
+		var features = {};
+		if (this.rule === "required") features.field_presence = "LEGACY_REQUIRED";
+		if (this.parent && types.defaults[this.type] === void 0) {
+			var type = this.parent.get(this.type.split(".").pop());
+			if (type && type instanceof Type && type.group) features.message_encoding = "DELIMITED";
+		}
+		if (this.getOption("packed") === true) features.repeated_field_encoding = "PACKED";
+		else if (this.getOption("packed") === false) features.repeated_field_encoding = "EXPANDED";
+		return features;
+	};
+	/**
+	* @override
+	*/
+	Field.prototype._resolveFeatures = function _resolveFeatures(edition) {
+		return ReflectionObject.prototype._resolveFeatures.call(this, this._edition || edition);
+	};
+	/**
+	* Decorator function as returned by {@link Field.d} and {@link MapField.d} (TypeScript).
+	* @typedef FieldDecorator
+	* @type {function}
+	* @param {Object} prototype Target prototype
+	* @param {string} fieldName Field name
+	* @returns {undefined}
+	*/
+	/**
+	* Field decorator (TypeScript).
+	* @name Field.d
+	* @function
+	* @param {number} fieldId Field id
+	* @param {"double"|"float"|"int32"|"uint32"|"sint32"|"fixed32"|"sfixed32"|"int64"|"uint64"|"sint64"|"fixed64"|"sfixed64"|"string"|"bool"|"bytes"|Object} fieldType Field type
+	* @param {"optional"|"required"|"repeated"} [fieldRule="optional"] Field rule
+	* @param {T} [defaultValue] Default value
+	* @returns {FieldDecorator} Decorator function
+	* @template T extends number | number[] | Long | Long[] | string | string[] | boolean | boolean[] | Uint8Array | Uint8Array[] | Buffer | Buffer[]
+	*/
+	Field.d = function decorateField(fieldId, fieldType, fieldRule, defaultValue) {
+		if (typeof fieldType === "function") fieldType = util.decorateType(fieldType).name;
+		else if (fieldType && typeof fieldType === "object") fieldType = util.decorateEnum(fieldType).name;
+		return function fieldDecorator(prototype, fieldName) {
+			util.decorateType(prototype.constructor).add(new Field(fieldName, fieldId, fieldType, fieldRule, { "default": defaultValue }));
+		};
+	};
+	/**
+	* Field decorator (TypeScript).
+	* @name Field.d
+	* @function
+	* @param {number} fieldId Field id
+	* @param {Constructor<T>|string} fieldType Field type
+	* @param {"optional"|"required"|"repeated"} [fieldRule="optional"] Field rule
+	* @returns {FieldDecorator} Decorator function
+	* @template T extends Message<T>
+	* @variation 2
+	*/
+	Field._configure = function configure(Type_) {
+		Type = Type_;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/oneof.js
+var require_oneof$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = OneOf;
+	var ReflectionObject = require_object$1();
+	((OneOf.prototype = Object.create(ReflectionObject.prototype)).constructor = OneOf).className = "OneOf";
+	var Field = require_field$1(), util = require_util$1();
+	/**
+	* Constructs a new oneof instance.
+	* @classdesc Reflected oneof.
+	* @extends ReflectionObject
+	* @constructor
+	* @param {string} name Oneof name
+	* @param {string[]|Object.<string,*>} [fieldNames] Field names
+	* @param {Object.<string,*>} [options] Declared options
+	* @param {string} [comment] Comment associated with this field
+	*/
+	function OneOf(name, fieldNames, options, comment) {
+		if (!Array.isArray(fieldNames)) {
+			options = fieldNames;
+			fieldNames = void 0;
+		}
+		ReflectionObject.call(this, name, options);
+		/* istanbul ignore if */
+		if (!(fieldNames === void 0 || Array.isArray(fieldNames))) throw TypeError("fieldNames must be an Array");
+		/**
+		* Field names that belong to this oneof.
+		* @type {string[]}
+		*/
+		this.oneof = fieldNames || [];
+		/**
+		* Fields that belong to this oneof as an array for iteration.
+		* @type {Field[]}
+		* @readonly
+		*/
+		this.fieldsArray = [];
+		/**
+		* Comment for this field.
+		* @type {string|null}
+		*/
+		this.comment = comment;
+	}
+	/**
+	* Oneof descriptor.
+	* @interface IOneOf
+	* @property {Array.<string>} oneof Oneof field names
+	* @property {Object.<string,*>} [options] Oneof options
+	*/
+	/**
+	* Constructs a oneof from a oneof descriptor.
+	* @param {string} name Oneof name
+	* @param {IOneOf} json Oneof descriptor
+	* @returns {OneOf} Created oneof
+	* @throws {TypeError} If arguments are invalid
+	*/
+	OneOf.fromJSON = function fromJSON(name, json) {
+		return new OneOf(name, json.oneof, json.options, json.comment);
+	};
+	/**
+	* Converts this oneof to a oneof descriptor.
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {IOneOf} Oneof descriptor
+	*/
+	OneOf.prototype.toJSON = function toJSON(toJSONOptions) {
+		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
+		return util.toObject([
+			"options",
+			this.options,
+			"oneof",
+			this.oneof,
+			"comment",
+			keepComments ? this.comment : void 0
+		]);
+	};
+	/**
+	* Adds the fields of the specified oneof to the parent if not already done so.
+	* @param {OneOf} oneof The oneof
+	* @returns {undefined}
+	* @inner
+	* @ignore
+	*/
+	function addFieldsToParent(oneof) {
+		if (oneof.parent) {
+			for (var i = 0; i < oneof.fieldsArray.length; ++i) if (!oneof.fieldsArray[i].parent) oneof.parent.add(oneof.fieldsArray[i]);
+		}
+	}
+	/**
+	* Adds a field to this oneof and removes it from its current parent, if any.
+	* @param {Field} field Field to add
+	* @returns {OneOf} `this`
+	*/
+	OneOf.prototype.add = function add(field) {
+		/* istanbul ignore if */
+		if (!(field instanceof Field)) throw TypeError("field must be a Field");
+		if (field.parent && field.parent !== this.parent) field.parent.remove(field);
+		this.oneof.push(field.name);
+		this.fieldsArray.push(field);
+		field.partOf = this;
+		addFieldsToParent(this);
+		return this;
+	};
+	/**
+	* Removes a field from this oneof and puts it back to the oneof's parent.
+	* @param {Field} field Field to remove
+	* @returns {OneOf} `this`
+	*/
+	OneOf.prototype.remove = function remove(field) {
+		/* istanbul ignore if */
+		if (!(field instanceof Field)) throw TypeError("field must be a Field");
+		var index = this.fieldsArray.indexOf(field);
+		/* istanbul ignore if */
+		if (index < 0) throw Error(field + " is not a member of " + this);
+		this.fieldsArray.splice(index, 1);
+		index = this.oneof.indexOf(field.name);
+		/* istanbul ignore else */
+		if (index > -1) this.oneof.splice(index, 1);
+		field.partOf = null;
+		return this;
+	};
+	/**
+	* @override
+	*/
+	OneOf.prototype.onAdd = function onAdd(parent) {
+		ReflectionObject.prototype.onAdd.call(this, parent);
+		var self = this;
+		for (var i = 0; i < this.oneof.length; ++i) {
+			var field = parent.get(this.oneof[i]);
+			if (field && !field.partOf) {
+				field.partOf = self;
+				self.fieldsArray.push(field);
+			}
+		}
+		addFieldsToParent(this);
+	};
+	/**
+	* @override
+	*/
+	OneOf.prototype.onRemove = function onRemove(parent) {
+		for (var i = 0, field; i < this.fieldsArray.length; ++i) if ((field = this.fieldsArray[i]).parent) field.parent.remove(field);
+		ReflectionObject.prototype.onRemove.call(this, parent);
+	};
+	/**
+	* Determines whether this field corresponds to a synthetic oneof created for
+	* a proto3 optional field.  No behavioral logic should depend on this, but it
+	* can be relevant for reflection.
+	* @name OneOf#isProto3Optional
+	* @type {boolean}
+	* @readonly
+	*/
+	Object.defineProperty(OneOf.prototype, "isProto3Optional", { get: function() {
+		if (this.fieldsArray == null || this.fieldsArray.length !== 1) return false;
+		var field = this.fieldsArray[0];
+		return field.options != null && field.options["proto3_optional"] === true;
+	} });
+	/**
+	* Decorator function as returned by {@link OneOf.d} (TypeScript).
+	* @typedef OneOfDecorator
+	* @type {function}
+	* @param {Object} prototype Target prototype
+	* @param {string} oneofName OneOf name
+	* @returns {undefined}
+	*/
+	/**
+	* OneOf decorator (TypeScript).
+	* @function
+	* @param {...string} fieldNames Field names
+	* @returns {OneOfDecorator} Decorator function
+	* @template T extends string
+	*/
+	OneOf.d = function decorateOneOf() {
+		var fieldNames = new Array(arguments.length), index = 0;
+		while (index < arguments.length) fieldNames[index] = arguments[index++];
+		return function oneOfDecorator(prototype, oneofName) {
+			util.decorateType(prototype.constructor).add(new OneOf(oneofName, fieldNames));
+			Object.defineProperty(prototype, oneofName, {
+				get: util.oneOfGetter(fieldNames),
+				set: util.oneOfSetter(fieldNames)
+			});
+		};
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/object.js
+var require_object$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = ReflectionObject;
+	ReflectionObject.className = "ReflectionObject";
+	const OneOf = require_oneof$1();
+	var util = require_util$1();
+	var Root;
+	var editions2024Defaults = {
+		enum_type: "OPEN",
+		field_presence: "EXPLICIT",
+		json_format: "ALLOW",
+		message_encoding: "LENGTH_PREFIXED",
+		repeated_field_encoding: "PACKED",
+		utf8_validation: "VERIFY",
+		enforce_naming_style: "STYLE2024",
+		default_symbol_visibility: "EXPORT_TOP_LEVEL"
+	};
+	var editions2023Defaults = {
+		enum_type: "OPEN",
+		field_presence: "EXPLICIT",
+		json_format: "ALLOW",
+		message_encoding: "LENGTH_PREFIXED",
+		repeated_field_encoding: "PACKED",
+		utf8_validation: "VERIFY",
+		enforce_naming_style: "STYLE_LEGACY",
+		default_symbol_visibility: "EXPORT_ALL"
+	};
+	var proto2Defaults = {
+		enum_type: "CLOSED",
+		field_presence: "EXPLICIT",
+		json_format: "LEGACY_BEST_EFFORT",
+		message_encoding: "LENGTH_PREFIXED",
+		repeated_field_encoding: "EXPANDED",
+		utf8_validation: "NONE",
+		enforce_naming_style: "STYLE_LEGACY",
+		default_symbol_visibility: "EXPORT_ALL"
+	};
+	var proto3Defaults = {
+		enum_type: "OPEN",
+		field_presence: "IMPLICIT",
+		json_format: "ALLOW",
+		message_encoding: "LENGTH_PREFIXED",
+		repeated_field_encoding: "PACKED",
+		utf8_validation: "VERIFY",
+		enforce_naming_style: "STYLE_LEGACY",
+		default_symbol_visibility: "EXPORT_ALL"
+	};
+	/**
+	* Constructs a new reflection object instance.
+	* @classdesc Base class of all reflection objects.
+	* @constructor
+	* @param {string} name Object name
+	* @param {Object.<string,*>} [options] Declared options
+	* @abstract
+	*/
+	function ReflectionObject(name, options) {
+		if (!util.isString(name)) throw TypeError("name must be a string");
+		if (options && !util.isObject(options)) throw TypeError("options must be an object");
+		/**
+		* Options.
+		* @type {Object.<string,*>|undefined}
+		*/
+		this.options = options;
+		/**
+		* Parsed Options.
+		* @type {Array.<Object.<string,*>>|undefined}
+		*/
+		this.parsedOptions = null;
+		/**
+		* Unique name within its namespace.
+		* @type {string}
+		*/
+		this.name = name;
+		/**
+		* The edition specified for this object.  Only relevant for top-level objects.
+		* @type {string}
+		* @private
+		*/
+		this._edition = null;
+		/**
+		* The default edition to use for this object if none is specified.  For legacy reasons,
+		* this is proto2 except in the JSON parsing case where it was proto3.
+		* @type {string}
+		* @private
+		*/
+		this._defaultEdition = "proto2";
+		/**
+		* Resolved Features.
+		* @type {object}
+		* @private
+		*/
+		this._features = {};
+		/**
+		* Whether or not features have been resolved.
+		* @type {boolean}
+		* @private
+		*/
+		this._featuresResolved = false;
+		/**
+		* Parent namespace.
+		* @type {Namespace|null}
+		*/
+		this.parent = null;
+		/**
+		* Whether already resolved or not.
+		* @type {boolean}
+		*/
+		this.resolved = false;
+		/**
+		* Comment text, if any.
+		* @type {string|null}
+		*/
+		this.comment = null;
+		/**
+		* Defining file name.
+		* @type {string|null}
+		*/
+		this.filename = null;
+	}
+	Object.defineProperties(ReflectionObject.prototype, {
+		/**
+		* Reference to the root namespace.
+		* @name ReflectionObject#root
+		* @type {Root}
+		* @readonly
+		*/
+		root: { get: function() {
+			var ptr = this;
+			while (ptr.parent !== null) ptr = ptr.parent;
+			return ptr;
+		} },
+		/**
+		* Full name including leading dot.
+		* @name ReflectionObject#fullName
+		* @type {string}
+		* @readonly
+		*/
+		fullName: { get: function() {
+			var path = [this.name], ptr = this.parent;
+			while (ptr) {
+				path.unshift(ptr.name);
+				ptr = ptr.parent;
+			}
+			return path.join(".");
+		} }
+	});
+	/**
+	* Converts this reflection object to its descriptor representation.
+	* @returns {Object.<string,*>} Descriptor
+	* @abstract
+	*/
+	ReflectionObject.prototype.toJSON = function toJSON() {
+		throw Error();
+	};
+	/**
+	* Called when this object is added to a parent.
+	* @param {ReflectionObject} parent Parent added to
+	* @returns {undefined}
+	*/
+	ReflectionObject.prototype.onAdd = function onAdd(parent) {
+		if (this.parent && this.parent !== parent) this.parent.remove(this);
+		this.parent = parent;
+		this.resolved = false;
+		var root = parent.root;
+		if (root instanceof Root) root._handleAdd(this);
+	};
+	/**
+	* Called when this object is removed from a parent.
+	* @param {ReflectionObject} parent Parent removed from
+	* @returns {undefined}
+	*/
+	ReflectionObject.prototype.onRemove = function onRemove(parent) {
+		var root = parent.root;
+		if (root instanceof Root) root._handleRemove(this);
+		this.parent = null;
+		this.resolved = false;
+	};
+	/**
+	* Resolves this objects type references.
+	* @returns {ReflectionObject} `this`
+	*/
+	ReflectionObject.prototype.resolve = function resolve() {
+		if (this.resolved) return this;
+		if (this.root instanceof Root) this.resolved = true;
+		return this;
+	};
+	/**
+	* Resolves this objects editions features.
+	* @param {string} edition The edition we're currently resolving for.
+	* @returns {ReflectionObject} `this`
+	*/
+	ReflectionObject.prototype._resolveFeaturesRecursive = function _resolveFeaturesRecursive(edition) {
+		return this._resolveFeatures(this._edition || edition);
+	};
+	/**
+	* Resolves child features from parent features
+	* @param {string} edition The edition we're currently resolving for.
+	* @returns {undefined}
+	*/
+	ReflectionObject.prototype._resolveFeatures = function _resolveFeatures(edition) {
+		if (this._featuresResolved) return;
+		var defaults = {};
+		/* istanbul ignore if */
+		if (!edition) throw new Error("Unknown edition for " + this.fullName);
+		var protoFeatures = Object.assign(this.options ? Object.assign({}, this.options.features) : {}, this._inferLegacyProtoFeatures(edition));
+		if (this._edition) {
+			/* istanbul ignore else */
+			if (edition === "proto2") defaults = Object.assign({}, proto2Defaults);
+			else if (edition === "proto3") defaults = Object.assign({}, proto3Defaults);
+			else if (edition === "2023") defaults = Object.assign({}, editions2023Defaults);
+			else if (edition === "2024") defaults = Object.assign({}, editions2024Defaults);
+			else throw new Error("Unknown edition: " + edition);
+			this._features = Object.assign(defaults, protoFeatures || {});
+			this._featuresResolved = true;
+			return;
+		}
+		/* istanbul ignore else */
+		if (this.partOf instanceof OneOf) {
+			var lexicalParentFeaturesCopy = Object.assign({}, this.partOf._features);
+			this._features = Object.assign(lexicalParentFeaturesCopy, protoFeatures || {});
+		} else if (this.declaringField) {} else if (this.parent) {
+			var parentFeaturesCopy = Object.assign({}, this.parent._features);
+			this._features = Object.assign(parentFeaturesCopy, protoFeatures || {});
+		} else throw new Error("Unable to find a parent for " + this.fullName);
+		if (this.extensionField) this.extensionField._features = this._features;
+		this._featuresResolved = true;
+	};
+	/**
+	* Infers features from legacy syntax that may have been specified differently.
+	* in older editions.
+	* @param {string|undefined} edition The edition this proto is on, or undefined if pre-editions
+	* @returns {object} The feature values to override
+	*/
+	ReflectionObject.prototype._inferLegacyProtoFeatures = function _inferLegacyProtoFeatures() {
+		return {};
+	};
+	/**
+	* Gets an option value.
+	* @param {string} name Option name
+	* @returns {*} Option value or `undefined` if not set
+	*/
+	ReflectionObject.prototype.getOption = function getOption(name) {
+		if (this.options) return this.options[name];
+	};
+	/**
+	* Sets an option.
+	* @param {string} name Option name
+	* @param {*} value Option value
+	* @param {boolean|undefined} [ifNotSet] Sets the option only if it isn't currently set
+	* @returns {ReflectionObject} `this`
+	*/
+	ReflectionObject.prototype.setOption = function setOption(name, value, ifNotSet) {
+		if (!this.options) this.options = {};
+		if (/^features\./.test(name)) util.setProperty(this.options, name, value, ifNotSet);
+		else if (!ifNotSet || this.options[name] === void 0) {
+			if (this.getOption(name) !== value) this.resolved = false;
+			this.options[name] = value;
+		}
+		return this;
+	};
+	/**
+	* Sets a parsed option.
+	* @param {string} name parsed Option name
+	* @param {*} value Option value
+	* @param {string} propName dot '.' delimited full path of property within the option to set. if undefined\empty, will add a new option with that value
+	* @returns {ReflectionObject} `this`
+	*/
+	ReflectionObject.prototype.setParsedOption = function setParsedOption(name, value, propName) {
+		if (!this.parsedOptions) this.parsedOptions = [];
+		var parsedOptions = this.parsedOptions;
+		if (propName) {
+			var opt = parsedOptions.find(function(opt) {
+				return Object.prototype.hasOwnProperty.call(opt, name);
+			});
+			if (opt) {
+				var newValue = opt[name];
+				util.setProperty(newValue, propName, value);
+			} else {
+				opt = {};
+				opt[name] = util.setProperty({}, propName, value);
+				parsedOptions.push(opt);
+			}
+		} else {
+			var newOpt = {};
+			newOpt[name] = value;
+			parsedOptions.push(newOpt);
+		}
+		return this;
+	};
+	/**
+	* Sets multiple options.
+	* @param {Object.<string,*>} options Options to set
+	* @param {boolean} [ifNotSet] Sets an option only if it isn't currently set
+	* @returns {ReflectionObject} `this`
+	*/
+	ReflectionObject.prototype.setOptions = function setOptions(options, ifNotSet) {
+		if (options) for (var keys = Object.keys(options), i = 0; i < keys.length; ++i) this.setOption(keys[i], options[keys[i]], ifNotSet);
+		return this;
+	};
+	/**
+	* Converts this instance to its string representation.
+	* @returns {string} Class name[, space, full name]
+	*/
+	ReflectionObject.prototype.toString = function toString() {
+		var className = this.constructor.className, fullName = this.fullName;
+		if (fullName.length) return className + " " + fullName;
+		return className;
+	};
+	/**
+	* Converts the edition this object is pinned to for JSON format.
+	* @returns {string|undefined} The edition string for JSON representation
+	*/
+	ReflectionObject.prototype._editionToJSON = function _editionToJSON() {
+		if (!this._edition || this._edition === "proto3") return;
+		return this._edition;
+	};
+	ReflectionObject._configure = function(Root_) {
+		Root = Root_;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/enum.js
+var require_enum$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = Enum;
+	var ReflectionObject = require_object$1();
+	((Enum.prototype = Object.create(ReflectionObject.prototype)).constructor = Enum).className = "Enum";
+	var Namespace = require_namespace$1(), util = require_util$1();
+	/**
+	* Constructs a new enum instance.
+	* @classdesc Reflected enum.
+	* @extends ReflectionObject
+	* @constructor
+	* @param {string} name Unique name within its namespace
+	* @param {Object.<string,number>} [values] Enum values as an object, by name
+	* @param {Object.<string,*>} [options] Declared options
+	* @param {string} [comment] The comment for this enum
+	* @param {Object.<string,string>} [comments] The value comments for this enum
+	* @param {Object.<string,Object<string,*>>|undefined} [valuesOptions] The value options for this enum
+	*/
+	function Enum(name, values, options, comment, comments, valuesOptions) {
+		ReflectionObject.call(this, name, options);
+		if (values && typeof values !== "object") throw TypeError("values must be an object");
+		/**
+		* Enum values by id.
+		* @type {Object.<number,string>}
+		*/
+		this.valuesById = {};
+		/**
+		* Enum values by name.
+		* @type {Object.<string,number>}
+		*/
+		this.values = Object.create(this.valuesById);
+		/**
+		* Enum comment text.
+		* @type {string|null}
+		*/
+		this.comment = comment;
+		/**
+		* Value comment texts, if any.
+		* @type {Object.<string,string>}
+		*/
+		this.comments = comments || {};
+		/**
+		* Values options, if any
+		* @type {Object<string, Object<string, *>>|undefined}
+		*/
+		this.valuesOptions = valuesOptions;
+		/**
+		* Resolved values features, if any
+		* @type {Object<string, Object<string, *>>|undefined}
+		*/
+		this._valuesFeatures = {};
+		/**
+		* Reserved ranges, if any.
+		* @type {Array.<number[]|string>}
+		*/
+		this.reserved = void 0;
+		if (values) {
+			for (var keys = Object.keys(values), i = 0; i < keys.length; ++i) if (typeof values[keys[i]] === "number") this.valuesById[this.values[keys[i]] = values[keys[i]]] = keys[i];
+		}
+	}
+	/**
+	* @override
+	*/
+	Enum.prototype._resolveFeatures = function _resolveFeatures(edition) {
+		edition = this._edition || edition;
+		ReflectionObject.prototype._resolveFeatures.call(this, edition);
+		Object.keys(this.values).forEach((key) => {
+			var parentFeaturesCopy = Object.assign({}, this._features);
+			this._valuesFeatures[key] = Object.assign(parentFeaturesCopy, this.valuesOptions && this.valuesOptions[key] && this.valuesOptions[key].features);
+		});
+		return this;
+	};
+	/**
+	* Enum descriptor.
+	* @interface IEnum
+	* @property {Object.<string,number>} values Enum values
+	* @property {Object.<string,*>} [options] Enum options
+	*/
+	/**
+	* Constructs an enum from an enum descriptor.
+	* @param {string} name Enum name
+	* @param {IEnum} json Enum descriptor
+	* @returns {Enum} Created enum
+	* @throws {TypeError} If arguments are invalid
+	*/
+	Enum.fromJSON = function fromJSON(name, json) {
+		var enm = new Enum(name, json.values, json.options, json.comment, json.comments);
+		enm.reserved = json.reserved;
+		if (json.edition) enm._edition = json.edition;
+		enm._defaultEdition = "proto3";
+		return enm;
+	};
+	/**
+	* Converts this enum to an enum descriptor.
+	* @param {IToJSONOptions} [toJSONOptions] JSON conversion options
+	* @returns {IEnum} Enum descriptor
+	*/
+	Enum.prototype.toJSON = function toJSON(toJSONOptions) {
+		var keepComments = toJSONOptions ? Boolean(toJSONOptions.keepComments) : false;
+		return util.toObject([
+			"edition",
+			this._editionToJSON(),
+			"options",
+			this.options,
+			"valuesOptions",
+			this.valuesOptions,
+			"values",
+			this.values,
+			"reserved",
+			this.reserved && this.reserved.length ? this.reserved : void 0,
+			"comment",
+			keepComments ? this.comment : void 0,
+			"comments",
+			keepComments ? this.comments : void 0
+		]);
+	};
+	/**
+	* Adds a value to this enum.
+	* @param {string} name Value name
+	* @param {number} id Value id
+	* @param {string} [comment] Comment, if any
+	* @param {Object.<string, *>|undefined} [options] Options, if any
+	* @returns {Enum} `this`
+	* @throws {TypeError} If arguments are invalid
+	* @throws {Error} If there is already a value with this name or id
+	*/
+	Enum.prototype.add = function add(name, id, comment, options) {
+		if (!util.isString(name)) throw TypeError("name must be a string");
+		if (!util.isInteger(id)) throw TypeError("id must be an integer");
+		if (this.values[name] !== void 0) throw Error("duplicate name '" + name + "' in " + this);
+		if (this.isReservedId(id)) throw Error("id " + id + " is reserved in " + this);
+		if (this.isReservedName(name)) throw Error("name '" + name + "' is reserved in " + this);
+		if (this.valuesById[id] !== void 0) {
+			if (!(this.options && this.options.allow_alias)) throw Error("duplicate id " + id + " in " + this);
+			this.values[name] = id;
+		} else this.valuesById[this.values[name] = id] = name;
+		if (options) {
+			if (this.valuesOptions === void 0) this.valuesOptions = {};
+			this.valuesOptions[name] = options || null;
+		}
+		this.comments[name] = comment || null;
+		return this;
+	};
+	/**
+	* Removes a value from this enum
+	* @param {string} name Value name
+	* @returns {Enum} `this`
+	* @throws {TypeError} If arguments are invalid
+	* @throws {Error} If `name` is not a name of this enum
+	*/
+	Enum.prototype.remove = function remove(name) {
+		if (!util.isString(name)) throw TypeError("name must be a string");
+		var val = this.values[name];
+		if (val == null) throw Error("name '" + name + "' does not exist in " + this);
+		delete this.valuesById[val];
+		delete this.values[name];
+		delete this.comments[name];
+		if (this.valuesOptions) delete this.valuesOptions[name];
+		return this;
+	};
+	/**
+	* Tests if the specified id is reserved.
+	* @param {number} id Id to test
+	* @returns {boolean} `true` if reserved, otherwise `false`
+	*/
+	Enum.prototype.isReservedId = function isReservedId(id) {
+		return Namespace.isReservedId(this.reserved, id);
+	};
+	/**
+	* Tests if the specified name is reserved.
+	* @param {string} name Name to test
+	* @returns {boolean} `true` if reserved, otherwise `false`
+	*/
+	Enum.prototype.isReservedName = function isReservedName(name) {
+		return Namespace.isReservedName(this.reserved, name);
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/encoder.js
+var require_encoder$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = encoder;
+	var Enum = require_enum$1(), types = require_types$1(), util = require_util$1();
+	/**
+	* Generates a partial message type encoder.
+	* @param {Codegen} gen Codegen instance
+	* @param {Field} field Reflected field
+	* @param {number} fieldIndex Field index
+	* @param {string} ref Variable reference
+	* @returns {Codegen} Codegen instance
+	* @ignore
+	*/
+	function genTypePartial(gen, field, fieldIndex, ref) {
+		return field.delimited ? gen("types[%i].encode(%s,w.uint32(%i)).uint32(%i)", fieldIndex, ref, (field.id << 3 | 3) >>> 0, (field.id << 3 | 4) >>> 0) : gen("types[%i].encode(%s,w.uint32(%i).fork()).ldelim()", fieldIndex, ref, (field.id << 3 | 2) >>> 0);
+	}
+	/**
+	* Generates an encoder specific to the specified message type.
+	* @param {Type} mtype Message type
+	* @returns {Codegen} Codegen instance
+	*/
+	function encoder(mtype) {
+		var gen = util.codegen(["m", "w"], mtype.name + "$encode")("if(!w)")("w=Writer.create()");
+		var i, ref;
+		var fields = mtype.fieldsArray.slice().sort(util.compareFieldsById);
+		for (var i = 0; i < fields.length; ++i) {
+			var field = fields[i].resolve(), index = mtype._fieldsArray.indexOf(field), type = field.resolvedType instanceof Enum ? "int32" : field.type, wireType = types.basic[type];
+			ref = "m" + util.safeProp(field.name);
+			if (field.map) {
+				gen("if(%s!=null&&Object.hasOwnProperty.call(m,%j)){", ref, field.name)("for(var ks=Object.keys(%s),i=0;i<ks.length;++i){", ref)("w.uint32(%i).fork().uint32(%i).%s(ks[i])", (field.id << 3 | 2) >>> 0, 8 | types.mapKey[field.keyType], field.keyType);
+				if (wireType === void 0) gen("types[%i].encode(%s[ks[i]],w.uint32(18).fork()).ldelim().ldelim()", index, ref);
+				else gen(".uint32(%i).%s(%s[ks[i]]).ldelim()", 16 | wireType, type, ref);
+				gen("}")("}");
+			} else if (field.repeated) {
+				gen("if(%s!=null&&%s.length){", ref, ref);
+				if (field.packed && types.packed[type] !== void 0) gen("w.uint32(%i).fork()", (field.id << 3 | 2) >>> 0)("for(var i=0;i<%s.length;++i)", ref)("w.%s(%s[i])", type, ref)("w.ldelim()");
+				else {
+					gen("for(var i=0;i<%s.length;++i)", ref);
+					if (wireType === void 0) genTypePartial(gen, field, index, ref + "[i]");
+					else gen("w.uint32(%i).%s(%s[i])", (field.id << 3 | wireType) >>> 0, type, ref);
+				}
+				gen("}");
+			} else {
+				if (field.optional) gen("if(%s!=null&&Object.hasOwnProperty.call(m,%j))", ref, field.name);
+				if (wireType === void 0) genTypePartial(gen, field, index, ref);
+				else gen("w.uint32(%i).%s(%s)", (field.id << 3 | wireType) >>> 0, type, ref);
+			}
+		}
+		return gen("return w");
+	}
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/index-light.js
+var require_index_light$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	var protobuf = module.exports = require_index_minimal$1();
+	protobuf.build = "light";
+	/**
+	* A node-style callback as used by {@link load} and {@link Root#load}.
+	* @typedef LoadCallback
+	* @type {function}
+	* @param {Error|null} error Error, if any, otherwise `null`
+	* @param {Root} [root] Root, if there hasn't been an error
+	* @returns {undefined}
+	*/
+	/**
+	* Loads one or multiple .proto or preprocessed .json files into a common root namespace and calls the callback.
+	* @param {string|string[]} filename One or multiple files to load
+	* @param {Root} root Root namespace, defaults to create a new one if omitted.
+	* @param {LoadCallback} callback Callback function
+	* @returns {undefined}
+	* @see {@link Root#load}
+	*/
+	function load(filename, root, callback) {
+		if (typeof root === "function") {
+			callback = root;
+			root = new protobuf.Root();
+		} else if (!root) root = new protobuf.Root();
+		return root.load(filename, callback);
+	}
+	/**
+	* Loads one or multiple .proto or preprocessed .json files into a common root namespace and calls the callback.
+	* @name load
+	* @function
+	* @param {string|string[]} filename One or multiple files to load
+	* @param {LoadCallback} callback Callback function
+	* @returns {undefined}
+	* @see {@link Root#load}
+	* @variation 2
+	*/
+	/**
+	* Loads one or multiple .proto or preprocessed .json files into a common root namespace and returns a promise.
+	* @name load
+	* @function
+	* @param {string|string[]} filename One or multiple files to load
+	* @param {Root} [root] Root namespace, defaults to create a new one if omitted.
+	* @returns {Promise<Root>} Promise
+	* @see {@link Root#load}
+	* @variation 3
+	*/
+	protobuf.load = load;
+	/**
+	* Synchronously loads one or multiple .proto or preprocessed .json files into a common root namespace (node only).
+	* @param {string|string[]} filename One or multiple files to load
+	* @param {Root} [root] Root namespace, defaults to create a new one if omitted.
+	* @returns {Root} Root namespace
+	* @throws {Error} If synchronous fetching is not supported (i.e. in browsers) or if a file's syntax is invalid
+	* @see {@link Root#loadSync}
+	*/
+	function loadSync(filename, root) {
+		if (!root) root = new protobuf.Root();
+		return root.loadSync(filename);
+	}
+	protobuf.loadSync = loadSync;
+	protobuf.encoder = require_encoder$1();
+	protobuf.decoder = require_decoder$1();
+	protobuf.verifier = require_verifier$1();
+	protobuf.converter = require_converter$1();
+	protobuf.ReflectionObject = require_object$1();
+	protobuf.Namespace = require_namespace$1();
+	protobuf.Root = require_root$1();
+	protobuf.Enum = require_enum$1();
+	protobuf.Type = require_type$1();
+	protobuf.Field = require_field$1();
+	protobuf.OneOf = require_oneof$1();
+	protobuf.MapField = require_mapfield$1();
+	protobuf.Service = require_service$2();
+	protobuf.Method = require_method$1();
+	protobuf.Message = require_message$1();
+	protobuf.wrappers = require_wrappers$1();
+	protobuf.types = require_types$1();
+	protobuf.util = require_util$1();
+	protobuf.ReflectionObject._configure(protobuf.Root);
+	protobuf.Namespace._configure(protobuf.Type, protobuf.Service, protobuf.Enum);
+	protobuf.Root._configure(protobuf.Type);
+	protobuf.Field._configure(protobuf.Type);
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/tokenize.js
+var require_tokenize$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = tokenize;
+	var delimRe = /[\s{}=;:[\],'"()<>]/g, stringDoubleRe = /(?:"([^"\\]*(?:\\.[^"\\]*)*)")/g, stringSingleRe = /(?:'([^'\\]*(?:\\.[^'\\]*)*)')/g;
+	var setCommentRe = /^ *[*/]+ */, setCommentAltRe = /^\s*\*?\/*/, setCommentSplitRe = /\n/g, whitespaceRe = /\s/, unescapeRe = /\\(.?)/g;
+	var unescapeMap = {
+		"0": "\0",
+		"r": "\r",
+		"n": "\n",
+		"t": "	"
+	};
+	/**
+	* Unescapes a string.
+	* @param {string} str String to unescape
+	* @returns {string} Unescaped string
+	* @property {Object.<string,string>} map Special characters map
+	* @memberof tokenize
+	*/
+	function unescape(str) {
+		return str.replace(unescapeRe, function($0, $1) {
+			switch ($1) {
+				case "\\":
+				case "": return $1;
+				default: return unescapeMap[$1] || "";
+			}
+		});
+	}
+	tokenize.unescape = unescape;
+	/**
+	* Gets the next token and advances.
+	* @typedef TokenizerHandleNext
+	* @type {function}
+	* @returns {string|null} Next token or `null` on eof
+	*/
+	/**
+	* Peeks for the next token.
+	* @typedef TokenizerHandlePeek
+	* @type {function}
+	* @returns {string|null} Next token or `null` on eof
+	*/
+	/**
+	* Pushes a token back to the stack.
+	* @typedef TokenizerHandlePush
+	* @type {function}
+	* @param {string} token Token
+	* @returns {undefined}
+	*/
+	/**
+	* Skips the next token.
+	* @typedef TokenizerHandleSkip
+	* @type {function}
+	* @param {string} expected Expected token
+	* @param {boolean} [optional=false] If optional
+	* @returns {boolean} Whether the token matched
+	* @throws {Error} If the token didn't match and is not optional
+	*/
+	/**
+	* Gets the comment on the previous line or, alternatively, the line comment on the specified line.
+	* @typedef TokenizerHandleCmnt
+	* @type {function}
+	* @param {number} [line] Line number
+	* @returns {string|null} Comment text or `null` if none
+	*/
+	/**
+	* Handle object returned from {@link tokenize}.
+	* @interface ITokenizerHandle
+	* @property {TokenizerHandleNext} next Gets the next token and advances (`null` on eof)
+	* @property {TokenizerHandlePeek} peek Peeks for the next token (`null` on eof)
+	* @property {TokenizerHandlePush} push Pushes a token back to the stack
+	* @property {TokenizerHandleSkip} skip Skips a token, returns its presence and advances or, if non-optional and not present, throws
+	* @property {TokenizerHandleCmnt} cmnt Gets the comment on the previous line or the line comment on the specified line, if any
+	* @property {number} line Current line number
+	*/
+	/**
+	* Tokenizes the given .proto source and returns an object with useful utility functions.
+	* @param {string} source Source contents
+	* @param {boolean} alternateCommentMode Whether we should activate alternate comment parsing mode.
+	* @returns {ITokenizerHandle} Tokenizer handle
+	*/
+	function tokenize(source, alternateCommentMode) {
+		source = source.toString();
+		var offset = 0, length = source.length, line = 1, lastCommentLine = 0, comments = {};
+		var stack = [];
+		var stringDelim = null;
+		/* istanbul ignore next */
+		/**
+		* Creates an error for illegal syntax.
+		* @param {string} subject Subject
+		* @returns {Error} Error created
+		* @inner
+		*/
+		function illegal(subject) {
+			return Error("illegal " + subject + " (line " + line + ")");
+		}
+		/**
+		* Reads a string till its end.
+		* @returns {string} String read
+		* @inner
+		*/
+		function readString() {
+			var re = stringDelim === "'" ? stringSingleRe : stringDoubleRe;
+			re.lastIndex = offset - 1;
+			var match = re.exec(source);
+			if (!match) throw illegal("string");
+			offset = re.lastIndex;
+			push(stringDelim);
+			stringDelim = null;
+			return unescape(match[1]);
+		}
+		/**
+		* Gets the character at `pos` within the source.
+		* @param {number} pos Position
+		* @returns {string} Character
+		* @inner
+		*/
+		function charAt(pos) {
+			return source.charAt(pos);
+		}
+		/**
+		* Sets the current comment text.
+		* @param {number} start Start offset
+		* @param {number} end End offset
+		* @param {boolean} isLeading set if a leading comment
+		* @returns {undefined}
+		* @inner
+		*/
+		function setComment(start, end, isLeading) {
+			var comment = {
+				type: source.charAt(start++),
+				lineEmpty: false,
+				leading: isLeading
+			};
+			var lookback;
+			if (alternateCommentMode) lookback = 2;
+			else lookback = 3;
+			var commentOffset = start - lookback, c;
+			do
+				if (--commentOffset < 0 || (c = source.charAt(commentOffset)) === "\n") {
+					comment.lineEmpty = true;
+					break;
+				}
+			while (c === " " || c === "	");
+			var lines = source.substring(start, end).split(setCommentSplitRe);
+			for (var i = 0; i < lines.length; ++i) lines[i] = lines[i].replace(alternateCommentMode ? setCommentAltRe : setCommentRe, "").trim();
+			comment.text = lines.join("\n").trim();
+			comments[line] = comment;
+			lastCommentLine = line;
+		}
+		function isDoubleSlashCommentLine(startOffset) {
+			var endOffset = findEndOfLine(startOffset);
+			var lineText = source.substring(startOffset, endOffset);
+			return /^\s*\/\//.test(lineText);
+		}
+		function findEndOfLine(cursor) {
+			var endOffset = cursor;
+			while (endOffset < length && charAt(endOffset) !== "\n") endOffset++;
+			return endOffset;
+		}
+		/**
+		* Obtains the next token.
+		* @returns {string|null} Next token or `null` on eof
+		* @inner
+		*/
+		function next() {
+			if (stack.length > 0) return stack.shift();
+			if (stringDelim) return readString();
+			var repeat, prev, curr, start, isDoc, isLeadingComment = offset === 0;
+			do {
+				if (offset === length) return null;
+				repeat = false;
+				while (whitespaceRe.test(curr = charAt(offset))) {
+					if (curr === "\n") {
+						isLeadingComment = true;
+						++line;
+					}
+					if (++offset === length) return null;
+				}
+				if (charAt(offset) === "/") {
+					if (++offset === length) throw illegal("comment");
+					if (charAt(offset) === "/") if (!alternateCommentMode) {
+						isDoc = charAt(start = offset + 1) === "/";
+						while (charAt(++offset) !== "\n") if (offset === length) return null;
+						++offset;
+						if (isDoc) {
+							setComment(start, offset - 1, isLeadingComment);
+							isLeadingComment = true;
+						}
+						++line;
+						repeat = true;
+					} else {
+						start = offset;
+						isDoc = false;
+						if (isDoubleSlashCommentLine(offset - 1)) {
+							isDoc = true;
+							do {
+								offset = findEndOfLine(offset);
+								if (offset === length) break;
+								offset++;
+								if (!isLeadingComment) break;
+							} while (isDoubleSlashCommentLine(offset));
+						} else offset = Math.min(length, findEndOfLine(offset) + 1);
+						if (isDoc) {
+							setComment(start, offset, isLeadingComment);
+							isLeadingComment = true;
+						}
+						line++;
+						repeat = true;
+					}
+					else if ((curr = charAt(offset)) === "*") {
+						start = offset + 1;
+						isDoc = alternateCommentMode || charAt(start) === "*";
+						do {
+							if (curr === "\n") ++line;
+							if (++offset === length) throw illegal("comment");
+							prev = curr;
+							curr = charAt(offset);
+						} while (prev !== "*" || curr !== "/");
+						++offset;
+						if (isDoc) {
+							setComment(start, offset - 2, isLeadingComment);
+							isLeadingComment = true;
+						}
+						repeat = true;
+					} else return "/";
+				}
+			} while (repeat);
+			var end = offset;
+			delimRe.lastIndex = 0;
+			if (!delimRe.test(charAt(end++))) while (end < length && !delimRe.test(charAt(end))) ++end;
+			var token = source.substring(offset, offset = end);
+			if (token === "\"" || token === "'") stringDelim = token;
+			return token;
+		}
+		/**
+		* Pushes a token back to the stack.
+		* @param {string} token Token
+		* @returns {undefined}
+		* @inner
+		*/
+		function push(token) {
+			stack.push(token);
+		}
+		/**
+		* Peeks for the next token.
+		* @returns {string|null} Token or `null` on eof
+		* @inner
+		*/
+		function peek() {
+			if (!stack.length) {
+				var token = next();
+				if (token === null) return null;
+				push(token);
+			}
+			return stack[0];
+		}
+		/**
+		* Skips a token.
+		* @param {string} expected Expected token
+		* @param {boolean} [optional=false] Whether the token is optional
+		* @returns {boolean} `true` when skipped, `false` if not
+		* @throws {Error} When a required token is not present
+		* @inner
+		*/
+		function skip(expected, optional) {
+			var actual = peek();
+			if (actual === expected) {
+				next();
+				return true;
+			}
+			if (!optional) throw illegal("token '" + actual + "', '" + expected + "' expected");
+			return false;
+		}
+		/**
+		* Gets a comment.
+		* @param {number} [trailingLine] Line number if looking for a trailing comment
+		* @returns {string|null} Comment text
+		* @inner
+		*/
+		function cmnt(trailingLine) {
+			var ret = null;
+			var comment;
+			if (trailingLine === void 0) {
+				comment = comments[line - 1];
+				delete comments[line - 1];
+				if (comment && (alternateCommentMode || comment.type === "*" || comment.lineEmpty)) ret = comment.leading ? comment.text : null;
+			} else {
+				/* istanbul ignore else */
+				if (lastCommentLine < trailingLine) peek();
+				comment = comments[trailingLine];
+				delete comments[trailingLine];
+				if (comment && !comment.lineEmpty && (alternateCommentMode || comment.type === "/")) ret = comment.leading ? null : comment.text;
+			}
+			return ret;
+		}
+		return Object.defineProperty({
+			next,
+			peek,
+			push,
+			skip,
+			cmnt
+		}, "line", { get: function() {
+			return line;
+		} });
+	}
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/parse.js
+var require_parse$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = parse;
+	parse.filename = null;
+	parse.defaults = { keepCase: false };
+	var tokenize = require_tokenize$1(), Root = require_root$1(), Type = require_type$1(), Field = require_field$1(), MapField = require_mapfield$1(), OneOf = require_oneof$1(), Enum = require_enum$1(), Service = require_service$2(), Method = require_method$1(), ReflectionObject = require_object$1(), types = require_types$1(), util = require_util$1();
+	var base10Re = /^[1-9][0-9]*$/, base10NegRe = /^-?[1-9][0-9]*$/, base16Re = /^0[x][0-9a-fA-F]+$/, base16NegRe = /^-?0[x][0-9a-fA-F]+$/, base8Re = /^0[0-7]+$/, base8NegRe = /^-?0[0-7]+$/, numberRe = /^(?![eE])[0-9]*(?:\.[0-9]*)?(?:[eE][+-]?[0-9]+)?$/, nameRe = /^[a-zA-Z_][a-zA-Z_0-9]*$/, typeRefRe = /^(?:\.?[a-zA-Z_][a-zA-Z_0-9]*)(?:\.[a-zA-Z_][a-zA-Z_0-9]*)*$/;
+	/**
+	* Result object returned from {@link parse}.
+	* @interface IParserResult
+	* @property {string|undefined} package Package name, if declared
+	* @property {string[]|undefined} imports Imports, if any
+	* @property {string[]|undefined} weakImports Weak imports, if any
+	* @property {Root} root Populated root instance
+	*/
+	/**
+	* Options modifying the behavior of {@link parse}.
+	* @interface IParseOptions
+	* @property {boolean} [keepCase=false] Keeps field casing instead of converting to camel case
+	* @property {boolean} [alternateCommentMode=false] Recognize double-slash comments in addition to doc-block comments.
+	* @property {boolean} [preferTrailingComment=false] Use trailing comment when both leading comment and trailing comment exist.
+	*/
+	/**
+	* Options modifying the behavior of JSON serialization.
+	* @interface IToJSONOptions
+	* @property {boolean} [keepComments=false] Serializes comments.
+	*/
+	/**
+	* Parses the given .proto source and returns an object with the parsed contents.
+	* @param {string} source Source contents
+	* @param {Root} root Root to populate
+	* @param {IParseOptions} [options] Parse options. Defaults to {@link parse.defaults} when omitted.
+	* @returns {IParserResult} Parser result
+	* @property {string} filename=null Currently processing file name for error reporting, if known
+	* @property {IParseOptions} defaults Default {@link IParseOptions}
+	*/
+	function parse(source, root, options) {
+		if (!(root instanceof Root)) {
+			options = root;
+			root = new Root();
+		}
+		if (!options) options = parse.defaults;
+		var preferTrailingComment = options.preferTrailingComment || false;
+		var tn = tokenize(source, options.alternateCommentMode || false), next = tn.next, push = tn.push, peek = tn.peek, skip = tn.skip, cmnt = tn.cmnt;
+		var head = true, pkg, imports, weakImports, edition = "proto2";
+		var ptr = root;
+		var topLevelObjects = [];
+		var topLevelOptions = {};
+		var applyCase = options.keepCase ? function(name) {
+			return name;
+		} : util.camelCase;
+		function resolveFileFeatures() {
+			topLevelObjects.forEach((obj) => {
+				obj._edition = edition;
+				Object.keys(topLevelOptions).forEach((opt) => {
+					if (obj.getOption(opt) !== void 0) return;
+					obj.setOption(opt, topLevelOptions[opt], true);
+				});
+			});
+		}
+		/* istanbul ignore next */
+		function illegal(token, name, insideTryCatch) {
+			var filename = parse.filename;
+			if (!insideTryCatch) parse.filename = null;
+			return Error("illegal " + (name || "token") + " '" + token + "' (" + (filename ? filename + ", " : "") + "line " + tn.line + ")");
+		}
+		function readString() {
+			var values = [], token;
+			do {
+				/* istanbul ignore if */
+				if ((token = next()) !== "\"" && token !== "'") throw illegal(token);
+				values.push(next());
+				skip(token);
+				token = peek();
+			} while (token === "\"" || token === "'");
+			return values.join("");
+		}
+		function readValue(acceptTypeRef) {
+			var token = next();
+			switch (token) {
+				case "'":
+				case "\"":
+					push(token);
+					return readString();
+				case "true":
+				case "TRUE": return true;
+				case "false":
+				case "FALSE": return false;
+			}
+			try {
+				return parseNumber(token, true);
+			} catch (e) {
+				/* istanbul ignore else */
+				if (acceptTypeRef && typeRefRe.test(token)) return token;
+				/* istanbul ignore next */
+				throw illegal(token, "value");
+			}
+		}
+		function readRanges(target, acceptStrings) {
+			var token, start;
+			do
+				if (acceptStrings && ((token = peek()) === "\"" || token === "'")) {
+					var str = readString();
+					target.push(str);
+					if (edition >= 2023) throw illegal(str, "id");
+				} else try {
+					target.push([start = parseId(next()), skip("to", true) ? parseId(next()) : start]);
+				} catch (err) {
+					if (acceptStrings && typeRefRe.test(token) && edition >= 2023) target.push(token);
+					else throw err;
+				}
+			while (skip(",", true));
+			var dummy = { options: void 0 };
+			dummy.setOption = function(name, value) {
+				if (this.options === void 0) this.options = {};
+				this.options[name] = value;
+			};
+			ifBlock(dummy, function parseRange_block(token) {
+				/* istanbul ignore else */
+				if (token === "option") {
+					parseOption(dummy, token);
+					skip(";");
+				} else throw illegal(token);
+			}, function parseRange_line() {
+				parseInlineOptions(dummy);
+			});
+		}
+		function parseNumber(token, insideTryCatch) {
+			var sign = 1;
+			if (token.charAt(0) === "-") {
+				sign = -1;
+				token = token.substring(1);
+			}
+			switch (token) {
+				case "inf":
+				case "INF":
+				case "Inf": return sign * Infinity;
+				case "nan":
+				case "NAN":
+				case "Nan":
+				case "NaN": return NaN;
+				case "0": return 0;
+			}
+			if (base10Re.test(token)) return sign * parseInt(token, 10);
+			if (base16Re.test(token)) return sign * parseInt(token, 16);
+			if (base8Re.test(token)) return sign * parseInt(token, 8);
+			/* istanbul ignore else */
+			if (numberRe.test(token)) return sign * parseFloat(token);
+			/* istanbul ignore next */
+			throw illegal(token, "number", insideTryCatch);
+		}
+		function parseId(token, acceptNegative) {
+			switch (token) {
+				case "max":
+				case "MAX":
+				case "Max": return 536870911;
+				case "0": return 0;
+			}
+			/* istanbul ignore if */
+			if (!acceptNegative && token.charAt(0) === "-") throw illegal(token, "id");
+			if (base10NegRe.test(token)) return parseInt(token, 10);
+			if (base16NegRe.test(token)) return parseInt(token, 16);
+			/* istanbul ignore else */
+			if (base8NegRe.test(token)) return parseInt(token, 8);
+			/* istanbul ignore next */
+			throw illegal(token, "id");
+		}
+		function parsePackage() {
+			/* istanbul ignore if */
+			if (pkg !== void 0) throw illegal("package");
+			pkg = next();
+			/* istanbul ignore if */
+			if (!typeRefRe.test(pkg)) throw illegal(pkg, "name");
+			ptr = ptr.define(pkg);
+			skip(";");
+		}
+		function parseImport() {
+			var token = peek();
+			var whichImports;
+			switch (token) {
+				case "option":
+					if (edition < "2024") throw illegal("option");
+					next();
+					readString();
+					skip(";");
+					return;
+				case "weak":
+					whichImports = weakImports || (weakImports = []);
+					next();
+					break;
+				case "public": next();
+				default:
+					whichImports = imports || (imports = []);
+					break;
+			}
+			token = readString();
+			skip(";");
+			whichImports.push(token);
+		}
+		function parseSyntax() {
+			skip("=");
+			edition = readString();
+			/* istanbul ignore if */
+			if (edition < 2023) throw illegal(edition, "syntax");
+			skip(";");
+		}
+		function parseEdition() {
+			skip("=");
+			edition = readString();
+			/* istanbul ignore if */
+			if (!["2023", "2024"].includes(edition)) throw illegal(edition, "edition");
+			skip(";");
+		}
+		function parseCommon(parent, token) {
+			switch (token) {
+				case "option":
+					parseOption(parent, token);
+					skip(";");
+					return true;
+				case "message":
+					parseType(parent, token);
+					return true;
+				case "enum":
+					parseEnum(parent, token);
+					return true;
+				case "export":
+				case "local":
+					if (edition < "2024") return false;
+					token = next();
+					if (token === "export" || token === "local") return false;
+					if (token !== "message" && token !== "enum") return false;
+					return parseCommon(parent, token);
+				case "service":
+					parseService(parent, token);
+					return true;
+				case "extend":
+					parseExtension(parent, token);
+					return true;
+			}
+			return false;
+		}
+		function ifBlock(obj, fnIf, fnElse) {
+			var trailingLine = tn.line;
+			if (obj) {
+				if (typeof obj.comment !== "string") obj.comment = cmnt();
+				obj.filename = parse.filename;
+			}
+			if (skip("{", true)) {
+				var token;
+				while ((token = next()) !== "}") fnIf(token);
+				skip(";", true);
+			} else {
+				if (fnElse) fnElse();
+				skip(";");
+				if (obj && (typeof obj.comment !== "string" || preferTrailingComment)) obj.comment = cmnt(trailingLine) || obj.comment;
+			}
+		}
+		function parseType(parent, token) {
+			/* istanbul ignore if */
+			if (!nameRe.test(token = next())) throw illegal(token, "type name");
+			var type = new Type(token);
+			ifBlock(type, function parseType_block(token) {
+				if (parseCommon(type, token)) return;
+				switch (token) {
+					case "map":
+						parseMapField(type, token);
+						break;
+					case "required": if (edition !== "proto2") throw illegal(token);
+					case "repeated":
+						parseField(type, token);
+						break;
+					case "optional":
+						/* istanbul ignore if */
+						if (edition === "proto3") parseField(type, "proto3_optional");
+						else if (edition !== "proto2") throw illegal(token);
+						else parseField(type, "optional");
+						break;
+					case "oneof":
+						parseOneOf(type, token);
+						break;
+					case "extensions":
+						readRanges(type.extensions || (type.extensions = []));
+						break;
+					case "reserved":
+						readRanges(type.reserved || (type.reserved = []), true);
+						break;
+					default:
+						/* istanbul ignore if */
+						if (edition === "proto2" || !typeRefRe.test(token)) throw illegal(token);
+						push(token);
+						parseField(type, "optional");
+						break;
+				}
+			});
+			parent.add(type);
+			if (parent === ptr) topLevelObjects.push(type);
+		}
+		function parseField(parent, rule, extend) {
+			var type = next();
+			if (type === "group") {
+				parseGroup(parent, rule);
+				return;
+			}
+			while (type.endsWith(".") || peek().startsWith(".")) type += next();
+			/* istanbul ignore if */
+			if (!typeRefRe.test(type)) throw illegal(type, "type");
+			var name = next();
+			/* istanbul ignore if */
+			if (!nameRe.test(name)) throw illegal(name, "name");
+			name = applyCase(name);
+			skip("=");
+			var field = new Field(name, parseId(next()), type, rule, extend);
+			ifBlock(field, function parseField_block(token) {
+				/* istanbul ignore else */
+				if (token === "option") {
+					parseOption(field, token);
+					skip(";");
+				} else throw illegal(token);
+			}, function parseField_line() {
+				parseInlineOptions(field);
+			});
+			if (rule === "proto3_optional") {
+				var oneof = new OneOf("_" + name);
+				field.setOption("proto3_optional", true);
+				oneof.add(field);
+				parent.add(oneof);
+			} else parent.add(field);
+			if (parent === ptr) topLevelObjects.push(field);
+		}
+		function parseGroup(parent, rule) {
+			if (edition >= 2023) throw illegal("group");
+			var name = next();
+			/* istanbul ignore if */
+			if (!nameRe.test(name)) throw illegal(name, "name");
+			var fieldName = util.lcFirst(name);
+			if (name === fieldName) name = util.ucFirst(name);
+			skip("=");
+			var id = parseId(next());
+			var type = new Type(name);
+			type.group = true;
+			var field = new Field(fieldName, id, name, rule);
+			field.filename = parse.filename;
+			ifBlock(type, function parseGroup_block(token) {
+				switch (token) {
+					case "option":
+						parseOption(type, token);
+						skip(";");
+						break;
+					case "required":
+					case "repeated":
+						parseField(type, token);
+						break;
+					case "optional":
+						/* istanbul ignore if */
+						if (edition === "proto3") parseField(type, "proto3_optional");
+						else parseField(type, "optional");
+						break;
+					case "message":
+						parseType(type, token);
+						break;
+					case "enum":
+						parseEnum(type, token);
+						break;
+					case "reserved":
+						readRanges(type.reserved || (type.reserved = []), true);
+						break;
+					case "export":
+					case "local":
+						if (edition < "2024") throw illegal(token);
+						token = next();
+						switch (token) {
+							case "message":
+								parseType(type, token);
+								break;
+							case "enum":
+								parseType(type, token);
+								break;
+							default: throw illegal(token);
+						}
+						break;
+					/* istanbul ignore next */
+					default: throw illegal(token);
+				}
+			});
+			parent.add(type).add(field);
+		}
+		function parseMapField(parent) {
+			skip("<");
+			var keyType = next();
+			/* istanbul ignore if */
+			if (types.mapKey[keyType] === void 0) throw illegal(keyType, "type");
+			skip(",");
+			var valueType = next();
+			/* istanbul ignore if */
+			if (!typeRefRe.test(valueType)) throw illegal(valueType, "type");
+			skip(">");
+			var name = next();
+			/* istanbul ignore if */
+			if (!nameRe.test(name)) throw illegal(name, "name");
+			skip("=");
+			var field = new MapField(applyCase(name), parseId(next()), keyType, valueType);
+			ifBlock(field, function parseMapField_block(token) {
+				/* istanbul ignore else */
+				if (token === "option") {
+					parseOption(field, token);
+					skip(";");
+				} else throw illegal(token);
+			}, function parseMapField_line() {
+				parseInlineOptions(field);
+			});
+			parent.add(field);
+		}
+		function parseOneOf(parent, token) {
+			/* istanbul ignore if */
+			if (!nameRe.test(token = next())) throw illegal(token, "name");
+			var oneof = new OneOf(applyCase(token));
+			ifBlock(oneof, function parseOneOf_block(token) {
+				if (token === "option") {
+					parseOption(oneof, token);
+					skip(";");
+				} else {
+					push(token);
+					parseField(oneof, "optional");
+				}
+			});
+			parent.add(oneof);
+		}
+		function parseEnum(parent, token) {
+			/* istanbul ignore if */
+			if (!nameRe.test(token = next())) throw illegal(token, "name");
+			var enm = new Enum(token);
+			ifBlock(enm, function parseEnum_block(token) {
+				switch (token) {
+					case "option":
+						parseOption(enm, token);
+						skip(";");
+						break;
+					case "reserved":
+						readRanges(enm.reserved || (enm.reserved = []), true);
+						if (enm.reserved === void 0) enm.reserved = [];
+						break;
+					default: parseEnumValue(enm, token);
+				}
+			});
+			parent.add(enm);
+			if (parent === ptr) topLevelObjects.push(enm);
+		}
+		function parseEnumValue(parent, token) {
+			/* istanbul ignore if */
+			if (!nameRe.test(token)) throw illegal(token, "name");
+			skip("=");
+			var value = parseId(next(), true), dummy = { options: void 0 };
+			dummy.getOption = function(name) {
+				return this.options[name];
+			};
+			dummy.setOption = function(name, value) {
+				ReflectionObject.prototype.setOption.call(dummy, name, value);
+			};
+			dummy.setParsedOption = function() {};
+			ifBlock(dummy, function parseEnumValue_block(token) {
+				/* istanbul ignore else */
+				if (token === "option") {
+					parseOption(dummy, token);
+					skip(";");
+				} else throw illegal(token);
+			}, function parseEnumValue_line() {
+				parseInlineOptions(dummy);
+			});
+			parent.add(token, value, dummy.comment, dummy.parsedOptions || dummy.options);
+		}
+		function parseOption(parent, token) {
+			var option;
+			var propName;
+			var isOption = true;
+			if (token === "option") token = next();
+			while (token !== "=") {
+				if (token === "(") {
+					var parensValue = next();
+					skip(")");
+					token = "(" + parensValue + ")";
+				}
+				if (isOption) {
+					isOption = false;
+					if (token.includes(".") && !token.includes("(")) {
+						var tokens = token.split(".");
+						option = tokens[0] + ".";
+						token = tokens[1];
+						continue;
+					}
+					option = token;
+				} else propName = propName ? propName += token : token;
+				token = next();
+			}
+			var optionValue = parseOptionValue(parent, propName ? option.concat(propName) : option);
+			propName = propName && propName[0] === "." ? propName.slice(1) : propName;
+			option = option && option[option.length - 1] === "." ? option.slice(0, -1) : option;
+			setParsedOption(parent, option, optionValue, propName);
+		}
+		function parseOptionValue(parent, name) {
+			if (skip("{", true)) {
+				var objectResult = {};
+				while (!skip("}", true)) {
+					/* istanbul ignore if */
+					if (!nameRe.test(token = next())) throw illegal(token, "name");
+					if (token === null) throw illegal(token, "end of input");
+					var value;
+					var propName = token;
+					skip(":", true);
+					if (peek() === "{") value = parseOptionValue(parent, name + "." + token);
+					else if (peek() === "[") {
+						value = [];
+						var lastValue;
+						if (skip("[", true)) {
+							do {
+								lastValue = readValue(true);
+								value.push(lastValue);
+							} while (skip(",", true));
+							skip("]");
+							if (typeof lastValue !== "undefined") setOption(parent, name + "." + token, lastValue);
+						}
+					} else {
+						value = readValue(true);
+						setOption(parent, name + "." + token, value);
+					}
+					var prevValue = objectResult[propName];
+					if (prevValue) value = [].concat(prevValue).concat(value);
+					objectResult[propName] = value;
+					skip(",", true);
+					skip(";", true);
+				}
+				return objectResult;
+			}
+			var simpleValue = readValue(true);
+			setOption(parent, name, simpleValue);
+			return simpleValue;
+		}
+		function setOption(parent, name, value) {
+			if (ptr === parent && /^features\./.test(name)) {
+				topLevelOptions[name] = value;
+				return;
+			}
+			if (parent.setOption) parent.setOption(name, value);
+		}
+		function setParsedOption(parent, name, value, propName) {
+			if (parent.setParsedOption) parent.setParsedOption(name, value, propName);
+		}
+		function parseInlineOptions(parent) {
+			if (skip("[", true)) {
+				do
+					parseOption(parent, "option");
+				while (skip(",", true));
+				skip("]");
+			}
+			return parent;
+		}
+		function parseService(parent, token) {
+			/* istanbul ignore if */
+			if (!nameRe.test(token = next())) throw illegal(token, "service name");
+			var service = new Service(token);
+			ifBlock(service, function parseService_block(token) {
+				if (parseCommon(service, token)) return;
+				/* istanbul ignore else */
+				if (token === "rpc") parseMethod(service, token);
+				else throw illegal(token);
+			});
+			parent.add(service);
+			if (parent === ptr) topLevelObjects.push(service);
+		}
+		function parseMethod(parent, token) {
+			var commentText = cmnt();
+			var type = token;
+			/* istanbul ignore if */
+			if (!nameRe.test(token = next())) throw illegal(token, "name");
+			var name = token, requestType, requestStream, responseType, responseStream;
+			skip("(");
+			if (skip("stream", true)) requestStream = true;
+			/* istanbul ignore if */
+			if (!typeRefRe.test(token = next())) throw illegal(token);
+			requestType = token;
+			skip(")");
+			skip("returns");
+			skip("(");
+			if (skip("stream", true)) responseStream = true;
+			/* istanbul ignore if */
+			if (!typeRefRe.test(token = next())) throw illegal(token);
+			responseType = token;
+			skip(")");
+			var method = new Method(name, type, requestType, responseType, requestStream, responseStream);
+			method.comment = commentText;
+			ifBlock(method, function parseMethod_block(token) {
+				/* istanbul ignore else */
+				if (token === "option") {
+					parseOption(method, token);
+					skip(";");
+				} else throw illegal(token);
+			});
+			parent.add(method);
+		}
+		function parseExtension(parent, token) {
+			/* istanbul ignore if */
+			if (!typeRefRe.test(token = next())) throw illegal(token, "reference");
+			var reference = token;
+			ifBlock(null, function parseExtension_block(token) {
+				switch (token) {
+					case "required":
+					case "repeated":
+						parseField(parent, token, reference);
+						break;
+					case "optional":
+						/* istanbul ignore if */
+						if (edition === "proto3") parseField(parent, "proto3_optional", reference);
+						else parseField(parent, "optional", reference);
+						break;
+					default:
+						/* istanbul ignore if */
+						if (edition === "proto2" || !typeRefRe.test(token)) throw illegal(token);
+						push(token);
+						parseField(parent, "optional", reference);
+						break;
+				}
+			});
+		}
+		var token;
+		while ((token = next()) !== null) switch (token) {
+			case "package":
+				/* istanbul ignore if */
+				if (!head) throw illegal(token);
+				parsePackage();
+				break;
+			case "import":
+				/* istanbul ignore if */
+				if (!head) throw illegal(token);
+				parseImport();
+				break;
+			case "syntax":
+				/* istanbul ignore if */
+				if (!head) throw illegal(token);
+				parseSyntax();
+				break;
+			case "edition":
+				/* istanbul ignore if */
+				if (!head) throw illegal(token);
+				parseEdition();
+				break;
+			case "option":
+				parseOption(ptr, token);
+				skip(";", true);
+				break;
+			default:
+				/* istanbul ignore else */
+				if (parseCommon(ptr, token)) {
+					head = false;
+					continue;
+				}
+				/* istanbul ignore next */
+				throw illegal(token);
+		}
+		resolveFileFeatures();
+		parse.filename = null;
+		return {
+			"package": pkg,
+			"imports": imports,
+			weakImports,
+			root
+		};
+	}
+}));
+/**
+* Parses the given .proto source and returns an object with the parsed contents.
+* @name parse
+* @function
+* @param {string} source Source contents
+* @param {IParseOptions} [options] Parse options. Defaults to {@link parse.defaults} when omitted.
+* @returns {IParserResult} Parser result
+* @property {string} filename=null Currently processing file name for error reporting, if known
+* @property {IParseOptions} defaults Default {@link IParseOptions}
+* @variation 2
+*/
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/common.js
+var require_common$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = common;
+	var commonRe = /\/|\./;
+	/**
+	* Provides common type definitions.
+	* Can also be used to provide additional google types or your own custom types.
+	* @param {string} name Short name as in `google/protobuf/[name].proto` or full file name
+	* @param {Object.<string,*>} json JSON definition within `google.protobuf` if a short name, otherwise the file's root definition
+	* @returns {undefined}
+	* @property {INamespace} google/protobuf/any.proto Any
+	* @property {INamespace} google/protobuf/duration.proto Duration
+	* @property {INamespace} google/protobuf/empty.proto Empty
+	* @property {INamespace} google/protobuf/field_mask.proto FieldMask
+	* @property {INamespace} google/protobuf/struct.proto Struct, Value, NullValue and ListValue
+	* @property {INamespace} google/protobuf/timestamp.proto Timestamp
+	* @property {INamespace} google/protobuf/wrappers.proto Wrappers
+	* @example
+	* // manually provides descriptor.proto (assumes google/protobuf/ namespace and .proto extension)
+	* protobuf.common("descriptor", descriptorJson);
+	*
+	* // manually provides a custom definition (uses my.foo namespace)
+	* protobuf.common("my/foo/bar.proto", myFooBarJson);
+	*/
+	function common(name, json) {
+		if (!commonRe.test(name)) {
+			name = "google/protobuf/" + name + ".proto";
+			json = { nested: { google: { nested: { protobuf: { nested: json } } } } };
+		}
+		common[name] = json;
+	}
+	common("any", { 
+	/**
+	* Properties of a google.protobuf.Any message.
+	* @interface IAny
+	* @type {Object}
+	* @property {string} [typeUrl]
+	* @property {Uint8Array} [bytes]
+	* @memberof common
+	*/
+Any: { fields: {
+		type_url: {
+			type: "string",
+			id: 1
+		},
+		value: {
+			type: "bytes",
+			id: 2
+		}
+	} } });
+	var timeType;
+	common("duration", { 
+	/**
+	* Properties of a google.protobuf.Duration message.
+	* @interface IDuration
+	* @type {Object}
+	* @property {number|Long} [seconds]
+	* @property {number} [nanos]
+	* @memberof common
+	*/
+Duration: timeType = { fields: {
+		seconds: {
+			type: "int64",
+			id: 1
+		},
+		nanos: {
+			type: "int32",
+			id: 2
+		}
+	} } });
+	common("timestamp", { 
+	/**
+	* Properties of a google.protobuf.Timestamp message.
+	* @interface ITimestamp
+	* @type {Object}
+	* @property {number|Long} [seconds]
+	* @property {number} [nanos]
+	* @memberof common
+	*/
+Timestamp: timeType });
+	common("empty", { 
+	/**
+	* Properties of a google.protobuf.Empty message.
+	* @interface IEmpty
+	* @memberof common
+	*/
+Empty: { fields: {} } });
+	common("struct", {
+		/**
+		* Properties of a google.protobuf.Struct message.
+		* @interface IStruct
+		* @type {Object}
+		* @property {Object.<string,IValue>} [fields]
+		* @memberof common
+		*/
+		Struct: { fields: { fields: {
+			keyType: "string",
+			type: "Value",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.Value message.
+		* @interface IValue
+		* @type {Object}
+		* @property {string} [kind]
+		* @property {0} [nullValue]
+		* @property {number} [numberValue]
+		* @property {string} [stringValue]
+		* @property {boolean} [boolValue]
+		* @property {IStruct} [structValue]
+		* @property {IListValue} [listValue]
+		* @memberof common
+		*/
+		Value: {
+			oneofs: { kind: { oneof: [
+				"nullValue",
+				"numberValue",
+				"stringValue",
+				"boolValue",
+				"structValue",
+				"listValue"
+			] } },
+			fields: {
+				nullValue: {
+					type: "NullValue",
+					id: 1
+				},
+				numberValue: {
+					type: "double",
+					id: 2
+				},
+				stringValue: {
+					type: "string",
+					id: 3
+				},
+				boolValue: {
+					type: "bool",
+					id: 4
+				},
+				structValue: {
+					type: "Struct",
+					id: 5
+				},
+				listValue: {
+					type: "ListValue",
+					id: 6
+				}
+			}
+		},
+		NullValue: { values: { NULL_VALUE: 0 } },
+		/**
+		* Properties of a google.protobuf.ListValue message.
+		* @interface IListValue
+		* @type {Object}
+		* @property {Array.<IValue>} [values]
+		* @memberof common
+		*/
+		ListValue: { fields: { values: {
+			rule: "repeated",
+			type: "Value",
+			id: 1
+		} } }
+	});
+	common("wrappers", {
+		/**
+		* Properties of a google.protobuf.DoubleValue message.
+		* @interface IDoubleValue
+		* @type {Object}
+		* @property {number} [value]
+		* @memberof common
+		*/
+		DoubleValue: { fields: { value: {
+			type: "double",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.FloatValue message.
+		* @interface IFloatValue
+		* @type {Object}
+		* @property {number} [value]
+		* @memberof common
+		*/
+		FloatValue: { fields: { value: {
+			type: "float",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.Int64Value message.
+		* @interface IInt64Value
+		* @type {Object}
+		* @property {number|Long} [value]
+		* @memberof common
+		*/
+		Int64Value: { fields: { value: {
+			type: "int64",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.UInt64Value message.
+		* @interface IUInt64Value
+		* @type {Object}
+		* @property {number|Long} [value]
+		* @memberof common
+		*/
+		UInt64Value: { fields: { value: {
+			type: "uint64",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.Int32Value message.
+		* @interface IInt32Value
+		* @type {Object}
+		* @property {number} [value]
+		* @memberof common
+		*/
+		Int32Value: { fields: { value: {
+			type: "int32",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.UInt32Value message.
+		* @interface IUInt32Value
+		* @type {Object}
+		* @property {number} [value]
+		* @memberof common
+		*/
+		UInt32Value: { fields: { value: {
+			type: "uint32",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.BoolValue message.
+		* @interface IBoolValue
+		* @type {Object}
+		* @property {boolean} [value]
+		* @memberof common
+		*/
+		BoolValue: { fields: { value: {
+			type: "bool",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.StringValue message.
+		* @interface IStringValue
+		* @type {Object}
+		* @property {string} [value]
+		* @memberof common
+		*/
+		StringValue: { fields: { value: {
+			type: "string",
+			id: 1
+		} } },
+		/**
+		* Properties of a google.protobuf.BytesValue message.
+		* @interface IBytesValue
+		* @type {Object}
+		* @property {Uint8Array} [value]
+		* @memberof common
+		*/
+		BytesValue: { fields: { value: {
+			type: "bytes",
+			id: 1
+		} } }
+	});
+	common("field_mask", { 
+	/**
+	* Properties of a google.protobuf.FieldMask message.
+	* @interface IDoubleValue
+	* @type {Object}
+	* @property {number} [value]
+	* @memberof common
+	*/
+FieldMask: { fields: { paths: {
+		rule: "repeated",
+		type: "string",
+		id: 1
+	} } } });
+	/**
+	* Gets the root definition of the specified common proto file.
+	*
+	* Bundled definitions are:
+	* - google/protobuf/any.proto
+	* - google/protobuf/duration.proto
+	* - google/protobuf/empty.proto
+	* - google/protobuf/field_mask.proto
+	* - google/protobuf/struct.proto
+	* - google/protobuf/timestamp.proto
+	* - google/protobuf/wrappers.proto
+	*
+	* @param {string} file Proto file name
+	* @returns {INamespace|null} Root definition or `null` if not defined
+	*/
+	common.get = function get(file) {
+		return common[file] || null;
+	};
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/src/index.js
+var require_src$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	var protobuf = module.exports = require_index_light$1();
+	protobuf.build = "full";
+	protobuf.tokenize = require_tokenize$1();
+	protobuf.parse = require_parse$1();
+	protobuf.common = require_common$1();
+	protobuf.Root._configure(protobuf.Type, protobuf.parse, protobuf.common);
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/node_modules/protobufjs/index.js
+var require_protobufjs$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = require_src$1();
+}));
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/dist/chunk-HLG35AT6.js
+var import_jieba_rs_wasm = require_jieba_rs_wasm();
+var import_protobufjs$1 = /* @__PURE__ */ __toESM(require_protobufjs$1(), 1);
+var parser = (data) => {
+	return { attention: data };
+};
+var HEARTBEAT = {
+	parser,
+	eventName: "heartbeat",
+	handlerName: "onAttentionChange"
+};
+var parser2 = (data) => {
+	return {
+		live_platform: data.live_platform,
+		room_id: data.roomid
+	};
+};
+var LIVE = {
+	parser: parser2,
+	eventName: "LIVE",
+	handlerName: "onLiveStart"
+};
+var parser3 = (data) => {
+	return { room_id: parseInt(data.roomid) };
+};
+var PREPARING = {
+	parser: parser3,
+	eventName: "PREPARING",
+	handlerName: "onLiveEnd"
+};
+var parser4 = (data, roomId) => {
+	const rawData = data.data;
+	return {
+		id: rawData.id,
+		award: {
+			image: rawData.award_image,
+			name: rawData.award_name,
+			virtual: rawData.award_type === 1
+		},
+		winner: rawData.award_users.map((user) => ({
+			uid: user.uid,
+			uname: user.uname,
+			face: user.face,
+			level: user.level,
+			num: user.num
+		}))
+	};
+};
+var ANCHOR_LOT_AWARD = {
+	parser: parser4,
+	eventName: "ANCHOR_LOT_AWARD",
+	handlerName: "onAnchorLotteryEnd"
+};
+var parser5 = (data, roomId) => {
+	const rawData = data.data;
+	return {
+		id: rawData.id,
+		start_time: rawData.current_time,
+		duration: rawData.max_time,
+		award: {
+			image: rawData.award_image,
+			name: rawData.award_name,
+			num: rawData.award_num,
+			virtual: rawData.award_type === 1,
+			price_text: rawData.award_price_text || ""
+		},
+		require: {
+			danmu: rawData.danmu || "",
+			gift: rawData.gift_id ? {
+				id: `${rawData.gift_id}`,
+				name: rawData.gift_name,
+				num: rawData.gift_num,
+				price: rawData.gift_price
+			} : null,
+			user: rawData.require_type ? {
+				type: [
+					"follow",
+					"medal",
+					"guard"
+				][rawData.require_type - 1],
+				value: rawData.require_value,
+				text: rawData.require_text
+			} : null
+		}
+	};
+};
+var ANCHOR_LOT_START = {
+	parser: parser5,
+	eventName: "ANCHOR_LOT_START",
+	handlerName: "onAnchorLotteryStart"
+};
+var intToColorHex = (int = 0) => {
+	return `#${int.toString(16).padStart(6, "0")}`;
+};
+var parser6 = (data, roomId) => {
+	const rawData = data.info;
+	if (!rawData) return null;
+	const content = rawData[1];
+	const shouldParseInMessageEmoticon = /\[.*?\]/.test(content);
+	let inMessageEmoticon;
+	if (shouldParseInMessageEmoticon) {
+		const messageExtraInfo = JSON.parse(rawData[0][15].extra);
+		const emoctionDict = {};
+		if (messageExtraInfo.emots) inMessageEmoticon = Object.keys(messageExtraInfo.emots).reduce((acc, key) => {
+			const emoticon = messageExtraInfo.emots[key];
+			acc[key] = {
+				id: emoticon.emoticon_unique,
+				emoticon_id: emoticon.emoticon_id,
+				height: emoticon.height,
+				width: emoticon.width,
+				url: emoticon.url,
+				description: emoticon.descript
+			};
+			return acc;
+		}, emoctionDict);
+	}
+	return {
+		user: {
+			uid: rawData[2][0],
+			uname: rawData[2][1],
+			badge: rawData[3]?.length ? {
+				active: rawData[3][7] !== 12632256,
+				name: rawData[3][1],
+				level: rawData[3][0],
+				color: intToColorHex(rawData[3][4]),
+				gradient: [
+					intToColorHex(rawData[3][7]),
+					intToColorHex(rawData[3][8]),
+					intToColorHex(rawData[3][9])
+				],
+				anchor: {
+					uid: rawData[3][12],
+					uname: rawData[3][2],
+					room_id: rawData[3][3],
+					is_same_room: rawData[3][3] === roomId
+				}
+			} : void 0,
+			identity: {
+				rank: rawData[4][4],
+				guard_level: rawData[7],
+				room_admin: rawData[2][2] === 1
+			}
+		},
+		content,
+		type: rawData[0][1],
+		content_color: intToColorHex(rawData[0][3]),
+		timestamp: rawData[0][4],
+		lottery: rawData[0][9] !== 0,
+		emoticon: rawData[0][13]?.emoticon_unique ? {
+			id: rawData[0][13].emoticon_unique,
+			height: rawData[0][13].height,
+			width: rawData[0][13].width,
+			url: rawData[0][13].url
+		} : void 0,
+		in_message_emoticon: inMessageEmoticon
+	};
+};
+var DANMU_MSG = {
+	parser: parser6,
+	eventName: "DANMU_MSG",
+	handlerName: "onIncomeDanmu"
+};
+var parser7 = (data) => {
+	const rawData = data.data;
+	return {
+		user: {
+			uid: rawData.uid,
+			uname: rawData.username
+		},
+		gift_id: rawData.gift_id,
+		gift_name: rawData.gift_name,
+		guard_level: rawData.guard_level,
+		price: rawData.price,
+		start_time: rawData.start_time,
+		end_time: rawData.end_time
+	};
+};
+var GUARD_BUY = {
+	parser: parser7,
+	eventName: "GUARD_BUY",
+	handlerName: "onGuardBuy"
+};
+var InteractWordV2Message = import_protobufjs$1.default.Root.fromJSON({ nested: { InteractWordV2: {
+	fields: {
+		uid: {
+			type: "uint64",
+			id: 1
+		},
+		uname: {
+			type: "string",
+			id: 2
+		},
+		msg_type: {
+			type: "MsgType",
+			id: 5
+		},
+		room_id: {
+			type: "uint32",
+			id: 6
+		},
+		timestamp: {
+			type: "uint32",
+			id: 7
+		},
+		score: {
+			type: "uint64",
+			id: 8
+		},
+		fans_medal: {
+			type: "FansMedal",
+			id: 9
+		},
+		rank_info: {
+			type: "RankInfo",
+			id: 12
+		},
+		trigger_time: {
+			type: "uint64",
+			id: 15
+		},
+		guard_level: {
+			type: "uint32",
+			id: 16
+		},
+		daily_rank: {
+			type: "uint32",
+			id: 17
+		},
+		uinfo: {
+			type: "UserInfo",
+			id: 22
+		}
+	},
+	nested: {
+		MsgType: { values: {
+			MSG_UNKNOWN: 0,
+			MSG_ENTER_ROOM: 1,
+			MSG_FOLLOW: 2,
+			MSG_SHARE_ROOM: 3
+		} },
+		FansMedal: { fields: {
+			target_id: {
+				type: "uint64",
+				id: 1
+			},
+			medal_level: {
+				type: "uint32",
+				id: 2
+			},
+			medal_name: {
+				type: "string",
+				id: 3
+			},
+			color: {
+				type: "uint32",
+				id: 4
+			},
+			color_start: {
+				type: "uint32",
+				id: 5
+			},
+			color_end: {
+				type: "uint32",
+				id: 6
+			},
+			color_border: {
+				type: "uint32",
+				id: 7
+			},
+			is_lighted: {
+				type: "uint32",
+				id: 8
+			},
+			guard_level: {
+				type: "uint32",
+				id: 9
+			},
+			room_id: {
+				type: "uint32",
+				id: 12
+			},
+			score: {
+				type: "uint32",
+				id: 13
+			}
+		} },
+		RankInfo: { fields: { rank: {
+			type: "uint32",
+			id: 1
+		} } },
+		UserInfo: {
+			fields: {
+				uid: {
+					type: "uint64",
+					id: 1
+				},
+				base: {
+					type: "BaseInfo",
+					id: 2
+				},
+				medal_info: {
+					type: "MedalInfo",
+					id: 3
+				},
+				wealth: {
+					type: "WealthInfo",
+					id: 4
+				},
+				guard: {
+					type: "GuardInfo",
+					id: 6
+				}
+			},
+			nested: {
+				BaseInfo: {
+					fields: {
+						uname: {
+							type: "string",
+							id: 1
+						},
+						face: {
+							type: "string",
+							id: 2
+						},
+						origin_info: {
+							type: "OriginInfo",
+							id: 6
+						},
+						name_color_str: {
+							type: "string",
+							id: 8
+						}
+					},
+					nested: { OriginInfo: { fields: {
+						name: {
+							type: "string",
+							id: 1
+						},
+						face: {
+							type: "string",
+							id: 2
+						}
+					} } }
+				},
+				MedalInfo: { fields: {
+					medal_name: {
+						type: "string",
+						id: 1
+					},
+					medal_level: {
+						type: "uint32",
+						id: 2
+					},
+					color_start: {
+						type: "uint32",
+						id: 3
+					},
+					color_end: {
+						type: "uint32",
+						id: 4
+					},
+					color_border: {
+						type: "uint32",
+						id: 5
+					},
+					color: {
+						type: "uint32",
+						id: 6
+					},
+					id: {
+						type: "uint32",
+						id: 7
+					},
+					is_lighted: {
+						type: "uint32",
+						id: 9
+					},
+					ruid: {
+						type: "uint64",
+						id: 10
+					},
+					guard_level: {
+						type: "uint32",
+						id: 11
+					},
+					score: {
+						type: "uint32",
+						id: 12
+					},
+					guard_icon: {
+						type: "string",
+						id: 13
+					},
+					v2_medal_color_start: {
+						type: "string",
+						id: 15
+					},
+					v2_medal_color_end: {
+						type: "string",
+						id: 16
+					},
+					v2_medal_color_border: {
+						type: "string",
+						id: 17
+					},
+					v2_medal_color_text: {
+						type: "string",
+						id: 18
+					},
+					v2_medal_color_level: {
+						type: "string",
+						id: 19
+					}
+				} },
+				WealthInfo: { fields: { level: {
+					type: "uint32",
+					id: 1
+				} } },
+				GuardInfo: { fields: {
+					level: {
+						type: "uint32",
+						id: 1
+					},
+					expired_str: {
+						type: "string",
+						id: 2
+					}
+				} }
+			}
+		}
+	}
+} } }).lookupType("InteractWordV2");
+var decode = (base64Data) => {
+	if (!base64Data) return null;
+	const binaryData = Uint8Array.from(atob(base64Data), (c) => c.charCodeAt(0));
+	const message = InteractWordV2Message.decode(binaryData);
+	return InteractWordV2Message.toObject(message, {
+		longs: Number,
+		enums: Number,
+		bytes: String,
+		defaults: false,
+		arrays: true,
+		objects: true,
+		oneofs: true
+	});
+};
+var parserInteractWord = (data, roomId) => {
+	const rawData = data.data;
+	let actionType = "unknown";
+	if (rawData.msg_type === 1) actionType = "enter";
+	else if (rawData.msg_type === 2) actionType = "follow";
+	else if (rawData.msg_type === 3) actionType = "share";
+	return {
+		user: {
+			uid: rawData.uid,
+			uname: rawData.uname,
+			face: rawData?.face,
+			badge: rawData.fans_medal?.target_id ? {
+				active: !!rawData.fans_medal?.is_lighted,
+				name: rawData.fans_medal?.medal_name,
+				level: rawData.fans_medal?.medal_level,
+				color: intToColorHex(rawData.fans_medal?.medal_color),
+				gradient: [
+					intToColorHex(rawData.fans_medal?.medal_color_start),
+					intToColorHex(rawData.fans_medal?.medal_color_start),
+					intToColorHex(rawData.fans_medal?.medal_color_end)
+				],
+				anchor: {
+					uid: rawData.fans_medal?.target_id,
+					uname: "",
+					room_id: rawData.fans_medal?.anchor_roomid,
+					is_same_room: rawData.fans_medal?.anchor_roomid === roomId
+				}
+			} : void 0,
+			identity: {
+				rank: 0,
+				guard_level: rawData.privilege_type,
+				room_admin: false
+			}
+		},
+		action: actionType,
+		timestamp: Math.ceil(rawData.trigger_time / 1e6)
+	};
+};
+var parserInteractWordV2 = (data, roomId) => {
+	const decodedData = decode(data.data.pb);
+	let actionType = "unknown";
+	if (decodedData.msg_type === 1) actionType = "enter";
+	else if (decodedData.msg_type === 2) actionType = "follow";
+	else if (decodedData.msg_type === 3) actionType = "share";
+	const userInfo = decodedData.uinfo || {};
+	const fansMedal = decodedData.fans_medal || userInfo?.medal_info;
+	const anchorUid = fansMedal?.target_id || fansMedal?.ruid;
+	return {
+		user: {
+			uid: userInfo.uid || decodedData.uid,
+			uname: userInfo.base?.uname || decodedData.uname,
+			face: userInfo.base?.face,
+			badge: fansMedal && anchorUid ? {
+				active: !!fansMedal.is_lighted,
+				name: fansMedal.medal_name,
+				level: fansMedal.medal_level,
+				color: intToColorHex(fansMedal.color),
+				gradient: [
+					intToColorHex(fansMedal.color_start),
+					intToColorHex(fansMedal.color_start),
+					intToColorHex(fansMedal.color_end)
+				],
+				anchor: {
+					uid: anchorUid,
+					uname: "",
+					room_id: fansMedal.room_id,
+					is_same_room: fansMedal.room_id === roomId
+				}
+			} : void 0,
+			identity: {
+				rank: 0,
+				guard_level: fansMedal?.guard_level || userInfo?.guard?.level || 0,
+				room_admin: false
+			}
+		},
+		action: actionType,
+		timestamp: Math.ceil(decodedData.trigger_time / 1e6)
+	};
+};
+var parserGuard = (data, roomId) => {
+	const rawData = data.data;
+	const uname = /<%(.*)%>/.exec(rawData.copy_writing)?.[1] || "";
+	return {
+		user: {
+			uid: rawData.uid,
+			uname,
+			identity: {
+				rank: 0,
+				guard_level: rawData.privilege_type,
+				room_admin: false
+			}
+		},
+		action: "enter",
+		timestamp: Math.ceil(rawData.trigger_time / 1e6)
+	};
+};
+var parserLike = (data, roomId) => {
+	const rawData = data.data;
+	return {
+		user: {
+			uid: rawData.uid,
+			uname: rawData.uname,
+			badge: rawData.fans_medal?.target_id ? {
+				active: rawData.fans_medal?.is_lighted,
+				name: rawData.fans_medal?.medal_name,
+				level: rawData.fans_medal?.medal_level,
+				color: intToColorHex(rawData.fans_medal?.medal_color),
+				gradient: [
+					intToColorHex(rawData.fans_medal?.medal_color_start),
+					intToColorHex(rawData.fans_medal?.medal_color_start),
+					intToColorHex(rawData.fans_medal?.medal_color_end)
+				],
+				anchor: {
+					uid: rawData.fans_medal?.target_id,
+					uname: "",
+					room_id: rawData.fans_medal?.anchor_roomid,
+					is_same_room: rawData.fans_medal?.anchor_roomid === roomId
+				}
+			} : void 0
+		},
+		action: "like",
+		timestamp: Date.now()
+	};
+};
+var parser8 = (data, roomId) => {
+	const msgType = data.cmd;
+	if (msgType === "ENTRY_EFFECT") return parserGuard(data, roomId);
+	if (msgType === "LIKE_INFO_V3_CLICK") return parserLike(data, roomId);
+	if (msgType === "INTERACT_WORD_V2") return parserInteractWordV2(data, roomId);
+	return parserInteractWord(data, roomId);
+};
+var INTERACT_WORD = {
+	parser: parser8,
+	eventName: "INTERACT_WORD",
+	handlerName: "onUserAction"
+};
+var ENTRY_EFFECT = {
+	parser: parser8,
+	eventName: "ENTRY_EFFECT",
+	handlerName: "onUserAction"
+};
+var LIKE_INFO_V3_CLICK = {
+	parser: parser8,
+	eventName: "LIKE_INFO_V3_CLICK",
+	handlerName: "onUserAction"
+};
+var INTERACT_WORD_V2 = {
+	parser: parser8,
+	eventName: "INTERACT_WORD_V2",
+	handlerName: "onUserAction"
+};
+var parser9 = (data) => {
+	return { count: data.data.click_count };
+};
+var LIKE_INFO_V3_UPDATE = {
+	parser: parser9,
+	eventName: "LIKE_INFO_V3_UPDATE",
+	handlerName: "onLikedChange"
+};
+var parser10 = (data) => {
+	return { count: data.data.count };
+};
+var ONLINE_RANK_COUNT = {
+	parser: parser10,
+	eventName: "ONLINE_RANK_COUNT",
+	handlerName: "onRankCountChange"
+};
+var parser11 = (data, roomId) => {
+	const rawData = data.data;
+	return {
+		id: rawData.lot_id,
+		user: {
+			uid: rawData.sender_uid,
+			uname: rawData.sender_name,
+			face: rawData.sender_face
+		},
+		start_time: rawData.start_time,
+		end_time: rawData.end_time,
+		duration: rawData.last_time,
+		danmu: rawData.danmu,
+		awards: rawData.awards,
+		total_price: rawData.total_price,
+		wait_num: rawData.wait_num
+	};
+};
+var POPULARITY_RED_POCKET_START = {
+	parser: parser11,
+	eventName: "POPULARITY_RED_POCKET_START",
+	handlerName: "onRedPocketStart"
+};
+var parser12 = (data, roomId) => {
+	const rawData = data.data;
+	return {
+		id: rawData.lot_id,
+		total_num: rawData.total_num,
+		winner: rawData.winner_info.map((item) => ({
+			uid: item[0],
+			uname: item[1],
+			award_id: item[3],
+			...rawData.awards[item[3]]
+		})),
+		awards: rawData.awards
+	};
+};
+var POPULARITY_RED_POCKET_WINNER_LIST = {
+	parser: parser12,
+	eventName: "POPULARITY_RED_POCKET_WINNER_LIST",
+	handlerName: "onRedPocketEnd"
+};
+var parser13 = (data, roomId) => {
+	return {
+		type: data.cmd === "room_admin_entrance" ? "set" : "revoke",
+		uid: data.uid
+	};
+};
+var room_admin_entrance = {
+	parser: parser13,
+	eventName: "room_admin_entrance",
+	handlerName: "onRoomAdminSet"
+};
+var ROOM_ADMIN_REVOKE = {
+	parser: parser13,
+	eventName: "ROOM_ADMIN_REVOKE",
+	handlerName: "onRoomAdminSet"
+};
+var parser14 = (data) => {
+	const rawData = data.data;
+	return {
+		title: rawData.title,
+		parent_area_id: rawData.parent_area_id,
+		parent_area_name: rawData.parent_area_name,
+		area_id: rawData.area_id,
+		area_name: rawData.area_name
+	};
+};
+var ROOM_CHANGE = {
+	parser: parser14,
+	eventName: "ROOM_CHANGE",
+	handlerName: "onRoomInfoChange"
+};
+var parser15 = (data, roomId) => {
+	const msgType = data.cmd;
+	const rawData = data.data;
+	return {
+		type: msgType === "ROOM_SILENT_OFF" ? "off" : rawData.type,
+		level: rawData.level,
+		second: rawData.second
+	};
+};
+var ROOM_SILENT_ON = {
+	parser: parser15,
+	eventName: "ROOM_SILENT_ON",
+	handlerName: "onRoomSilent"
+};
+var ROOM_SILENT_OFF = {
+	parser: parser15,
+	eventName: "ROOM_SILENT_OFF",
+	handlerName: "onRoomSilent"
+};
+var parser16 = (data) => {
+	const rawData = data.data;
+	return {
+		user: {
+			uid: rawData.uid,
+			uname: rawData.uname,
+			face: rawData.face,
+			badge: rawData.medal_info?.medal_level ? {
+				active: rawData.medal_info.is_lighted === 1,
+				name: rawData.medal_info.medal_name,
+				level: rawData.medal_info.medal_level,
+				color: intToColorHex(rawData.medal_info.medal_color),
+				gradient: [
+					intToColorHex(rawData.medal_info.medal_color_start),
+					intToColorHex(rawData.medal_info.medal_color_start),
+					intToColorHex(rawData.medal_info.medal_color_end)
+				],
+				anchor: {
+					uid: rawData.medal_info.target_id,
+					uname: rawData.medal_info.anchor_uname,
+					room_id: rawData.medal_info.anchor_roomid
+				}
+			} : void 0,
+			identity: {
+				rank: 0,
+				guard_level: rawData.guard_level,
+				room_admin: false
+			}
+		},
+		gift_id: rawData.giftId,
+		gift_name: rawData.giftName,
+		coin_type: rawData.coin_type,
+		price: rawData.price,
+		amount: rawData.num,
+		send_master: rawData.send_master?.uid ? {
+			uid: rawData.send_master.uid,
+			uname: rawData.send_master.uname,
+			room_id: rawData.send_master.room_id
+		} : void 0,
+		combo: rawData.batch_combo_id ? {
+			batch_id: rawData.batch_combo_id,
+			combo_num: rawData.super_batch_gift_num,
+			total_price: rawData.combo_total_coin
+		} : void 0
+	};
+};
+var SEND_GIFT = {
+	parser: parser16,
+	eventName: "SEND_GIFT",
+	handlerName: "onGift"
+};
+var parser17 = (data, roomId) => {
+	const rawData = data.data;
+	const { medal_info, user_info } = data.data;
+	return {
+		id: rawData.id,
+		user: {
+			uid: rawData.uid,
+			uname: rawData.user_info.uname,
+			badge: medal_info ? {
+				active: medal_info.is_lighted === 1,
+				name: medal_info.medal_name,
+				level: medal_info.medal_level,
+				color: medal_info.medal_color,
+				anchor: {
+					uid: medal_info.target_id,
+					uname: medal_info.anchor_uname,
+					room_id: medal_info.anchor_roomid,
+					is_same_room: medal_info.anchor_roomid === roomId
+				}
+			} : void 0,
+			identity: {
+				rank: 0,
+				guard_level: user_info.guard_level || 0,
+				room_admin: user_info.manager === 1
+			}
+		},
+		content: rawData.message,
+		content_color: rawData.background_price_color,
+		price: rawData.price,
+		time: rawData.time
+	};
+};
+var SUPER_CHAT_MESSAGE = {
+	parser: parser17,
+	eventName: "SUPER_CHAT_MESSAGE",
+	handlerName: "onIncomeSuperChat"
+};
+var parser18 = (data, roomId) => {
+	return {
+		type: data.cmd === "WARNING" ? "warning" : "cut",
+		msg: data.msg
+	};
+};
+var WARNING = {
+	parser: parser18,
+	eventName: "WARNING",
+	handlerName: "onRoomWarn"
+};
+var CUT_OFF = {
+	parser: parser18,
+	eventName: "CUT_OFF",
+	handlerName: "onRoomWarn"
+};
+var parser19 = (data) => {
+	const rawData = data.data;
+	return {
+		num: rawData.num,
+		text_small: rawData.text_small
+	};
+};
+var WATCHED_CHANGE = {
+	parser: parser19,
+	eventName: "WATCHED_CHANGE",
+	handlerName: "onWatchedChange"
+};
+var normalizeDanmu = (msgType, body, rawBody) => {
+	const timestamp = Date.now();
+	const randomText = Math.floor(Math.random() * 1e4).toString();
+	return {
+		id: `${timestamp}:${msgType}:${body.user?.uid}:${randomText}`,
+		timestamp,
+		type: msgType,
+		body,
+		raw: rawBody
+	};
+};
+var listenAll = (instance, roomId, handler) => {
+	if (!handler) return;
+	const rawHandler = handler.raw || {};
+	const rawHandlerNames = new Set(Object.keys(rawHandler));
+	const isHandleRaw = rawHandlerNames.size > 0;
+	if (handler.onOpen) instance.on("open", () => {
+		handler.onOpen?.();
+	});
+	if (handler.onClose) instance.on("close", () => {
+		handler.onClose?.();
+	});
+	if (handler.onStartListen) instance.on("live", () => {
+		handler.onStartListen?.();
+	});
+	if (handler[HEARTBEAT.handlerName] || rawHandlerNames.has(HEARTBEAT.eventName)) {
+		rawHandlerNames.delete(HEARTBEAT.eventName);
+		instance.on(HEARTBEAT.eventName, (data) => {
+			isHandleRaw && rawHandler[HEARTBEAT.eventName]?.(data);
+			const parsedData = HEARTBEAT.parser(data);
+			handler[HEARTBEAT.handlerName]?.(normalizeDanmu(HEARTBEAT.eventName, parsedData, data));
+		});
+	}
+	if (handler[LIVE.handlerName] || rawHandlerNames.has(LIVE.eventName)) {
+		rawHandlerNames.delete(LIVE.eventName);
+		instance.on(LIVE.eventName, (data) => {
+			isHandleRaw && rawHandler[LIVE.eventName]?.(data.data);
+			const parsedData = LIVE.parser(data.data);
+			handler[LIVE.handlerName]?.(normalizeDanmu(LIVE.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[PREPARING.handlerName] || rawHandlerNames.has(PREPARING.eventName)) {
+		rawHandlerNames.delete(LIVE.eventName);
+		instance.on(PREPARING.eventName, (data) => {
+			isHandleRaw && rawHandler[PREPARING.eventName]?.(data.data);
+			const parsedData = PREPARING.parser(data.data);
+			handler[PREPARING.handlerName]?.(normalizeDanmu(PREPARING.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[ANCHOR_LOT_AWARD.handlerName] || rawHandlerNames.has(ANCHOR_LOT_AWARD.eventName)) {
+		rawHandlerNames.delete(ANCHOR_LOT_AWARD.eventName);
+		instance.on(ANCHOR_LOT_AWARD.eventName, (data) => {
+			isHandleRaw && rawHandler[ANCHOR_LOT_AWARD.eventName]?.(data.data);
+			const parsedData = ANCHOR_LOT_AWARD.parser(data.data, roomId);
+			handler[ANCHOR_LOT_AWARD.handlerName]?.(normalizeDanmu(ANCHOR_LOT_AWARD.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[ANCHOR_LOT_START.handlerName] || rawHandlerNames.has(ANCHOR_LOT_START.eventName)) {
+		rawHandlerNames.delete(ANCHOR_LOT_START.eventName);
+		instance.on(ANCHOR_LOT_START.eventName, (data) => {
+			isHandleRaw && rawHandler[ANCHOR_LOT_START.eventName]?.(data.data);
+			const parsedData = ANCHOR_LOT_START.parser(data.data, roomId);
+			handler[ANCHOR_LOT_START.handlerName]?.(normalizeDanmu(ANCHOR_LOT_START.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[DANMU_MSG.handlerName] || rawHandlerNames.has(DANMU_MSG.eventName)) {
+		rawHandlerNames.delete(DANMU_MSG.eventName);
+		instance.on(DANMU_MSG.eventName, (data) => {
+			isHandleRaw && rawHandler[DANMU_MSG.eventName]?.(data.data);
+			const parsedData = DANMU_MSG.parser(data.data, roomId);
+			if (!parsedData) return;
+			handler[DANMU_MSG.handlerName]?.(normalizeDanmu(DANMU_MSG.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[GUARD_BUY.handlerName] || rawHandlerNames.has(GUARD_BUY.eventName)) {
+		rawHandlerNames.delete(GUARD_BUY.eventName);
+		instance.on(GUARD_BUY.eventName, (data) => {
+			isHandleRaw && rawHandler[GUARD_BUY.eventName]?.(data.data);
+			const parsedData = GUARD_BUY.parser(data.data);
+			handler[GUARD_BUY.handlerName]?.(normalizeDanmu(GUARD_BUY.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[INTERACT_WORD.handlerName] || handler[ENTRY_EFFECT.handlerName] || handler[LIKE_INFO_V3_CLICK.handlerName] || handler[INTERACT_WORD_V2.handlerName] || rawHandlerNames.has(INTERACT_WORD.eventName) || rawHandlerNames.has(ENTRY_EFFECT.eventName) || rawHandlerNames.has(LIKE_INFO_V3_CLICK.eventName) || rawHandlerNames.has(INTERACT_WORD_V2.eventName)) {
+		rawHandlerNames.delete(INTERACT_WORD.eventName);
+		rawHandlerNames.delete(ENTRY_EFFECT.eventName);
+		rawHandlerNames.delete(LIKE_INFO_V3_CLICK.eventName);
+		rawHandlerNames.delete(INTERACT_WORD_V2.eventName);
+		instance.on(INTERACT_WORD.eventName, (data) => {
+			isHandleRaw && rawHandler[INTERACT_WORD.eventName]?.(data.data);
+			const parsedData = INTERACT_WORD.parser(data.data, roomId);
+			handler[INTERACT_WORD.handlerName]?.(normalizeDanmu(INTERACT_WORD.eventName, parsedData, data.data));
+		});
+		instance.on(ENTRY_EFFECT.eventName, (data) => {
+			isHandleRaw && rawHandler[ENTRY_EFFECT.eventName]?.(data.data);
+			const parsedData = ENTRY_EFFECT.parser(data.data, roomId);
+			handler[ENTRY_EFFECT.handlerName]?.(normalizeDanmu(ENTRY_EFFECT.eventName, parsedData, data.data));
+		});
+		instance.on(LIKE_INFO_V3_CLICK.eventName, (data) => {
+			isHandleRaw && rawHandler[LIKE_INFO_V3_CLICK.eventName]?.(data.data);
+			const parsedData = LIKE_INFO_V3_CLICK.parser(data.data, roomId);
+			handler[LIKE_INFO_V3_CLICK.handlerName]?.(normalizeDanmu(LIKE_INFO_V3_CLICK.eventName, parsedData, data.data));
+		});
+		instance.on(INTERACT_WORD_V2.eventName, (data) => {
+			isHandleRaw && rawHandler[INTERACT_WORD_V2.eventName]?.(data.data);
+			const parsedData = INTERACT_WORD_V2.parser(data.data, roomId);
+			handler[INTERACT_WORD_V2.handlerName]?.(normalizeDanmu(INTERACT_WORD_V2.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[LIKE_INFO_V3_UPDATE.handlerName] || rawHandlerNames.has(LIKE_INFO_V3_UPDATE.eventName)) {
+		rawHandlerNames.delete(LIKE_INFO_V3_UPDATE.eventName);
+		instance.on(LIKE_INFO_V3_UPDATE.eventName, (data) => {
+			isHandleRaw && rawHandler[LIKE_INFO_V3_UPDATE.eventName]?.(data.data);
+			const parsedData = LIKE_INFO_V3_UPDATE.parser(data.data);
+			handler[LIKE_INFO_V3_UPDATE.handlerName]?.(normalizeDanmu(LIKE_INFO_V3_UPDATE.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[ONLINE_RANK_COUNT.handlerName] || rawHandlerNames.has(ONLINE_RANK_COUNT.eventName)) {
+		rawHandlerNames.delete(ONLINE_RANK_COUNT.eventName);
+		instance.on(ONLINE_RANK_COUNT.eventName, (data) => {
+			isHandleRaw && rawHandler[ONLINE_RANK_COUNT.eventName]?.(data.data);
+			const parsedData = ONLINE_RANK_COUNT.parser(data.data);
+			handler[ONLINE_RANK_COUNT.handlerName]?.(normalizeDanmu(ONLINE_RANK_COUNT.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[POPULARITY_RED_POCKET_START.handlerName] || rawHandlerNames.has(POPULARITY_RED_POCKET_START.eventName)) {
+		rawHandlerNames.delete(POPULARITY_RED_POCKET_START.eventName);
+		instance.on(POPULARITY_RED_POCKET_START.eventName, (data) => {
+			isHandleRaw && rawHandler[POPULARITY_RED_POCKET_START.eventName]?.(data.data);
+			const parsedData = POPULARITY_RED_POCKET_START.parser(data.data, roomId);
+			handler[POPULARITY_RED_POCKET_START.handlerName]?.(normalizeDanmu(POPULARITY_RED_POCKET_START.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[POPULARITY_RED_POCKET_WINNER_LIST.handlerName] || rawHandlerNames.has(POPULARITY_RED_POCKET_WINNER_LIST.eventName)) {
+		rawHandlerNames.delete(POPULARITY_RED_POCKET_WINNER_LIST.eventName);
+		instance.on(POPULARITY_RED_POCKET_WINNER_LIST.eventName, (data) => {
+			isHandleRaw && rawHandler[POPULARITY_RED_POCKET_WINNER_LIST.eventName]?.(data.data);
+			const parsedData = POPULARITY_RED_POCKET_WINNER_LIST.parser(data.data, roomId);
+			handler[POPULARITY_RED_POCKET_WINNER_LIST.handlerName]?.(normalizeDanmu(POPULARITY_RED_POCKET_WINNER_LIST.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[room_admin_entrance.handlerName] || handler[ROOM_ADMIN_REVOKE.handlerName] || rawHandlerNames.has(room_admin_entrance.eventName) || rawHandlerNames.has(ROOM_SILENT_OFF.eventName)) {
+		rawHandlerNames.delete(room_admin_entrance.eventName);
+		rawHandlerNames.delete(ROOM_ADMIN_REVOKE.eventName);
+		instance.on(room_admin_entrance.eventName, (data) => {
+			isHandleRaw && rawHandler[room_admin_entrance.eventName]?.(data.data);
+			const parsedData = room_admin_entrance.parser(data.data, roomId);
+			handler[room_admin_entrance.handlerName]?.(normalizeDanmu(room_admin_entrance.eventName, parsedData, data.data));
+		});
+		instance.on(ROOM_ADMIN_REVOKE.eventName, (data) => {
+			isHandleRaw && rawHandler[ROOM_ADMIN_REVOKE.eventName]?.(data.data);
+			const parsedData = ROOM_ADMIN_REVOKE.parser(data.data, roomId);
+			handler[ROOM_ADMIN_REVOKE.handlerName]?.(normalizeDanmu(ROOM_ADMIN_REVOKE.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[ROOM_CHANGE.handlerName] || rawHandlerNames.has(ROOM_CHANGE.eventName)) {
+		rawHandlerNames.delete(ROOM_CHANGE.eventName);
+		instance.on(ROOM_CHANGE.eventName, (data) => {
+			isHandleRaw && rawHandler[ROOM_CHANGE.eventName]?.(data.data);
+			const parsedData = ROOM_CHANGE.parser(data.data);
+			handler[ROOM_CHANGE.handlerName]?.(normalizeDanmu(ROOM_CHANGE.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[ROOM_SILENT_ON.handlerName] || handler[ROOM_SILENT_OFF.handlerName] || rawHandlerNames.has(ROOM_SILENT_ON.eventName) || rawHandlerNames.has(ROOM_SILENT_OFF.eventName)) {
+		rawHandlerNames.delete(ROOM_SILENT_ON.eventName);
+		rawHandlerNames.delete(ROOM_SILENT_OFF.eventName);
+		instance.on(ROOM_SILENT_ON.eventName, (data) => {
+			isHandleRaw && rawHandler[ROOM_SILENT_ON.eventName]?.(data.data);
+			const parsedData = ROOM_SILENT_ON.parser(data.data, roomId);
+			handler[ROOM_SILENT_ON.handlerName]?.(normalizeDanmu(ROOM_SILENT_ON.eventName, parsedData, data.data));
+		});
+		instance.on(ROOM_SILENT_OFF.eventName, (data) => {
+			isHandleRaw && rawHandler[ROOM_SILENT_OFF.eventName]?.(data.data);
+			const parsedData = ROOM_SILENT_OFF.parser(data.data, roomId);
+			handler[ROOM_SILENT_OFF.handlerName]?.(normalizeDanmu(ROOM_SILENT_OFF.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[SEND_GIFT.handlerName] || rawHandlerNames.has(SEND_GIFT.eventName)) {
+		rawHandlerNames.delete(SEND_GIFT.eventName);
+		instance.on(SEND_GIFT.eventName, (data) => {
+			isHandleRaw && rawHandler[SEND_GIFT.eventName]?.(data.data);
+			const parsedData = SEND_GIFT.parser(data.data);
+			handler[SEND_GIFT.handlerName]?.(normalizeDanmu(SEND_GIFT.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[SUPER_CHAT_MESSAGE.handlerName] || rawHandlerNames.has(SUPER_CHAT_MESSAGE.eventName)) {
+		rawHandlerNames.delete(SUPER_CHAT_MESSAGE.eventName);
+		instance.on(SUPER_CHAT_MESSAGE.eventName, (data) => {
+			isHandleRaw && rawHandler[SUPER_CHAT_MESSAGE.eventName]?.(data.data);
+			const parsedData = SUPER_CHAT_MESSAGE.parser(data.data, roomId);
+			handler[SUPER_CHAT_MESSAGE.handlerName]?.(normalizeDanmu(SUPER_CHAT_MESSAGE.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[WARNING.handlerName] || handler[CUT_OFF.handlerName] || rawHandlerNames.has(WARNING.eventName) || rawHandlerNames.has(CUT_OFF.eventName)) {
+		rawHandlerNames.delete(WARNING.eventName);
+		rawHandlerNames.delete(CUT_OFF.eventName);
+		instance.on(WARNING.eventName, (data) => {
+			isHandleRaw && rawHandler[WARNING.eventName]?.(data.data);
+			const parsedData = WARNING.parser(data.data, roomId);
+			handler[WARNING.handlerName]?.(normalizeDanmu(WARNING.eventName, parsedData, data.data));
+		});
+		instance.on(CUT_OFF.eventName, (data) => {
+			isHandleRaw && rawHandler[CUT_OFF.eventName]?.(data.data);
+			const parsedData = CUT_OFF.parser(data.data, roomId);
+			handler[CUT_OFF.handlerName]?.(normalizeDanmu(CUT_OFF.eventName, parsedData, data.data));
+		});
+	}
+	if (handler[WATCHED_CHANGE.handlerName] || rawHandlerNames.has(WATCHED_CHANGE.eventName)) {
+		rawHandlerNames.delete(WATCHED_CHANGE.eventName);
+		instance.on(WATCHED_CHANGE.eventName, (data) => {
+			isHandleRaw && rawHandler[WATCHED_CHANGE.eventName]?.(data.data);
+			const parsedData = WATCHED_CHANGE.parser(data.data);
+			handler[WATCHED_CHANGE.handlerName]?.(normalizeDanmu(WATCHED_CHANGE.eventName, parsedData, data.data));
+		});
+	}
+	for (const eventName of rawHandlerNames) instance.on(eventName, (data) => {
+		rawHandler[eventName]?.(data.data);
+	});
+};
+//#endregion
+//#region ../../packages/live/node_modules/blive-message-listener/dist/index.js
+var GuardLevel = /* @__PURE__ */ ((GuardLevel2) => {
+	GuardLevel2[GuardLevel2["None"] = 0] = "None";
+	GuardLevel2[GuardLevel2["Zongdu"] = 1] = "Zongdu";
+	GuardLevel2[GuardLevel2["Tidu"] = 2] = "Tidu";
+	GuardLevel2[GuardLevel2["Jianzhang"] = 3] = "Jianzhang";
+	return GuardLevel2;
+})(GuardLevel || {});
+var startListen = (roomId, handler, options) => {
+	const live = new xe(roomId, options?.ws);
+	listenAll(live, roomId, handler);
+	return {
+		live,
+		roomId: live.roomId,
+		get online() {
+			return live.online;
+		},
+		get closed() {
+			return live.closed;
+		},
+		close: () => live.close(),
+		getAttention: () => live.getOnline(),
+		getOnline: () => live.getOnline(),
+		reconnect: () => live.reconnect(),
+		heartbeat: () => live.heartbeat(),
+		send: (op, data) => live.send(op, data)
+	};
+};
 //#endregion
 //#region ../../node_modules/protobufjs/src/util/longbits.js
 var require_longbits = /* @__PURE__ */ __commonJSMin(((exports, module) => {
@@ -276718,214 +276086,6 @@ var require_index_minimal = /* @__PURE__ */ __commonJSMin(((exports) => {
 		protobuf.Reader._configure(protobuf.BufferReader);
 	}
 	configure();
-}));
-//#endregion
-//#region ../../node_modules/@protobufjs/codegen/index.js
-var require_codegen = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = codegen;
-	var reservedRe = /^(?:do|if|in|for|let|new|try|var|case|else|enum|eval|false|null|this|true|void|with|break|catch|class|const|super|throw|while|yield|delete|export|import|public|return|static|switch|typeof|default|extends|finally|package|private|continue|debugger|function|arguments|interface|protected|implements|instanceof)$/;
-	/**
-	* Begins generating a function.
-	* @memberof util
-	* @param {string[]} functionParams Function parameter names
-	* @param {string} [functionName] Function name if not anonymous
-	* @returns {Codegen} Appender that appends code to the function's body
-	*/
-	function codegen(functionParams, functionName) {
-		/* istanbul ignore if */
-		if (typeof functionParams === "string") {
-			functionName = functionParams;
-			functionParams = void 0;
-		}
-		var body = [];
-		/**
-		* Appends code to the function's body or finishes generation.
-		* @typedef Codegen
-		* @type {function}
-		* @param {string|Object.<string,*>} [formatStringOrScope] Format string or, to finish the function, an object of additional scope variables, if any
-		* @param {...*} [formatParams] Format parameters
-		* @returns {Codegen|Function} Itself or the generated function if finished
-		* @throws {Error} If format parameter counts do not match
-		*/
-		function Codegen(formatStringOrScope) {
-			if (typeof formatStringOrScope !== "string") {
-				var source = toString();
-				if (codegen.verbose) console.log("codegen: " + source);
-				source = "return " + source;
-				if (formatStringOrScope) {
-					var scopeKeys = Object.keys(formatStringOrScope), scopeParams = new Array(scopeKeys.length + 1), scopeValues = new Array(scopeKeys.length), scopeOffset = 0;
-					while (scopeOffset < scopeKeys.length) {
-						scopeParams[scopeOffset] = scopeKeys[scopeOffset];
-						scopeValues[scopeOffset] = formatStringOrScope[scopeKeys[scopeOffset++]];
-					}
-					scopeParams[scopeOffset] = source;
-					return Function.apply(null, scopeParams).apply(null, scopeValues);
-				}
-				return Function(source)();
-			}
-			var formatParams = new Array(arguments.length - 1), formatOffset = 0;
-			while (formatOffset < formatParams.length) formatParams[formatOffset] = arguments[++formatOffset];
-			formatOffset = 0;
-			formatStringOrScope = formatStringOrScope.replace(/%([%dfijs])/g, function replace($0, $1) {
-				var value = formatParams[formatOffset++];
-				switch ($1) {
-					case "d":
-					case "f": return String(Number(value));
-					case "i": return String(Math.floor(value));
-					case "j": return JSON.stringify(value);
-					case "s": return String(value);
-				}
-				return "%";
-			});
-			if (formatOffset !== formatParams.length) throw Error("parameter count mismatch");
-			body.push(formatStringOrScope);
-			return Codegen;
-		}
-		function toString(functionNameOverride) {
-			return "function " + safeFunctionName(functionNameOverride || functionName) + "(" + (functionParams && functionParams.join(",") || "") + "){\n  " + body.join("\n  ") + "\n}";
-		}
-		Codegen.toString = toString;
-		return Codegen;
-	}
-	/**
-	* Begins generating a function.
-	* @memberof util
-	* @function codegen
-	* @param {string} [functionName] Function name if not anonymous
-	* @returns {Codegen} Appender that appends code to the function's body
-	* @variation 2
-	*/
-	/**
-	* When set to `true`, codegen will log generated code to console. Useful for debugging.
-	* @name util.codegen.verbose
-	* @type {boolean}
-	*/
-	codegen.verbose = false;
-	function safeFunctionName(name) {
-		if (!name) return "";
-		name = String(name).replace(/[^\w$]/g, "");
-		if (!name) return "";
-		if (/^\d/.test(name)) name = "_" + name;
-		return reservedRe.test(name) ? name + "_" : name;
-	}
-}));
-//#endregion
-//#region ../../node_modules/@protobufjs/fetch/index.js
-var require_fetch = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = fetch;
-	var asPromise = require_aspromise();
-	var fs = require_inquire()("fs");
-	/**
-	* Node-style callback as used by {@link util.fetch}.
-	* @typedef FetchCallback
-	* @type {function}
-	* @param {?Error} error Error, if any, otherwise `null`
-	* @param {string} [contents] File contents, if there hasn't been an error
-	* @returns {undefined}
-	*/
-	/**
-	* Options as used by {@link util.fetch}.
-	* @typedef FetchOptions
-	* @type {Object}
-	* @property {boolean} [binary=false] Whether expecting a binary response
-	* @property {boolean} [xhr=false] If `true`, forces the use of XMLHttpRequest
-	*/
-	/**
-	* Fetches the contents of a file.
-	* @memberof util
-	* @param {string} filename File path or url
-	* @param {FetchOptions} options Fetch options
-	* @param {FetchCallback} callback Callback function
-	* @returns {undefined}
-	*/
-	function fetch(filename, options, callback) {
-		if (typeof options === "function") {
-			callback = options;
-			options = {};
-		} else if (!options) options = {};
-		if (!callback) return asPromise(fetch, this, filename, options);
-		if (!options.xhr && fs && fs.readFile) return fs.readFile(filename, function fetchReadFileCallback(err, contents) {
-			return err && typeof XMLHttpRequest !== "undefined" ? fetch.xhr(filename, options, callback) : err ? callback(err) : callback(null, options.binary ? contents : contents.toString("utf8"));
-		});
-		return fetch.xhr(filename, options, callback);
-	}
-	/**
-	* Fetches the contents of a file.
-	* @name util.fetch
-	* @function
-	* @param {string} path File path or url
-	* @param {FetchCallback} callback Callback function
-	* @returns {undefined}
-	* @variation 2
-	*/
-	/**
-	* Fetches the contents of a file.
-	* @name util.fetch
-	* @function
-	* @param {string} path File path or url
-	* @param {FetchOptions} [options] Fetch options
-	* @returns {Promise<string|Uint8Array>} Promise
-	* @variation 3
-	*/
-	fetch.xhr = function fetch_xhr(filename, options, callback) {
-		var xhr = new XMLHttpRequest();
-		xhr.onreadystatechange = function fetchOnReadyStateChange() {
-			if (xhr.readyState !== 4) return void 0;
-			if (xhr.status !== 0 && xhr.status !== 200) return callback(Error("status " + xhr.status));
-			if (options.binary) {
-				var buffer = xhr.response;
-				if (!buffer) {
-					buffer = [];
-					for (var i = 0; i < xhr.responseText.length; ++i) buffer.push(xhr.responseText.charCodeAt(i) & 255);
-				}
-				return callback(null, typeof Uint8Array !== "undefined" ? new Uint8Array(buffer) : buffer);
-			}
-			return callback(null, xhr.responseText);
-		};
-		if (options.binary) {
-			if ("overrideMimeType" in xhr) xhr.overrideMimeType("text/plain; charset=x-user-defined");
-			xhr.responseType = "arraybuffer";
-		}
-		xhr.open("GET", filename);
-		xhr.send();
-	};
-}));
-//#endregion
-//#region ../../node_modules/@protobufjs/path/index.js
-var require_path = /* @__PURE__ */ __commonJSMin(((exports) => {
-	/**
-	* A minimal path module to resolve Unix, Windows and URL paths alike.
-	* @memberof util
-	* @namespace
-	*/
-	var path = exports;
-	var isAbsolute = path.isAbsolute = function isAbsolute(path) {
-		return /^(?:\/|\w+:)/.test(path);
-	};
-	var normalize = path.normalize = function normalize(path) {
-		path = path.replace(/\\/g, "/").replace(/\/{2,}/g, "/");
-		var parts = path.split("/"), absolute = isAbsolute(path), prefix = "";
-		if (absolute) prefix = parts.shift() + "/";
-		for (var i = 0; i < parts.length;) if (parts[i] === "..") if (i > 0 && parts[i - 1] !== "..") parts.splice(--i, 2);
-		else if (absolute) parts.splice(i, 1);
-		else ++i;
-		else if (parts[i] === ".") parts.splice(i, 1);
-		else ++i;
-		return prefix + parts.join("/");
-	};
-	/**
-	* Resolves the specified include path against the specified origin path.
-	* @param {string} originPath Path to the origin file
-	* @param {string} includePath Include path relative to origin path
-	* @param {boolean} [alreadyNormalized=false] `true` if both paths are already known to be normalized
-	* @returns {string} Path to the include file
-	*/
-	path.resolve = function resolve(originPath, includePath, alreadyNormalized) {
-		if (!alreadyNormalized) includePath = normalize(includePath);
-		if (isAbsolute(includePath)) return includePath;
-		if (!alreadyNormalized) originPath = normalize(originPath);
-		return (originPath = originPath.replace(/(?:\/|^)[^/]+$/, "")).length ? normalize(originPath + "/" + includePath) : includePath;
-	};
 }));
 //#endregion
 //#region ../../node_modules/protobufjs/src/util/patterns.js
@@ -281852,14 +281012,10 @@ var require_src = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	protobuf.Root._configure(protobuf.Type, protobuf.parse, protobuf.common);
 }));
 //#endregion
-//#region ../../node_modules/protobufjs/index.js
-var require_protobufjs = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-	module.exports = require_src();
-}));
-//#endregion
 //#region ../../packages/live/lib/index.mjs
-var import_jieba_rs_wasm = require_jieba_rs_wasm();
-var import_protobufjs = /* @__PURE__ */ __toESM(require_protobufjs(), 1);
+var import_protobufjs = /* @__PURE__ */ __toESM((/* @__PURE__ */ __commonJSMin(((exports, module) => {
+	module.exports = require_src();
+})))(), 1);
 /**
 * Per-room danmaku buffer powering the wordcloud + live-summary post-processing.
 *
@@ -282133,6 +281289,7 @@ var RoomContextBase = class {
 	}
 };
 var LiveRoomAccessDeniedError = class extends Error {
+	reason;
 	constructor(reason) {
 		super(`弹幕连接不可用：${reason}，可能是加密/付费/测试房或当前账号无权限访问`);
 		this.reason = reason;
@@ -283895,7 +283052,6 @@ function buildDynamicConfig(globals) {
 	const blockHasRules = filters.blockKeywords.length > 0 || filters.blockRegex.length > 0 || filters.blockForward || filters.blockArticle || filters.blockDraw || filters.blockAv;
 	const whitelistHasRules = filters.whitelistKeywords.length > 0 || filters.whitelistRegex.length > 0;
 	return {
-		dynamicUrl: true,
 		dynamicCron: globals.app.dynamicCron,
 		dynamicVideoUrlToBV: false,
 		imageGroup: globals.defaults.imageGroup,
@@ -284125,7 +283281,7 @@ function pushSegmentsToPayload(segments) {
 	};
 	if (segments.length === 1 && segments[0]?.type === "image-group") return {
 		kind: "forward-images",
-		urls: segments[0].urls,
+		images: segments[0].images,
 		forward: segments[0].forward
 	};
 	const mapped = [];
@@ -284138,9 +283294,9 @@ function pushSegmentsToPayload(segments) {
 		buffer: segment.buffer,
 		mime: segment.mime
 	});
-	else for (const url of segment.urls) mapped.push({
+	else for (const img of segment.images) mapped.push({
 		type: "link",
-		href: url
+		href: img.url
 	});
 	return mapped.length === 0 ? {
 		kind: "text",
@@ -284562,6 +283718,3589 @@ function writeConsole(entry) {
 	console.log(prefix, entry.msg, ...args);
 }
 //#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/constants.js
+var require_constants = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const BINARY_TYPES = [
+		"nodebuffer",
+		"arraybuffer",
+		"fragments"
+	];
+	const hasBlob = typeof Blob !== "undefined";
+	if (hasBlob) BINARY_TYPES.push("blob");
+	module.exports = {
+		BINARY_TYPES,
+		CLOSE_TIMEOUT: 3e4,
+		EMPTY_BUFFER: Buffer.alloc(0),
+		GUID: "258EAFA5-E914-47DA-95CA-C5AB0DC85B11",
+		hasBlob,
+		kForOnEventAttribute: Symbol("kIsForOnEventAttribute"),
+		kListener: Symbol("kListener"),
+		kStatusCode: Symbol("status-code"),
+		kWebSocket: Symbol("websocket"),
+		NOOP: () => {}
+	};
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/buffer-util.js
+var require_buffer_util = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { EMPTY_BUFFER } = require_constants();
+	const FastBuffer = Buffer[Symbol.species];
+	/**
+	* Merges an array of buffers into a new buffer.
+	*
+	* @param {Buffer[]} list The array of buffers to concat
+	* @param {Number} totalLength The total length of buffers in the list
+	* @return {Buffer} The resulting buffer
+	* @public
+	*/
+	function concat(list, totalLength) {
+		if (list.length === 0) return EMPTY_BUFFER;
+		if (list.length === 1) return list[0];
+		const target = Buffer.allocUnsafe(totalLength);
+		let offset = 0;
+		for (let i = 0; i < list.length; i++) {
+			const buf = list[i];
+			target.set(buf, offset);
+			offset += buf.length;
+		}
+		if (offset < totalLength) return new FastBuffer(target.buffer, target.byteOffset, offset);
+		return target;
+	}
+	/**
+	* Masks a buffer using the given mask.
+	*
+	* @param {Buffer} source The buffer to mask
+	* @param {Buffer} mask The mask to use
+	* @param {Buffer} output The buffer where to store the result
+	* @param {Number} offset The offset at which to start writing
+	* @param {Number} length The number of bytes to mask.
+	* @public
+	*/
+	function _mask(source, mask, output, offset, length) {
+		for (let i = 0; i < length; i++) output[offset + i] = source[i] ^ mask[i & 3];
+	}
+	/**
+	* Unmasks a buffer using the given mask.
+	*
+	* @param {Buffer} buffer The buffer to unmask
+	* @param {Buffer} mask The mask to use
+	* @public
+	*/
+	function _unmask(buffer, mask) {
+		for (let i = 0; i < buffer.length; i++) buffer[i] ^= mask[i & 3];
+	}
+	/**
+	* Converts a buffer to an `ArrayBuffer`.
+	*
+	* @param {Buffer} buf The buffer to convert
+	* @return {ArrayBuffer} Converted buffer
+	* @public
+	*/
+	function toArrayBuffer(buf) {
+		if (buf.length === buf.buffer.byteLength) return buf.buffer;
+		return buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.length);
+	}
+	/**
+	* Converts `data` to a `Buffer`.
+	*
+	* @param {*} data The data to convert
+	* @return {Buffer} The buffer
+	* @throws {TypeError}
+	* @public
+	*/
+	function toBuffer(data) {
+		toBuffer.readOnly = true;
+		if (Buffer.isBuffer(data)) return data;
+		let buf;
+		if (data instanceof ArrayBuffer) buf = new FastBuffer(data);
+		else if (ArrayBuffer.isView(data)) buf = new FastBuffer(data.buffer, data.byteOffset, data.byteLength);
+		else {
+			buf = Buffer.from(data);
+			toBuffer.readOnly = false;
+		}
+		return buf;
+	}
+	module.exports = {
+		concat,
+		mask: _mask,
+		toArrayBuffer,
+		toBuffer,
+		unmask: _unmask
+	};
+	/* istanbul ignore else  */
+	if (!process.env.WS_NO_BUFFER_UTIL) try {
+		const bufferUtil = __require("bufferutil");
+		module.exports.mask = function(source, mask, output, offset, length) {
+			if (length < 48) _mask(source, mask, output, offset, length);
+			else bufferUtil.mask(source, mask, output, offset, length);
+		};
+		module.exports.unmask = function(buffer, mask) {
+			if (buffer.length < 32) _unmask(buffer, mask);
+			else bufferUtil.unmask(buffer, mask);
+		};
+	} catch (e) {}
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/limiter.js
+var require_limiter = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const kDone = Symbol("kDone");
+	const kRun = Symbol("kRun");
+	/**
+	* A very simple job queue with adjustable concurrency. Adapted from
+	* https://github.com/STRML/async-limiter
+	*/
+	var Limiter = class {
+		/**
+		* Creates a new `Limiter`.
+		*
+		* @param {Number} [concurrency=Infinity] The maximum number of jobs allowed
+		*     to run concurrently
+		*/
+		constructor(concurrency) {
+			this[kDone] = () => {
+				this.pending--;
+				this[kRun]();
+			};
+			this.concurrency = concurrency || Infinity;
+			this.jobs = [];
+			this.pending = 0;
+		}
+		/**
+		* Adds a job to the queue.
+		*
+		* @param {Function} job The job to run
+		* @public
+		*/
+		add(job) {
+			this.jobs.push(job);
+			this[kRun]();
+		}
+		/**
+		* Removes a job from the queue and runs it if possible.
+		*
+		* @private
+		*/
+		[kRun]() {
+			if (this.pending === this.concurrency) return;
+			if (this.jobs.length) {
+				const job = this.jobs.shift();
+				this.pending++;
+				job(this[kDone]);
+			}
+		}
+	};
+	module.exports = Limiter;
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/permessage-deflate.js
+var require_permessage_deflate = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const zlib = __require("zlib");
+	const bufferUtil = require_buffer_util();
+	const Limiter = require_limiter();
+	const { kStatusCode } = require_constants();
+	const FastBuffer = Buffer[Symbol.species];
+	const TRAILER = Buffer.from([
+		0,
+		0,
+		255,
+		255
+	]);
+	const kPerMessageDeflate = Symbol("permessage-deflate");
+	const kTotalLength = Symbol("total-length");
+	const kCallback = Symbol("callback");
+	const kBuffers = Symbol("buffers");
+	const kError = Symbol("error");
+	let zlibLimiter;
+	/**
+	* permessage-deflate implementation.
+	*/
+	var PerMessageDeflate = class {
+		/**
+		* Creates a PerMessageDeflate instance.
+		*
+		* @param {Object} [options] Configuration options
+		* @param {(Boolean|Number)} [options.clientMaxWindowBits] Advertise support
+		*     for, or request, a custom client window size
+		* @param {Boolean} [options.clientNoContextTakeover=false] Advertise/
+		*     acknowledge disabling of client context takeover
+		* @param {Number} [options.concurrencyLimit=10] The number of concurrent
+		*     calls to zlib
+		* @param {Boolean} [options.isServer=false] Create the instance in either
+		*     server or client mode
+		* @param {Number} [options.maxPayload=0] The maximum allowed message length
+		* @param {(Boolean|Number)} [options.serverMaxWindowBits] Request/confirm the
+		*     use of a custom server window size
+		* @param {Boolean} [options.serverNoContextTakeover=false] Request/accept
+		*     disabling of server context takeover
+		* @param {Number} [options.threshold=1024] Size (in bytes) below which
+		*     messages should not be compressed if context takeover is disabled
+		* @param {Object} [options.zlibDeflateOptions] Options to pass to zlib on
+		*     deflate
+		* @param {Object} [options.zlibInflateOptions] Options to pass to zlib on
+		*     inflate
+		*/
+		constructor(options) {
+			this._options = options || {};
+			this._threshold = this._options.threshold !== void 0 ? this._options.threshold : 1024;
+			this._maxPayload = this._options.maxPayload | 0;
+			this._isServer = !!this._options.isServer;
+			this._deflate = null;
+			this._inflate = null;
+			this.params = null;
+			if (!zlibLimiter) zlibLimiter = new Limiter(this._options.concurrencyLimit !== void 0 ? this._options.concurrencyLimit : 10);
+		}
+		/**
+		* @type {String}
+		*/
+		static get extensionName() {
+			return "permessage-deflate";
+		}
+		/**
+		* Create an extension negotiation offer.
+		*
+		* @return {Object} Extension parameters
+		* @public
+		*/
+		offer() {
+			const params = {};
+			if (this._options.serverNoContextTakeover) params.server_no_context_takeover = true;
+			if (this._options.clientNoContextTakeover) params.client_no_context_takeover = true;
+			if (this._options.serverMaxWindowBits) params.server_max_window_bits = this._options.serverMaxWindowBits;
+			if (this._options.clientMaxWindowBits) params.client_max_window_bits = this._options.clientMaxWindowBits;
+			else if (this._options.clientMaxWindowBits == null) params.client_max_window_bits = true;
+			return params;
+		}
+		/**
+		* Accept an extension negotiation offer/response.
+		*
+		* @param {Array} configurations The extension negotiation offers/reponse
+		* @return {Object} Accepted configuration
+		* @public
+		*/
+		accept(configurations) {
+			configurations = this.normalizeParams(configurations);
+			this.params = this._isServer ? this.acceptAsServer(configurations) : this.acceptAsClient(configurations);
+			return this.params;
+		}
+		/**
+		* Releases all resources used by the extension.
+		*
+		* @public
+		*/
+		cleanup() {
+			if (this._inflate) {
+				this._inflate.close();
+				this._inflate = null;
+			}
+			if (this._deflate) {
+				const callback = this._deflate[kCallback];
+				this._deflate.close();
+				this._deflate = null;
+				if (callback) callback(/* @__PURE__ */ new Error("The deflate stream was closed while data was being processed"));
+			}
+		}
+		/**
+		*  Accept an extension negotiation offer.
+		*
+		* @param {Array} offers The extension negotiation offers
+		* @return {Object} Accepted configuration
+		* @private
+		*/
+		acceptAsServer(offers) {
+			const opts = this._options;
+			const accepted = offers.find((params) => {
+				if (opts.serverNoContextTakeover === false && params.server_no_context_takeover || params.server_max_window_bits && (opts.serverMaxWindowBits === false || typeof opts.serverMaxWindowBits === "number" && opts.serverMaxWindowBits > params.server_max_window_bits) || typeof opts.clientMaxWindowBits === "number" && !params.client_max_window_bits) return false;
+				return true;
+			});
+			if (!accepted) throw new Error("None of the extension offers can be accepted");
+			if (opts.serverNoContextTakeover) accepted.server_no_context_takeover = true;
+			if (opts.clientNoContextTakeover) accepted.client_no_context_takeover = true;
+			if (typeof opts.serverMaxWindowBits === "number") accepted.server_max_window_bits = opts.serverMaxWindowBits;
+			if (typeof opts.clientMaxWindowBits === "number") accepted.client_max_window_bits = opts.clientMaxWindowBits;
+			else if (accepted.client_max_window_bits === true || opts.clientMaxWindowBits === false) delete accepted.client_max_window_bits;
+			return accepted;
+		}
+		/**
+		* Accept the extension negotiation response.
+		*
+		* @param {Array} response The extension negotiation response
+		* @return {Object} Accepted configuration
+		* @private
+		*/
+		acceptAsClient(response) {
+			const params = response[0];
+			if (this._options.clientNoContextTakeover === false && params.client_no_context_takeover) throw new Error("Unexpected parameter \"client_no_context_takeover\"");
+			if (!params.client_max_window_bits) {
+				if (typeof this._options.clientMaxWindowBits === "number") params.client_max_window_bits = this._options.clientMaxWindowBits;
+			} else if (this._options.clientMaxWindowBits === false || typeof this._options.clientMaxWindowBits === "number" && params.client_max_window_bits > this._options.clientMaxWindowBits) throw new Error("Unexpected or invalid parameter \"client_max_window_bits\"");
+			return params;
+		}
+		/**
+		* Normalize parameters.
+		*
+		* @param {Array} configurations The extension negotiation offers/reponse
+		* @return {Array} The offers/response with normalized parameters
+		* @private
+		*/
+		normalizeParams(configurations) {
+			configurations.forEach((params) => {
+				Object.keys(params).forEach((key) => {
+					let value = params[key];
+					if (value.length > 1) throw new Error(`Parameter "${key}" must have only a single value`);
+					value = value[0];
+					if (key === "client_max_window_bits") {
+						if (value !== true) {
+							const num = +value;
+							if (!Number.isInteger(num) || num < 8 || num > 15) throw new TypeError(`Invalid value for parameter "${key}": ${value}`);
+							value = num;
+						} else if (!this._isServer) throw new TypeError(`Invalid value for parameter "${key}": ${value}`);
+					} else if (key === "server_max_window_bits") {
+						const num = +value;
+						if (!Number.isInteger(num) || num < 8 || num > 15) throw new TypeError(`Invalid value for parameter "${key}": ${value}`);
+						value = num;
+					} else if (key === "client_no_context_takeover" || key === "server_no_context_takeover") {
+						if (value !== true) throw new TypeError(`Invalid value for parameter "${key}": ${value}`);
+					} else throw new Error(`Unknown parameter "${key}"`);
+					params[key] = value;
+				});
+			});
+			return configurations;
+		}
+		/**
+		* Decompress data. Concurrency limited.
+		*
+		* @param {Buffer} data Compressed data
+		* @param {Boolean} fin Specifies whether or not this is the last fragment
+		* @param {Function} callback Callback
+		* @public
+		*/
+		decompress(data, fin, callback) {
+			zlibLimiter.add((done) => {
+				this._decompress(data, fin, (err, result) => {
+					done();
+					callback(err, result);
+				});
+			});
+		}
+		/**
+		* Compress data. Concurrency limited.
+		*
+		* @param {(Buffer|String)} data Data to compress
+		* @param {Boolean} fin Specifies whether or not this is the last fragment
+		* @param {Function} callback Callback
+		* @public
+		*/
+		compress(data, fin, callback) {
+			zlibLimiter.add((done) => {
+				this._compress(data, fin, (err, result) => {
+					done();
+					callback(err, result);
+				});
+			});
+		}
+		/**
+		* Decompress data.
+		*
+		* @param {Buffer} data Compressed data
+		* @param {Boolean} fin Specifies whether or not this is the last fragment
+		* @param {Function} callback Callback
+		* @private
+		*/
+		_decompress(data, fin, callback) {
+			const endpoint = this._isServer ? "client" : "server";
+			if (!this._inflate) {
+				const key = `${endpoint}_max_window_bits`;
+				const windowBits = typeof this.params[key] !== "number" ? zlib.Z_DEFAULT_WINDOWBITS : this.params[key];
+				this._inflate = zlib.createInflateRaw({
+					...this._options.zlibInflateOptions,
+					windowBits
+				});
+				this._inflate[kPerMessageDeflate] = this;
+				this._inflate[kTotalLength] = 0;
+				this._inflate[kBuffers] = [];
+				this._inflate.on("error", inflateOnError);
+				this._inflate.on("data", inflateOnData);
+			}
+			this._inflate[kCallback] = callback;
+			this._inflate.write(data);
+			if (fin) this._inflate.write(TRAILER);
+			this._inflate.flush(() => {
+				const err = this._inflate[kError];
+				if (err) {
+					this._inflate.close();
+					this._inflate = null;
+					callback(err);
+					return;
+				}
+				const data = bufferUtil.concat(this._inflate[kBuffers], this._inflate[kTotalLength]);
+				if (this._inflate._readableState.endEmitted) {
+					this._inflate.close();
+					this._inflate = null;
+				} else {
+					this._inflate[kTotalLength] = 0;
+					this._inflate[kBuffers] = [];
+					if (fin && this.params[`${endpoint}_no_context_takeover`]) this._inflate.reset();
+				}
+				callback(null, data);
+			});
+		}
+		/**
+		* Compress data.
+		*
+		* @param {(Buffer|String)} data Data to compress
+		* @param {Boolean} fin Specifies whether or not this is the last fragment
+		* @param {Function} callback Callback
+		* @private
+		*/
+		_compress(data, fin, callback) {
+			const endpoint = this._isServer ? "server" : "client";
+			if (!this._deflate) {
+				const key = `${endpoint}_max_window_bits`;
+				const windowBits = typeof this.params[key] !== "number" ? zlib.Z_DEFAULT_WINDOWBITS : this.params[key];
+				this._deflate = zlib.createDeflateRaw({
+					...this._options.zlibDeflateOptions,
+					windowBits
+				});
+				this._deflate[kTotalLength] = 0;
+				this._deflate[kBuffers] = [];
+				this._deflate.on("data", deflateOnData);
+			}
+			this._deflate[kCallback] = callback;
+			this._deflate.write(data);
+			this._deflate.flush(zlib.Z_SYNC_FLUSH, () => {
+				if (!this._deflate) return;
+				let data = bufferUtil.concat(this._deflate[kBuffers], this._deflate[kTotalLength]);
+				if (fin) data = new FastBuffer(data.buffer, data.byteOffset, data.length - 4);
+				this._deflate[kCallback] = null;
+				this._deflate[kTotalLength] = 0;
+				this._deflate[kBuffers] = [];
+				if (fin && this.params[`${endpoint}_no_context_takeover`]) this._deflate.reset();
+				callback(null, data);
+			});
+		}
+	};
+	module.exports = PerMessageDeflate;
+	/**
+	* The listener of the `zlib.DeflateRaw` stream `'data'` event.
+	*
+	* @param {Buffer} chunk A chunk of data
+	* @private
+	*/
+	function deflateOnData(chunk) {
+		this[kBuffers].push(chunk);
+		this[kTotalLength] += chunk.length;
+	}
+	/**
+	* The listener of the `zlib.InflateRaw` stream `'data'` event.
+	*
+	* @param {Buffer} chunk A chunk of data
+	* @private
+	*/
+	function inflateOnData(chunk) {
+		this[kTotalLength] += chunk.length;
+		if (this[kPerMessageDeflate]._maxPayload < 1 || this[kTotalLength] <= this[kPerMessageDeflate]._maxPayload) {
+			this[kBuffers].push(chunk);
+			return;
+		}
+		this[kError] = /* @__PURE__ */ new RangeError("Max payload size exceeded");
+		this[kError].code = "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH";
+		this[kError][kStatusCode] = 1009;
+		this.removeListener("data", inflateOnData);
+		this.reset();
+	}
+	/**
+	* The listener of the `zlib.InflateRaw` stream `'error'` event.
+	*
+	* @param {Error} err The emitted error
+	* @private
+	*/
+	function inflateOnError(err) {
+		this[kPerMessageDeflate]._inflate = null;
+		if (this[kError]) {
+			this[kCallback](this[kError]);
+			return;
+		}
+		err[kStatusCode] = 1007;
+		this[kCallback](err);
+	}
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/validation.js
+var require_validation = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { isUtf8 } = __require("buffer");
+	const { hasBlob } = require_constants();
+	const tokenChars = [
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		1,
+		0,
+		1,
+		1,
+		1,
+		1,
+		1,
+		0,
+		0,
+		1,
+		1,
+		0,
+		1,
+		1,
+		0,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		0,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		0,
+		0,
+		0,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		1,
+		0,
+		1,
+		0,
+		1,
+		0
+	];
+	/**
+	* Checks if a status code is allowed in a close frame.
+	*
+	* @param {Number} code The status code
+	* @return {Boolean} `true` if the status code is valid, else `false`
+	* @public
+	*/
+	function isValidStatusCode(code) {
+		return code >= 1e3 && code <= 1014 && code !== 1004 && code !== 1005 && code !== 1006 || code >= 3e3 && code <= 4999;
+	}
+	/**
+	* Checks if a given buffer contains only correct UTF-8.
+	* Ported from https://www.cl.cam.ac.uk/%7Emgk25/ucs/utf8_check.c by
+	* Markus Kuhn.
+	*
+	* @param {Buffer} buf The buffer to check
+	* @return {Boolean} `true` if `buf` contains only correct UTF-8, else `false`
+	* @public
+	*/
+	function _isValidUTF8(buf) {
+		const len = buf.length;
+		let i = 0;
+		while (i < len) if ((buf[i] & 128) === 0) i++;
+		else if ((buf[i] & 224) === 192) {
+			if (i + 1 === len || (buf[i + 1] & 192) !== 128 || (buf[i] & 254) === 192) return false;
+			i += 2;
+		} else if ((buf[i] & 240) === 224) {
+			if (i + 2 >= len || (buf[i + 1] & 192) !== 128 || (buf[i + 2] & 192) !== 128 || buf[i] === 224 && (buf[i + 1] & 224) === 128 || buf[i] === 237 && (buf[i + 1] & 224) === 160) return false;
+			i += 3;
+		} else if ((buf[i] & 248) === 240) {
+			if (i + 3 >= len || (buf[i + 1] & 192) !== 128 || (buf[i + 2] & 192) !== 128 || (buf[i + 3] & 192) !== 128 || buf[i] === 240 && (buf[i + 1] & 240) === 128 || buf[i] === 244 && buf[i + 1] > 143 || buf[i] > 244) return false;
+			i += 4;
+		} else return false;
+		return true;
+	}
+	/**
+	* Determines whether a value is a `Blob`.
+	*
+	* @param {*} value The value to be tested
+	* @return {Boolean} `true` if `value` is a `Blob`, else `false`
+	* @private
+	*/
+	function isBlob(value) {
+		return hasBlob && typeof value === "object" && typeof value.arrayBuffer === "function" && typeof value.type === "string" && typeof value.stream === "function" && (value[Symbol.toStringTag] === "Blob" || value[Symbol.toStringTag] === "File");
+	}
+	module.exports = {
+		isBlob,
+		isValidStatusCode,
+		isValidUTF8: _isValidUTF8,
+		tokenChars
+	};
+	if (isUtf8) module.exports.isValidUTF8 = function(buf) {
+		return buf.length < 24 ? _isValidUTF8(buf) : isUtf8(buf);
+	};
+	else if (!process.env.WS_NO_UTF_8_VALIDATE) try {
+		const isValidUTF8 = __require("utf-8-validate");
+		module.exports.isValidUTF8 = function(buf) {
+			return buf.length < 32 ? _isValidUTF8(buf) : isValidUTF8(buf);
+		};
+	} catch (e) {}
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/receiver.js
+var require_receiver = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { Writable } = __require("stream");
+	const PerMessageDeflate = require_permessage_deflate();
+	const { BINARY_TYPES, EMPTY_BUFFER, kStatusCode, kWebSocket } = require_constants();
+	const { concat, toArrayBuffer, unmask } = require_buffer_util();
+	const { isValidStatusCode, isValidUTF8 } = require_validation();
+	const FastBuffer = Buffer[Symbol.species];
+	const GET_INFO = 0;
+	const GET_PAYLOAD_LENGTH_16 = 1;
+	const GET_PAYLOAD_LENGTH_64 = 2;
+	const GET_MASK = 3;
+	const GET_DATA = 4;
+	const INFLATING = 5;
+	const DEFER_EVENT = 6;
+	/**
+	* HyBi Receiver implementation.
+	*
+	* @extends Writable
+	*/
+	var Receiver = class extends Writable {
+		/**
+		* Creates a Receiver instance.
+		*
+		* @param {Object} [options] Options object
+		* @param {Boolean} [options.allowSynchronousEvents=true] Specifies whether
+		*     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
+		*     multiple times in the same tick
+		* @param {String} [options.binaryType=nodebuffer] The type for binary data
+		* @param {Object} [options.extensions] An object containing the negotiated
+		*     extensions
+		* @param {Boolean} [options.isServer=false] Specifies whether to operate in
+		*     client or server mode
+		* @param {Number} [options.maxPayload=0] The maximum allowed message length
+		* @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
+		*     not to skip UTF-8 validation for text and close messages
+		*/
+		constructor(options = {}) {
+			super();
+			this._allowSynchronousEvents = options.allowSynchronousEvents !== void 0 ? options.allowSynchronousEvents : true;
+			this._binaryType = options.binaryType || BINARY_TYPES[0];
+			this._extensions = options.extensions || {};
+			this._isServer = !!options.isServer;
+			this._maxPayload = options.maxPayload | 0;
+			this._skipUTF8Validation = !!options.skipUTF8Validation;
+			this[kWebSocket] = void 0;
+			this._bufferedBytes = 0;
+			this._buffers = [];
+			this._compressed = false;
+			this._payloadLength = 0;
+			this._mask = void 0;
+			this._fragmented = 0;
+			this._masked = false;
+			this._fin = false;
+			this._opcode = 0;
+			this._totalPayloadLength = 0;
+			this._messageLength = 0;
+			this._fragments = [];
+			this._errored = false;
+			this._loop = false;
+			this._state = GET_INFO;
+		}
+		/**
+		* Implements `Writable.prototype._write()`.
+		*
+		* @param {Buffer} chunk The chunk of data to write
+		* @param {String} encoding The character encoding of `chunk`
+		* @param {Function} cb Callback
+		* @private
+		*/
+		_write(chunk, encoding, cb) {
+			if (this._opcode === 8 && this._state == GET_INFO) return cb();
+			this._bufferedBytes += chunk.length;
+			this._buffers.push(chunk);
+			this.startLoop(cb);
+		}
+		/**
+		* Consumes `n` bytes from the buffered data.
+		*
+		* @param {Number} n The number of bytes to consume
+		* @return {Buffer} The consumed bytes
+		* @private
+		*/
+		consume(n) {
+			this._bufferedBytes -= n;
+			if (n === this._buffers[0].length) return this._buffers.shift();
+			if (n < this._buffers[0].length) {
+				const buf = this._buffers[0];
+				this._buffers[0] = new FastBuffer(buf.buffer, buf.byteOffset + n, buf.length - n);
+				return new FastBuffer(buf.buffer, buf.byteOffset, n);
+			}
+			const dst = Buffer.allocUnsafe(n);
+			do {
+				const buf = this._buffers[0];
+				const offset = dst.length - n;
+				if (n >= buf.length) dst.set(this._buffers.shift(), offset);
+				else {
+					dst.set(new Uint8Array(buf.buffer, buf.byteOffset, n), offset);
+					this._buffers[0] = new FastBuffer(buf.buffer, buf.byteOffset + n, buf.length - n);
+				}
+				n -= buf.length;
+			} while (n > 0);
+			return dst;
+		}
+		/**
+		* Starts the parsing loop.
+		*
+		* @param {Function} cb Callback
+		* @private
+		*/
+		startLoop(cb) {
+			this._loop = true;
+			do
+				switch (this._state) {
+					case GET_INFO:
+						this.getInfo(cb);
+						break;
+					case GET_PAYLOAD_LENGTH_16:
+						this.getPayloadLength16(cb);
+						break;
+					case GET_PAYLOAD_LENGTH_64:
+						this.getPayloadLength64(cb);
+						break;
+					case GET_MASK:
+						this.getMask();
+						break;
+					case GET_DATA:
+						this.getData(cb);
+						break;
+					case INFLATING:
+					case DEFER_EVENT:
+						this._loop = false;
+						return;
+				}
+			while (this._loop);
+			if (!this._errored) cb();
+		}
+		/**
+		* Reads the first two bytes of a frame.
+		*
+		* @param {Function} cb Callback
+		* @private
+		*/
+		getInfo(cb) {
+			if (this._bufferedBytes < 2) {
+				this._loop = false;
+				return;
+			}
+			const buf = this.consume(2);
+			if ((buf[0] & 48) !== 0) {
+				cb(this.createError(RangeError, "RSV2 and RSV3 must be clear", true, 1002, "WS_ERR_UNEXPECTED_RSV_2_3"));
+				return;
+			}
+			const compressed = (buf[0] & 64) === 64;
+			if (compressed && !this._extensions[PerMessageDeflate.extensionName]) {
+				cb(this.createError(RangeError, "RSV1 must be clear", true, 1002, "WS_ERR_UNEXPECTED_RSV_1"));
+				return;
+			}
+			this._fin = (buf[0] & 128) === 128;
+			this._opcode = buf[0] & 15;
+			this._payloadLength = buf[1] & 127;
+			if (this._opcode === 0) {
+				if (compressed) {
+					cb(this.createError(RangeError, "RSV1 must be clear", true, 1002, "WS_ERR_UNEXPECTED_RSV_1"));
+					return;
+				}
+				if (!this._fragmented) {
+					cb(this.createError(RangeError, "invalid opcode 0", true, 1002, "WS_ERR_INVALID_OPCODE"));
+					return;
+				}
+				this._opcode = this._fragmented;
+			} else if (this._opcode === 1 || this._opcode === 2) {
+				if (this._fragmented) {
+					cb(this.createError(RangeError, `invalid opcode ${this._opcode}`, true, 1002, "WS_ERR_INVALID_OPCODE"));
+					return;
+				}
+				this._compressed = compressed;
+			} else if (this._opcode > 7 && this._opcode < 11) {
+				if (!this._fin) {
+					cb(this.createError(RangeError, "FIN must be set", true, 1002, "WS_ERR_EXPECTED_FIN"));
+					return;
+				}
+				if (compressed) {
+					cb(this.createError(RangeError, "RSV1 must be clear", true, 1002, "WS_ERR_UNEXPECTED_RSV_1"));
+					return;
+				}
+				if (this._payloadLength > 125 || this._opcode === 8 && this._payloadLength === 1) {
+					cb(this.createError(RangeError, `invalid payload length ${this._payloadLength}`, true, 1002, "WS_ERR_INVALID_CONTROL_PAYLOAD_LENGTH"));
+					return;
+				}
+			} else {
+				cb(this.createError(RangeError, `invalid opcode ${this._opcode}`, true, 1002, "WS_ERR_INVALID_OPCODE"));
+				return;
+			}
+			if (!this._fin && !this._fragmented) this._fragmented = this._opcode;
+			this._masked = (buf[1] & 128) === 128;
+			if (this._isServer) {
+				if (!this._masked) {
+					cb(this.createError(RangeError, "MASK must be set", true, 1002, "WS_ERR_EXPECTED_MASK"));
+					return;
+				}
+			} else if (this._masked) {
+				cb(this.createError(RangeError, "MASK must be clear", true, 1002, "WS_ERR_UNEXPECTED_MASK"));
+				return;
+			}
+			if (this._payloadLength === 126) this._state = GET_PAYLOAD_LENGTH_16;
+			else if (this._payloadLength === 127) this._state = GET_PAYLOAD_LENGTH_64;
+			else this.haveLength(cb);
+		}
+		/**
+		* Gets extended payload length (7+16).
+		*
+		* @param {Function} cb Callback
+		* @private
+		*/
+		getPayloadLength16(cb) {
+			if (this._bufferedBytes < 2) {
+				this._loop = false;
+				return;
+			}
+			this._payloadLength = this.consume(2).readUInt16BE(0);
+			this.haveLength(cb);
+		}
+		/**
+		* Gets extended payload length (7+64).
+		*
+		* @param {Function} cb Callback
+		* @private
+		*/
+		getPayloadLength64(cb) {
+			if (this._bufferedBytes < 8) {
+				this._loop = false;
+				return;
+			}
+			const buf = this.consume(8);
+			const num = buf.readUInt32BE(0);
+			if (num > Math.pow(2, 21) - 1) {
+				cb(this.createError(RangeError, "Unsupported WebSocket frame: payload length > 2^53 - 1", false, 1009, "WS_ERR_UNSUPPORTED_DATA_PAYLOAD_LENGTH"));
+				return;
+			}
+			this._payloadLength = num * Math.pow(2, 32) + buf.readUInt32BE(4);
+			this.haveLength(cb);
+		}
+		/**
+		* Payload length has been read.
+		*
+		* @param {Function} cb Callback
+		* @private
+		*/
+		haveLength(cb) {
+			if (this._payloadLength && this._opcode < 8) {
+				this._totalPayloadLength += this._payloadLength;
+				if (this._totalPayloadLength > this._maxPayload && this._maxPayload > 0) {
+					cb(this.createError(RangeError, "Max payload size exceeded", false, 1009, "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH"));
+					return;
+				}
+			}
+			if (this._masked) this._state = GET_MASK;
+			else this._state = GET_DATA;
+		}
+		/**
+		* Reads mask bytes.
+		*
+		* @private
+		*/
+		getMask() {
+			if (this._bufferedBytes < 4) {
+				this._loop = false;
+				return;
+			}
+			this._mask = this.consume(4);
+			this._state = GET_DATA;
+		}
+		/**
+		* Reads data bytes.
+		*
+		* @param {Function} cb Callback
+		* @private
+		*/
+		getData(cb) {
+			let data = EMPTY_BUFFER;
+			if (this._payloadLength) {
+				if (this._bufferedBytes < this._payloadLength) {
+					this._loop = false;
+					return;
+				}
+				data = this.consume(this._payloadLength);
+				if (this._masked && (this._mask[0] | this._mask[1] | this._mask[2] | this._mask[3]) !== 0) unmask(data, this._mask);
+			}
+			if (this._opcode > 7) {
+				this.controlMessage(data, cb);
+				return;
+			}
+			if (this._compressed) {
+				this._state = INFLATING;
+				this.decompress(data, cb);
+				return;
+			}
+			if (data.length) {
+				this._messageLength = this._totalPayloadLength;
+				this._fragments.push(data);
+			}
+			this.dataMessage(cb);
+		}
+		/**
+		* Decompresses data.
+		*
+		* @param {Buffer} data Compressed data
+		* @param {Function} cb Callback
+		* @private
+		*/
+		decompress(data, cb) {
+			this._extensions[PerMessageDeflate.extensionName].decompress(data, this._fin, (err, buf) => {
+				if (err) return cb(err);
+				if (buf.length) {
+					this._messageLength += buf.length;
+					if (this._messageLength > this._maxPayload && this._maxPayload > 0) {
+						cb(this.createError(RangeError, "Max payload size exceeded", false, 1009, "WS_ERR_UNSUPPORTED_MESSAGE_LENGTH"));
+						return;
+					}
+					this._fragments.push(buf);
+				}
+				this.dataMessage(cb);
+				if (this._state === GET_INFO) this.startLoop(cb);
+			});
+		}
+		/**
+		* Handles a data message.
+		*
+		* @param {Function} cb Callback
+		* @private
+		*/
+		dataMessage(cb) {
+			if (!this._fin) {
+				this._state = GET_INFO;
+				return;
+			}
+			const messageLength = this._messageLength;
+			const fragments = this._fragments;
+			this._totalPayloadLength = 0;
+			this._messageLength = 0;
+			this._fragmented = 0;
+			this._fragments = [];
+			if (this._opcode === 2) {
+				let data;
+				if (this._binaryType === "nodebuffer") data = concat(fragments, messageLength);
+				else if (this._binaryType === "arraybuffer") data = toArrayBuffer(concat(fragments, messageLength));
+				else if (this._binaryType === "blob") data = new Blob(fragments);
+				else data = fragments;
+				if (this._allowSynchronousEvents) {
+					this.emit("message", data, true);
+					this._state = GET_INFO;
+				} else {
+					this._state = DEFER_EVENT;
+					setImmediate(() => {
+						this.emit("message", data, true);
+						this._state = GET_INFO;
+						this.startLoop(cb);
+					});
+				}
+			} else {
+				const buf = concat(fragments, messageLength);
+				if (!this._skipUTF8Validation && !isValidUTF8(buf)) {
+					cb(this.createError(Error, "invalid UTF-8 sequence", true, 1007, "WS_ERR_INVALID_UTF8"));
+					return;
+				}
+				if (this._state === INFLATING || this._allowSynchronousEvents) {
+					this.emit("message", buf, false);
+					this._state = GET_INFO;
+				} else {
+					this._state = DEFER_EVENT;
+					setImmediate(() => {
+						this.emit("message", buf, false);
+						this._state = GET_INFO;
+						this.startLoop(cb);
+					});
+				}
+			}
+		}
+		/**
+		* Handles a control message.
+		*
+		* @param {Buffer} data Data to handle
+		* @return {(Error|RangeError|undefined)} A possible error
+		* @private
+		*/
+		controlMessage(data, cb) {
+			if (this._opcode === 8) {
+				if (data.length === 0) {
+					this._loop = false;
+					this.emit("conclude", 1005, EMPTY_BUFFER);
+					this.end();
+				} else {
+					const code = data.readUInt16BE(0);
+					if (!isValidStatusCode(code)) {
+						cb(this.createError(RangeError, `invalid status code ${code}`, true, 1002, "WS_ERR_INVALID_CLOSE_CODE"));
+						return;
+					}
+					const buf = new FastBuffer(data.buffer, data.byteOffset + 2, data.length - 2);
+					if (!this._skipUTF8Validation && !isValidUTF8(buf)) {
+						cb(this.createError(Error, "invalid UTF-8 sequence", true, 1007, "WS_ERR_INVALID_UTF8"));
+						return;
+					}
+					this._loop = false;
+					this.emit("conclude", code, buf);
+					this.end();
+				}
+				this._state = GET_INFO;
+				return;
+			}
+			if (this._allowSynchronousEvents) {
+				this.emit(this._opcode === 9 ? "ping" : "pong", data);
+				this._state = GET_INFO;
+			} else {
+				this._state = DEFER_EVENT;
+				setImmediate(() => {
+					this.emit(this._opcode === 9 ? "ping" : "pong", data);
+					this._state = GET_INFO;
+					this.startLoop(cb);
+				});
+			}
+		}
+		/**
+		* Builds an error object.
+		*
+		* @param {function(new:Error|RangeError)} ErrorCtor The error constructor
+		* @param {String} message The error message
+		* @param {Boolean} prefix Specifies whether or not to add a default prefix to
+		*     `message`
+		* @param {Number} statusCode The status code
+		* @param {String} errorCode The exposed error code
+		* @return {(Error|RangeError)} The error
+		* @private
+		*/
+		createError(ErrorCtor, message, prefix, statusCode, errorCode) {
+			this._loop = false;
+			this._errored = true;
+			const err = new ErrorCtor(prefix ? `Invalid WebSocket frame: ${message}` : message);
+			Error.captureStackTrace(err, this.createError);
+			err.code = errorCode;
+			err[kStatusCode] = statusCode;
+			return err;
+		}
+	};
+	module.exports = Receiver;
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/sender.js
+var require_sender = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { Duplex: Duplex$3 } = __require("stream");
+	const { randomFillSync } = __require("crypto");
+	const PerMessageDeflate = require_permessage_deflate();
+	const { EMPTY_BUFFER, kWebSocket, NOOP } = require_constants();
+	const { isBlob, isValidStatusCode } = require_validation();
+	const { mask: applyMask, toBuffer } = require_buffer_util();
+	const kByteLength = Symbol("kByteLength");
+	const maskBuffer = Buffer.alloc(4);
+	const RANDOM_POOL_SIZE = 8 * 1024;
+	let randomPool;
+	let randomPoolPointer = RANDOM_POOL_SIZE;
+	const DEFAULT = 0;
+	const DEFLATING = 1;
+	const GET_BLOB_DATA = 2;
+	module.exports = class Sender {
+		/**
+		* Creates a Sender instance.
+		*
+		* @param {Duplex} socket The connection socket
+		* @param {Object} [extensions] An object containing the negotiated extensions
+		* @param {Function} [generateMask] The function used to generate the masking
+		*     key
+		*/
+		constructor(socket, extensions, generateMask) {
+			this._extensions = extensions || {};
+			if (generateMask) {
+				this._generateMask = generateMask;
+				this._maskBuffer = Buffer.alloc(4);
+			}
+			this._socket = socket;
+			this._firstFragment = true;
+			this._compress = false;
+			this._bufferedBytes = 0;
+			this._queue = [];
+			this._state = DEFAULT;
+			this.onerror = NOOP;
+			this[kWebSocket] = void 0;
+		}
+		/**
+		* Frames a piece of data according to the HyBi WebSocket protocol.
+		*
+		* @param {(Buffer|String)} data The data to frame
+		* @param {Object} options Options object
+		* @param {Boolean} [options.fin=false] Specifies whether or not to set the
+		*     FIN bit
+		* @param {Function} [options.generateMask] The function used to generate the
+		*     masking key
+		* @param {Boolean} [options.mask=false] Specifies whether or not to mask
+		*     `data`
+		* @param {Buffer} [options.maskBuffer] The buffer used to store the masking
+		*     key
+		* @param {Number} options.opcode The opcode
+		* @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
+		*     modified
+		* @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
+		*     RSV1 bit
+		* @return {(Buffer|String)[]} The framed data
+		* @public
+		*/
+		static frame(data, options) {
+			let mask;
+			let merge = false;
+			let offset = 2;
+			let skipMasking = false;
+			if (options.mask) {
+				mask = options.maskBuffer || maskBuffer;
+				if (options.generateMask) options.generateMask(mask);
+				else {
+					if (randomPoolPointer === RANDOM_POOL_SIZE) {
+						/* istanbul ignore else  */
+						if (randomPool === void 0) randomPool = Buffer.alloc(RANDOM_POOL_SIZE);
+						randomFillSync(randomPool, 0, RANDOM_POOL_SIZE);
+						randomPoolPointer = 0;
+					}
+					mask[0] = randomPool[randomPoolPointer++];
+					mask[1] = randomPool[randomPoolPointer++];
+					mask[2] = randomPool[randomPoolPointer++];
+					mask[3] = randomPool[randomPoolPointer++];
+				}
+				skipMasking = (mask[0] | mask[1] | mask[2] | mask[3]) === 0;
+				offset = 6;
+			}
+			let dataLength;
+			if (typeof data === "string") if ((!options.mask || skipMasking) && options[kByteLength] !== void 0) dataLength = options[kByteLength];
+			else {
+				data = Buffer.from(data);
+				dataLength = data.length;
+			}
+			else {
+				dataLength = data.length;
+				merge = options.mask && options.readOnly && !skipMasking;
+			}
+			let payloadLength = dataLength;
+			if (dataLength >= 65536) {
+				offset += 8;
+				payloadLength = 127;
+			} else if (dataLength > 125) {
+				offset += 2;
+				payloadLength = 126;
+			}
+			const target = Buffer.allocUnsafe(merge ? dataLength + offset : offset);
+			target[0] = options.fin ? options.opcode | 128 : options.opcode;
+			if (options.rsv1) target[0] |= 64;
+			target[1] = payloadLength;
+			if (payloadLength === 126) target.writeUInt16BE(dataLength, 2);
+			else if (payloadLength === 127) {
+				target[2] = target[3] = 0;
+				target.writeUIntBE(dataLength, 4, 6);
+			}
+			if (!options.mask) return [target, data];
+			target[1] |= 128;
+			target[offset - 4] = mask[0];
+			target[offset - 3] = mask[1];
+			target[offset - 2] = mask[2];
+			target[offset - 1] = mask[3];
+			if (skipMasking) return [target, data];
+			if (merge) {
+				applyMask(data, mask, target, offset, dataLength);
+				return [target];
+			}
+			applyMask(data, mask, data, 0, dataLength);
+			return [target, data];
+		}
+		/**
+		* Sends a close message to the other peer.
+		*
+		* @param {Number} [code] The status code component of the body
+		* @param {(String|Buffer)} [data] The message component of the body
+		* @param {Boolean} [mask=false] Specifies whether or not to mask the message
+		* @param {Function} [cb] Callback
+		* @public
+		*/
+		close(code, data, mask, cb) {
+			let buf;
+			if (code === void 0) buf = EMPTY_BUFFER;
+			else if (typeof code !== "number" || !isValidStatusCode(code)) throw new TypeError("First argument must be a valid error code number");
+			else if (data === void 0 || !data.length) {
+				buf = Buffer.allocUnsafe(2);
+				buf.writeUInt16BE(code, 0);
+			} else {
+				const length = Buffer.byteLength(data);
+				if (length > 123) throw new RangeError("The message must not be greater than 123 bytes");
+				buf = Buffer.allocUnsafe(2 + length);
+				buf.writeUInt16BE(code, 0);
+				if (typeof data === "string") buf.write(data, 2);
+				else buf.set(data, 2);
+			}
+			const options = {
+				[kByteLength]: buf.length,
+				fin: true,
+				generateMask: this._generateMask,
+				mask,
+				maskBuffer: this._maskBuffer,
+				opcode: 8,
+				readOnly: false,
+				rsv1: false
+			};
+			if (this._state !== DEFAULT) this.enqueue([
+				this.dispatch,
+				buf,
+				false,
+				options,
+				cb
+			]);
+			else this.sendFrame(Sender.frame(buf, options), cb);
+		}
+		/**
+		* Sends a ping message to the other peer.
+		*
+		* @param {*} data The message to send
+		* @param {Boolean} [mask=false] Specifies whether or not to mask `data`
+		* @param {Function} [cb] Callback
+		* @public
+		*/
+		ping(data, mask, cb) {
+			let byteLength;
+			let readOnly;
+			if (typeof data === "string") {
+				byteLength = Buffer.byteLength(data);
+				readOnly = false;
+			} else if (isBlob(data)) {
+				byteLength = data.size;
+				readOnly = false;
+			} else {
+				data = toBuffer(data);
+				byteLength = data.length;
+				readOnly = toBuffer.readOnly;
+			}
+			if (byteLength > 125) throw new RangeError("The data size must not be greater than 125 bytes");
+			const options = {
+				[kByteLength]: byteLength,
+				fin: true,
+				generateMask: this._generateMask,
+				mask,
+				maskBuffer: this._maskBuffer,
+				opcode: 9,
+				readOnly,
+				rsv1: false
+			};
+			if (isBlob(data)) if (this._state !== DEFAULT) this.enqueue([
+				this.getBlobData,
+				data,
+				false,
+				options,
+				cb
+			]);
+			else this.getBlobData(data, false, options, cb);
+			else if (this._state !== DEFAULT) this.enqueue([
+				this.dispatch,
+				data,
+				false,
+				options,
+				cb
+			]);
+			else this.sendFrame(Sender.frame(data, options), cb);
+		}
+		/**
+		* Sends a pong message to the other peer.
+		*
+		* @param {*} data The message to send
+		* @param {Boolean} [mask=false] Specifies whether or not to mask `data`
+		* @param {Function} [cb] Callback
+		* @public
+		*/
+		pong(data, mask, cb) {
+			let byteLength;
+			let readOnly;
+			if (typeof data === "string") {
+				byteLength = Buffer.byteLength(data);
+				readOnly = false;
+			} else if (isBlob(data)) {
+				byteLength = data.size;
+				readOnly = false;
+			} else {
+				data = toBuffer(data);
+				byteLength = data.length;
+				readOnly = toBuffer.readOnly;
+			}
+			if (byteLength > 125) throw new RangeError("The data size must not be greater than 125 bytes");
+			const options = {
+				[kByteLength]: byteLength,
+				fin: true,
+				generateMask: this._generateMask,
+				mask,
+				maskBuffer: this._maskBuffer,
+				opcode: 10,
+				readOnly,
+				rsv1: false
+			};
+			if (isBlob(data)) if (this._state !== DEFAULT) this.enqueue([
+				this.getBlobData,
+				data,
+				false,
+				options,
+				cb
+			]);
+			else this.getBlobData(data, false, options, cb);
+			else if (this._state !== DEFAULT) this.enqueue([
+				this.dispatch,
+				data,
+				false,
+				options,
+				cb
+			]);
+			else this.sendFrame(Sender.frame(data, options), cb);
+		}
+		/**
+		* Sends a data message to the other peer.
+		*
+		* @param {*} data The message to send
+		* @param {Object} options Options object
+		* @param {Boolean} [options.binary=false] Specifies whether `data` is binary
+		*     or text
+		* @param {Boolean} [options.compress=false] Specifies whether or not to
+		*     compress `data`
+		* @param {Boolean} [options.fin=false] Specifies whether the fragment is the
+		*     last one
+		* @param {Boolean} [options.mask=false] Specifies whether or not to mask
+		*     `data`
+		* @param {Function} [cb] Callback
+		* @public
+		*/
+		send(data, options, cb) {
+			const perMessageDeflate = this._extensions[PerMessageDeflate.extensionName];
+			let opcode = options.binary ? 2 : 1;
+			let rsv1 = options.compress;
+			let byteLength;
+			let readOnly;
+			if (typeof data === "string") {
+				byteLength = Buffer.byteLength(data);
+				readOnly = false;
+			} else if (isBlob(data)) {
+				byteLength = data.size;
+				readOnly = false;
+			} else {
+				data = toBuffer(data);
+				byteLength = data.length;
+				readOnly = toBuffer.readOnly;
+			}
+			if (this._firstFragment) {
+				this._firstFragment = false;
+				if (rsv1 && perMessageDeflate && perMessageDeflate.params[perMessageDeflate._isServer ? "server_no_context_takeover" : "client_no_context_takeover"]) rsv1 = byteLength >= perMessageDeflate._threshold;
+				this._compress = rsv1;
+			} else {
+				rsv1 = false;
+				opcode = 0;
+			}
+			if (options.fin) this._firstFragment = true;
+			const opts = {
+				[kByteLength]: byteLength,
+				fin: options.fin,
+				generateMask: this._generateMask,
+				mask: options.mask,
+				maskBuffer: this._maskBuffer,
+				opcode,
+				readOnly,
+				rsv1
+			};
+			if (isBlob(data)) if (this._state !== DEFAULT) this.enqueue([
+				this.getBlobData,
+				data,
+				this._compress,
+				opts,
+				cb
+			]);
+			else this.getBlobData(data, this._compress, opts, cb);
+			else if (this._state !== DEFAULT) this.enqueue([
+				this.dispatch,
+				data,
+				this._compress,
+				opts,
+				cb
+			]);
+			else this.dispatch(data, this._compress, opts, cb);
+		}
+		/**
+		* Gets the contents of a blob as binary data.
+		*
+		* @param {Blob} blob The blob
+		* @param {Boolean} [compress=false] Specifies whether or not to compress
+		*     the data
+		* @param {Object} options Options object
+		* @param {Boolean} [options.fin=false] Specifies whether or not to set the
+		*     FIN bit
+		* @param {Function} [options.generateMask] The function used to generate the
+		*     masking key
+		* @param {Boolean} [options.mask=false] Specifies whether or not to mask
+		*     `data`
+		* @param {Buffer} [options.maskBuffer] The buffer used to store the masking
+		*     key
+		* @param {Number} options.opcode The opcode
+		* @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
+		*     modified
+		* @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
+		*     RSV1 bit
+		* @param {Function} [cb] Callback
+		* @private
+		*/
+		getBlobData(blob, compress, options, cb) {
+			this._bufferedBytes += options[kByteLength];
+			this._state = GET_BLOB_DATA;
+			blob.arrayBuffer().then((arrayBuffer) => {
+				if (this._socket.destroyed) {
+					const err = /* @__PURE__ */ new Error("The socket was closed while the blob was being read");
+					process.nextTick(callCallbacks, this, err, cb);
+					return;
+				}
+				this._bufferedBytes -= options[kByteLength];
+				const data = toBuffer(arrayBuffer);
+				if (!compress) {
+					this._state = DEFAULT;
+					this.sendFrame(Sender.frame(data, options), cb);
+					this.dequeue();
+				} else this.dispatch(data, compress, options, cb);
+			}).catch((err) => {
+				process.nextTick(onError, this, err, cb);
+			});
+		}
+		/**
+		* Dispatches a message.
+		*
+		* @param {(Buffer|String)} data The message to send
+		* @param {Boolean} [compress=false] Specifies whether or not to compress
+		*     `data`
+		* @param {Object} options Options object
+		* @param {Boolean} [options.fin=false] Specifies whether or not to set the
+		*     FIN bit
+		* @param {Function} [options.generateMask] The function used to generate the
+		*     masking key
+		* @param {Boolean} [options.mask=false] Specifies whether or not to mask
+		*     `data`
+		* @param {Buffer} [options.maskBuffer] The buffer used to store the masking
+		*     key
+		* @param {Number} options.opcode The opcode
+		* @param {Boolean} [options.readOnly=false] Specifies whether `data` can be
+		*     modified
+		* @param {Boolean} [options.rsv1=false] Specifies whether or not to set the
+		*     RSV1 bit
+		* @param {Function} [cb] Callback
+		* @private
+		*/
+		dispatch(data, compress, options, cb) {
+			if (!compress) {
+				this.sendFrame(Sender.frame(data, options), cb);
+				return;
+			}
+			const perMessageDeflate = this._extensions[PerMessageDeflate.extensionName];
+			this._bufferedBytes += options[kByteLength];
+			this._state = DEFLATING;
+			perMessageDeflate.compress(data, options.fin, (_, buf) => {
+				if (this._socket.destroyed) {
+					const err = /* @__PURE__ */ new Error("The socket was closed while data was being compressed");
+					callCallbacks(this, err, cb);
+					return;
+				}
+				this._bufferedBytes -= options[kByteLength];
+				this._state = DEFAULT;
+				options.readOnly = false;
+				this.sendFrame(Sender.frame(buf, options), cb);
+				this.dequeue();
+			});
+		}
+		/**
+		* Executes queued send operations.
+		*
+		* @private
+		*/
+		dequeue() {
+			while (this._state === DEFAULT && this._queue.length) {
+				const params = this._queue.shift();
+				this._bufferedBytes -= params[3][kByteLength];
+				Reflect.apply(params[0], this, params.slice(1));
+			}
+		}
+		/**
+		* Enqueues a send operation.
+		*
+		* @param {Array} params Send operation parameters.
+		* @private
+		*/
+		enqueue(params) {
+			this._bufferedBytes += params[3][kByteLength];
+			this._queue.push(params);
+		}
+		/**
+		* Sends a frame.
+		*
+		* @param {(Buffer | String)[]} list The frame to send
+		* @param {Function} [cb] Callback
+		* @private
+		*/
+		sendFrame(list, cb) {
+			if (list.length === 2) {
+				this._socket.cork();
+				this._socket.write(list[0]);
+				this._socket.write(list[1], cb);
+				this._socket.uncork();
+			} else this._socket.write(list[0], cb);
+		}
+	};
+	/**
+	* Calls queued callbacks with an error.
+	*
+	* @param {Sender} sender The `Sender` instance
+	* @param {Error} err The error to call the callbacks with
+	* @param {Function} [cb] The first callback
+	* @private
+	*/
+	function callCallbacks(sender, err, cb) {
+		if (typeof cb === "function") cb(err);
+		for (let i = 0; i < sender._queue.length; i++) {
+			const params = sender._queue[i];
+			const callback = params[params.length - 1];
+			if (typeof callback === "function") callback(err);
+		}
+	}
+	/**
+	* Handles a `Sender` error.
+	*
+	* @param {Sender} sender The `Sender` instance
+	* @param {Error} err The error
+	* @param {Function} [cb] The first pending callback
+	* @private
+	*/
+	function onError(sender, err, cb) {
+		callCallbacks(sender, err, cb);
+		sender.onerror(err);
+	}
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/event-target.js
+var require_event_target = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { kForOnEventAttribute, kListener } = require_constants();
+	const kCode = Symbol("kCode");
+	const kData = Symbol("kData");
+	const kError = Symbol("kError");
+	const kMessage = Symbol("kMessage");
+	const kReason = Symbol("kReason");
+	const kTarget = Symbol("kTarget");
+	const kType = Symbol("kType");
+	const kWasClean = Symbol("kWasClean");
+	/**
+	* Class representing an event.
+	*/
+	var Event = class {
+		/**
+		* Create a new `Event`.
+		*
+		* @param {String} type The name of the event
+		* @throws {TypeError} If the `type` argument is not specified
+		*/
+		constructor(type) {
+			this[kTarget] = null;
+			this[kType] = type;
+		}
+		/**
+		* @type {*}
+		*/
+		get target() {
+			return this[kTarget];
+		}
+		/**
+		* @type {String}
+		*/
+		get type() {
+			return this[kType];
+		}
+	};
+	Object.defineProperty(Event.prototype, "target", { enumerable: true });
+	Object.defineProperty(Event.prototype, "type", { enumerable: true });
+	/**
+	* Class representing a close event.
+	*
+	* @extends Event
+	*/
+	var CloseEvent = class extends Event {
+		/**
+		* Create a new `CloseEvent`.
+		*
+		* @param {String} type The name of the event
+		* @param {Object} [options] A dictionary object that allows for setting
+		*     attributes via object members of the same name
+		* @param {Number} [options.code=0] The status code explaining why the
+		*     connection was closed
+		* @param {String} [options.reason=''] A human-readable string explaining why
+		*     the connection was closed
+		* @param {Boolean} [options.wasClean=false] Indicates whether or not the
+		*     connection was cleanly closed
+		*/
+		constructor(type, options = {}) {
+			super(type);
+			this[kCode] = options.code === void 0 ? 0 : options.code;
+			this[kReason] = options.reason === void 0 ? "" : options.reason;
+			this[kWasClean] = options.wasClean === void 0 ? false : options.wasClean;
+		}
+		/**
+		* @type {Number}
+		*/
+		get code() {
+			return this[kCode];
+		}
+		/**
+		* @type {String}
+		*/
+		get reason() {
+			return this[kReason];
+		}
+		/**
+		* @type {Boolean}
+		*/
+		get wasClean() {
+			return this[kWasClean];
+		}
+	};
+	Object.defineProperty(CloseEvent.prototype, "code", { enumerable: true });
+	Object.defineProperty(CloseEvent.prototype, "reason", { enumerable: true });
+	Object.defineProperty(CloseEvent.prototype, "wasClean", { enumerable: true });
+	/**
+	* Class representing an error event.
+	*
+	* @extends Event
+	*/
+	var ErrorEvent = class extends Event {
+		/**
+		* Create a new `ErrorEvent`.
+		*
+		* @param {String} type The name of the event
+		* @param {Object} [options] A dictionary object that allows for setting
+		*     attributes via object members of the same name
+		* @param {*} [options.error=null] The error that generated this event
+		* @param {String} [options.message=''] The error message
+		*/
+		constructor(type, options = {}) {
+			super(type);
+			this[kError] = options.error === void 0 ? null : options.error;
+			this[kMessage] = options.message === void 0 ? "" : options.message;
+		}
+		/**
+		* @type {*}
+		*/
+		get error() {
+			return this[kError];
+		}
+		/**
+		* @type {String}
+		*/
+		get message() {
+			return this[kMessage];
+		}
+	};
+	Object.defineProperty(ErrorEvent.prototype, "error", { enumerable: true });
+	Object.defineProperty(ErrorEvent.prototype, "message", { enumerable: true });
+	/**
+	* Class representing a message event.
+	*
+	* @extends Event
+	*/
+	var MessageEvent = class extends Event {
+		/**
+		* Create a new `MessageEvent`.
+		*
+		* @param {String} type The name of the event
+		* @param {Object} [options] A dictionary object that allows for setting
+		*     attributes via object members of the same name
+		* @param {*} [options.data=null] The message content
+		*/
+		constructor(type, options = {}) {
+			super(type);
+			this[kData] = options.data === void 0 ? null : options.data;
+		}
+		/**
+		* @type {*}
+		*/
+		get data() {
+			return this[kData];
+		}
+	};
+	Object.defineProperty(MessageEvent.prototype, "data", { enumerable: true });
+	module.exports = {
+		CloseEvent,
+		ErrorEvent,
+		Event,
+		EventTarget: {
+			/**
+			* Register an event listener.
+			*
+			* @param {String} type A string representing the event type to listen for
+			* @param {(Function|Object)} handler The listener to add
+			* @param {Object} [options] An options object specifies characteristics about
+			*     the event listener
+			* @param {Boolean} [options.once=false] A `Boolean` indicating that the
+			*     listener should be invoked at most once after being added. If `true`,
+			*     the listener would be automatically removed when invoked.
+			* @public
+			*/
+			addEventListener(type, handler, options = {}) {
+				for (const listener of this.listeners(type)) if (!options[kForOnEventAttribute] && listener[kListener] === handler && !listener[kForOnEventAttribute]) return;
+				let wrapper;
+				if (type === "message") wrapper = function onMessage(data, isBinary) {
+					const event = new MessageEvent("message", { data: isBinary ? data : data.toString() });
+					event[kTarget] = this;
+					callListener(handler, this, event);
+				};
+				else if (type === "close") wrapper = function onClose(code, message) {
+					const event = new CloseEvent("close", {
+						code,
+						reason: message.toString(),
+						wasClean: this._closeFrameReceived && this._closeFrameSent
+					});
+					event[kTarget] = this;
+					callListener(handler, this, event);
+				};
+				else if (type === "error") wrapper = function onError(error) {
+					const event = new ErrorEvent("error", {
+						error,
+						message: error.message
+					});
+					event[kTarget] = this;
+					callListener(handler, this, event);
+				};
+				else if (type === "open") wrapper = function onOpen() {
+					const event = new Event("open");
+					event[kTarget] = this;
+					callListener(handler, this, event);
+				};
+				else return;
+				wrapper[kForOnEventAttribute] = !!options[kForOnEventAttribute];
+				wrapper[kListener] = handler;
+				if (options.once) this.once(type, wrapper);
+				else this.on(type, wrapper);
+			},
+			/**
+			* Remove an event listener.
+			*
+			* @param {String} type A string representing the event type to remove
+			* @param {(Function|Object)} handler The listener to remove
+			* @public
+			*/
+			removeEventListener(type, handler) {
+				for (const listener of this.listeners(type)) if (listener[kListener] === handler && !listener[kForOnEventAttribute]) {
+					this.removeListener(type, listener);
+					break;
+				}
+			}
+		},
+		MessageEvent
+	};
+	/**
+	* Call an event listener
+	*
+	* @param {(Function|Object)} listener The listener to call
+	* @param {*} thisArg The value to use as `this`` when calling the listener
+	* @param {Event} event The event to pass to the listener
+	* @private
+	*/
+	function callListener(listener, thisArg, event) {
+		if (typeof listener === "object" && listener.handleEvent) listener.handleEvent.call(listener, event);
+		else listener.call(thisArg, event);
+	}
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/extension.js
+var require_extension = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { tokenChars } = require_validation();
+	/**
+	* Adds an offer to the map of extension offers or a parameter to the map of
+	* parameters.
+	*
+	* @param {Object} dest The map of extension offers or parameters
+	* @param {String} name The extension or parameter name
+	* @param {(Object|Boolean|String)} elem The extension parameters or the
+	*     parameter value
+	* @private
+	*/
+	function push(dest, name, elem) {
+		if (dest[name] === void 0) dest[name] = [elem];
+		else dest[name].push(elem);
+	}
+	/**
+	* Parses the `Sec-WebSocket-Extensions` header into an object.
+	*
+	* @param {String} header The field value of the header
+	* @return {Object} The parsed object
+	* @public
+	*/
+	function parse(header) {
+		const offers = Object.create(null);
+		let params = Object.create(null);
+		let mustUnescape = false;
+		let isEscaping = false;
+		let inQuotes = false;
+		let extensionName;
+		let paramName;
+		let start = -1;
+		let code = -1;
+		let end = -1;
+		let i = 0;
+		for (; i < header.length; i++) {
+			code = header.charCodeAt(i);
+			if (extensionName === void 0) if (end === -1 && tokenChars[code] === 1) {
+				if (start === -1) start = i;
+			} else if (i !== 0 && (code === 32 || code === 9)) {
+				if (end === -1 && start !== -1) end = i;
+			} else if (code === 59 || code === 44) {
+				if (start === -1) throw new SyntaxError(`Unexpected character at index ${i}`);
+				if (end === -1) end = i;
+				const name = header.slice(start, end);
+				if (code === 44) {
+					push(offers, name, params);
+					params = Object.create(null);
+				} else extensionName = name;
+				start = end = -1;
+			} else throw new SyntaxError(`Unexpected character at index ${i}`);
+			else if (paramName === void 0) if (end === -1 && tokenChars[code] === 1) {
+				if (start === -1) start = i;
+			} else if (code === 32 || code === 9) {
+				if (end === -1 && start !== -1) end = i;
+			} else if (code === 59 || code === 44) {
+				if (start === -1) throw new SyntaxError(`Unexpected character at index ${i}`);
+				if (end === -1) end = i;
+				push(params, header.slice(start, end), true);
+				if (code === 44) {
+					push(offers, extensionName, params);
+					params = Object.create(null);
+					extensionName = void 0;
+				}
+				start = end = -1;
+			} else if (code === 61 && start !== -1 && end === -1) {
+				paramName = header.slice(start, i);
+				start = end = -1;
+			} else throw new SyntaxError(`Unexpected character at index ${i}`);
+			else if (isEscaping) {
+				if (tokenChars[code] !== 1) throw new SyntaxError(`Unexpected character at index ${i}`);
+				if (start === -1) start = i;
+				else if (!mustUnescape) mustUnescape = true;
+				isEscaping = false;
+			} else if (inQuotes) if (tokenChars[code] === 1) {
+				if (start === -1) start = i;
+			} else if (code === 34 && start !== -1) {
+				inQuotes = false;
+				end = i;
+			} else if (code === 92) isEscaping = true;
+			else throw new SyntaxError(`Unexpected character at index ${i}`);
+			else if (code === 34 && header.charCodeAt(i - 1) === 61) inQuotes = true;
+			else if (end === -1 && tokenChars[code] === 1) {
+				if (start === -1) start = i;
+			} else if (start !== -1 && (code === 32 || code === 9)) {
+				if (end === -1) end = i;
+			} else if (code === 59 || code === 44) {
+				if (start === -1) throw new SyntaxError(`Unexpected character at index ${i}`);
+				if (end === -1) end = i;
+				let value = header.slice(start, end);
+				if (mustUnescape) {
+					value = value.replace(/\\/g, "");
+					mustUnescape = false;
+				}
+				push(params, paramName, value);
+				if (code === 44) {
+					push(offers, extensionName, params);
+					params = Object.create(null);
+					extensionName = void 0;
+				}
+				paramName = void 0;
+				start = end = -1;
+			} else throw new SyntaxError(`Unexpected character at index ${i}`);
+		}
+		if (start === -1 || inQuotes || code === 32 || code === 9) throw new SyntaxError("Unexpected end of input");
+		if (end === -1) end = i;
+		const token = header.slice(start, end);
+		if (extensionName === void 0) push(offers, token, params);
+		else {
+			if (paramName === void 0) push(params, token, true);
+			else if (mustUnescape) push(params, paramName, token.replace(/\\/g, ""));
+			else push(params, paramName, token);
+			push(offers, extensionName, params);
+		}
+		return offers;
+	}
+	/**
+	* Builds the `Sec-WebSocket-Extensions` header field value.
+	*
+	* @param {Object} extensions The map of extensions and parameters to format
+	* @return {String} A string representing the given object
+	* @public
+	*/
+	function format(extensions) {
+		return Object.keys(extensions).map((extension) => {
+			let configurations = extensions[extension];
+			if (!Array.isArray(configurations)) configurations = [configurations];
+			return configurations.map((params) => {
+				return [extension].concat(Object.keys(params).map((k) => {
+					let values = params[k];
+					if (!Array.isArray(values)) values = [values];
+					return values.map((v) => v === true ? k : `${k}=${v}`).join("; ");
+				})).join("; ");
+			}).join(", ");
+		}).join(", ");
+	}
+	module.exports = {
+		format,
+		parse
+	};
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/websocket.js
+var require_websocket = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const EventEmitter$2 = __require("events");
+	const https = __require("https");
+	const http$1 = __require("http");
+	const net = __require("net");
+	const tls = __require("tls");
+	const { randomBytes: randomBytes$1, createHash: createHash$1 } = __require("crypto");
+	const { Duplex: Duplex$2, Readable } = __require("stream");
+	const { URL: URL$2 } = __require("url");
+	const PerMessageDeflate = require_permessage_deflate();
+	const Receiver = require_receiver();
+	const Sender = require_sender();
+	const { isBlob } = require_validation();
+	const { BINARY_TYPES, CLOSE_TIMEOUT, EMPTY_BUFFER, GUID, kForOnEventAttribute, kListener, kStatusCode, kWebSocket, NOOP } = require_constants();
+	const { EventTarget: { addEventListener, removeEventListener } } = require_event_target();
+	const { format, parse } = require_extension();
+	const { toBuffer } = require_buffer_util();
+	const kAborted = Symbol("kAborted");
+	const protocolVersions = [8, 13];
+	const readyStates = [
+		"CONNECTING",
+		"OPEN",
+		"CLOSING",
+		"CLOSED"
+	];
+	const subprotocolRegex = /^[!#$%&'*+\-.0-9A-Z^_`|a-z~]+$/;
+	/**
+	* Class representing a WebSocket.
+	*
+	* @extends EventEmitter
+	*/
+	var WebSocket = class WebSocket extends EventEmitter$2 {
+		/**
+		* Create a new `WebSocket`.
+		*
+		* @param {(String|URL)} address The URL to which to connect
+		* @param {(String|String[])} [protocols] The subprotocols
+		* @param {Object} [options] Connection options
+		*/
+		constructor(address, protocols, options) {
+			super();
+			this._binaryType = BINARY_TYPES[0];
+			this._closeCode = 1006;
+			this._closeFrameReceived = false;
+			this._closeFrameSent = false;
+			this._closeMessage = EMPTY_BUFFER;
+			this._closeTimer = null;
+			this._errorEmitted = false;
+			this._extensions = {};
+			this._paused = false;
+			this._protocol = "";
+			this._readyState = WebSocket.CONNECTING;
+			this._receiver = null;
+			this._sender = null;
+			this._socket = null;
+			if (address !== null) {
+				this._bufferedAmount = 0;
+				this._isServer = false;
+				this._redirects = 0;
+				if (protocols === void 0) protocols = [];
+				else if (!Array.isArray(protocols)) if (typeof protocols === "object" && protocols !== null) {
+					options = protocols;
+					protocols = [];
+				} else protocols = [protocols];
+				initAsClient(this, address, protocols, options);
+			} else {
+				this._autoPong = options.autoPong;
+				this._closeTimeout = options.closeTimeout;
+				this._isServer = true;
+			}
+		}
+		/**
+		* For historical reasons, the custom "nodebuffer" type is used by the default
+		* instead of "blob".
+		*
+		* @type {String}
+		*/
+		get binaryType() {
+			return this._binaryType;
+		}
+		set binaryType(type) {
+			if (!BINARY_TYPES.includes(type)) return;
+			this._binaryType = type;
+			if (this._receiver) this._receiver._binaryType = type;
+		}
+		/**
+		* @type {Number}
+		*/
+		get bufferedAmount() {
+			if (!this._socket) return this._bufferedAmount;
+			return this._socket._writableState.length + this._sender._bufferedBytes;
+		}
+		/**
+		* @type {String}
+		*/
+		get extensions() {
+			return Object.keys(this._extensions).join();
+		}
+		/**
+		* @type {Boolean}
+		*/
+		get isPaused() {
+			return this._paused;
+		}
+		/**
+		* @type {Function}
+		*/
+		/* istanbul ignore next */
+		get onclose() {
+			return null;
+		}
+		/**
+		* @type {Function}
+		*/
+		/* istanbul ignore next */
+		get onerror() {
+			return null;
+		}
+		/**
+		* @type {Function}
+		*/
+		/* istanbul ignore next */
+		get onopen() {
+			return null;
+		}
+		/**
+		* @type {Function}
+		*/
+		/* istanbul ignore next */
+		get onmessage() {
+			return null;
+		}
+		/**
+		* @type {String}
+		*/
+		get protocol() {
+			return this._protocol;
+		}
+		/**
+		* @type {Number}
+		*/
+		get readyState() {
+			return this._readyState;
+		}
+		/**
+		* @type {String}
+		*/
+		get url() {
+			return this._url;
+		}
+		/**
+		* Set up the socket and the internal resources.
+		*
+		* @param {Duplex} socket The network socket between the server and client
+		* @param {Buffer} head The first packet of the upgraded stream
+		* @param {Object} options Options object
+		* @param {Boolean} [options.allowSynchronousEvents=false] Specifies whether
+		*     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
+		*     multiple times in the same tick
+		* @param {Function} [options.generateMask] The function used to generate the
+		*     masking key
+		* @param {Number} [options.maxPayload=0] The maximum allowed message size
+		* @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
+		*     not to skip UTF-8 validation for text and close messages
+		* @private
+		*/
+		setSocket(socket, head, options) {
+			const receiver = new Receiver({
+				allowSynchronousEvents: options.allowSynchronousEvents,
+				binaryType: this.binaryType,
+				extensions: this._extensions,
+				isServer: this._isServer,
+				maxPayload: options.maxPayload,
+				skipUTF8Validation: options.skipUTF8Validation
+			});
+			const sender = new Sender(socket, this._extensions, options.generateMask);
+			this._receiver = receiver;
+			this._sender = sender;
+			this._socket = socket;
+			receiver[kWebSocket] = this;
+			sender[kWebSocket] = this;
+			socket[kWebSocket] = this;
+			receiver.on("conclude", receiverOnConclude);
+			receiver.on("drain", receiverOnDrain);
+			receiver.on("error", receiverOnError);
+			receiver.on("message", receiverOnMessage);
+			receiver.on("ping", receiverOnPing);
+			receiver.on("pong", receiverOnPong);
+			sender.onerror = senderOnError;
+			if (socket.setTimeout) socket.setTimeout(0);
+			if (socket.setNoDelay) socket.setNoDelay();
+			if (head.length > 0) socket.unshift(head);
+			socket.on("close", socketOnClose);
+			socket.on("data", socketOnData);
+			socket.on("end", socketOnEnd);
+			socket.on("error", socketOnError);
+			this._readyState = WebSocket.OPEN;
+			this.emit("open");
+		}
+		/**
+		* Emit the `'close'` event.
+		*
+		* @private
+		*/
+		emitClose() {
+			if (!this._socket) {
+				this._readyState = WebSocket.CLOSED;
+				this.emit("close", this._closeCode, this._closeMessage);
+				return;
+			}
+			if (this._extensions[PerMessageDeflate.extensionName]) this._extensions[PerMessageDeflate.extensionName].cleanup();
+			this._receiver.removeAllListeners();
+			this._readyState = WebSocket.CLOSED;
+			this.emit("close", this._closeCode, this._closeMessage);
+		}
+		/**
+		* Start a closing handshake.
+		*
+		*          +----------+   +-----------+   +----------+
+		*     - - -|ws.close()|-->|close frame|-->|ws.close()|- - -
+		*    |     +----------+   +-----------+   +----------+     |
+		*          +----------+   +-----------+         |
+		* CLOSING  |ws.close()|<--|close frame|<--+-----+       CLOSING
+		*          +----------+   +-----------+   |
+		*    |           |                        |   +---+        |
+		*                +------------------------+-->|fin| - - - -
+		*    |         +---+                      |   +---+
+		*     - - - - -|fin|<---------------------+
+		*              +---+
+		*
+		* @param {Number} [code] Status code explaining why the connection is closing
+		* @param {(String|Buffer)} [data] The reason why the connection is
+		*     closing
+		* @public
+		*/
+		close(code, data) {
+			if (this.readyState === WebSocket.CLOSED) return;
+			if (this.readyState === WebSocket.CONNECTING) {
+				abortHandshake(this, this._req, "WebSocket was closed before the connection was established");
+				return;
+			}
+			if (this.readyState === WebSocket.CLOSING) {
+				if (this._closeFrameSent && (this._closeFrameReceived || this._receiver._writableState.errorEmitted)) this._socket.end();
+				return;
+			}
+			this._readyState = WebSocket.CLOSING;
+			this._sender.close(code, data, !this._isServer, (err) => {
+				if (err) return;
+				this._closeFrameSent = true;
+				if (this._closeFrameReceived || this._receiver._writableState.errorEmitted) this._socket.end();
+			});
+			setCloseTimer(this);
+		}
+		/**
+		* Pause the socket.
+		*
+		* @public
+		*/
+		pause() {
+			if (this.readyState === WebSocket.CONNECTING || this.readyState === WebSocket.CLOSED) return;
+			this._paused = true;
+			this._socket.pause();
+		}
+		/**
+		* Send a ping.
+		*
+		* @param {*} [data] The data to send
+		* @param {Boolean} [mask] Indicates whether or not to mask `data`
+		* @param {Function} [cb] Callback which is executed when the ping is sent
+		* @public
+		*/
+		ping(data, mask, cb) {
+			if (this.readyState === WebSocket.CONNECTING) throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
+			if (typeof data === "function") {
+				cb = data;
+				data = mask = void 0;
+			} else if (typeof mask === "function") {
+				cb = mask;
+				mask = void 0;
+			}
+			if (typeof data === "number") data = data.toString();
+			if (this.readyState !== WebSocket.OPEN) {
+				sendAfterClose(this, data, cb);
+				return;
+			}
+			if (mask === void 0) mask = !this._isServer;
+			this._sender.ping(data || EMPTY_BUFFER, mask, cb);
+		}
+		/**
+		* Send a pong.
+		*
+		* @param {*} [data] The data to send
+		* @param {Boolean} [mask] Indicates whether or not to mask `data`
+		* @param {Function} [cb] Callback which is executed when the pong is sent
+		* @public
+		*/
+		pong(data, mask, cb) {
+			if (this.readyState === WebSocket.CONNECTING) throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
+			if (typeof data === "function") {
+				cb = data;
+				data = mask = void 0;
+			} else if (typeof mask === "function") {
+				cb = mask;
+				mask = void 0;
+			}
+			if (typeof data === "number") data = data.toString();
+			if (this.readyState !== WebSocket.OPEN) {
+				sendAfterClose(this, data, cb);
+				return;
+			}
+			if (mask === void 0) mask = !this._isServer;
+			this._sender.pong(data || EMPTY_BUFFER, mask, cb);
+		}
+		/**
+		* Resume the socket.
+		*
+		* @public
+		*/
+		resume() {
+			if (this.readyState === WebSocket.CONNECTING || this.readyState === WebSocket.CLOSED) return;
+			this._paused = false;
+			if (!this._receiver._writableState.needDrain) this._socket.resume();
+		}
+		/**
+		* Send a data message.
+		*
+		* @param {*} data The message to send
+		* @param {Object} [options] Options object
+		* @param {Boolean} [options.binary] Specifies whether `data` is binary or
+		*     text
+		* @param {Boolean} [options.compress] Specifies whether or not to compress
+		*     `data`
+		* @param {Boolean} [options.fin=true] Specifies whether the fragment is the
+		*     last one
+		* @param {Boolean} [options.mask] Specifies whether or not to mask `data`
+		* @param {Function} [cb] Callback which is executed when data is written out
+		* @public
+		*/
+		send(data, options, cb) {
+			if (this.readyState === WebSocket.CONNECTING) throw new Error("WebSocket is not open: readyState 0 (CONNECTING)");
+			if (typeof options === "function") {
+				cb = options;
+				options = {};
+			}
+			if (typeof data === "number") data = data.toString();
+			if (this.readyState !== WebSocket.OPEN) {
+				sendAfterClose(this, data, cb);
+				return;
+			}
+			const opts = {
+				binary: typeof data !== "string",
+				mask: !this._isServer,
+				compress: true,
+				fin: true,
+				...options
+			};
+			if (!this._extensions[PerMessageDeflate.extensionName]) opts.compress = false;
+			this._sender.send(data || EMPTY_BUFFER, opts, cb);
+		}
+		/**
+		* Forcibly close the connection.
+		*
+		* @public
+		*/
+		terminate() {
+			if (this.readyState === WebSocket.CLOSED) return;
+			if (this.readyState === WebSocket.CONNECTING) {
+				abortHandshake(this, this._req, "WebSocket was closed before the connection was established");
+				return;
+			}
+			if (this._socket) {
+				this._readyState = WebSocket.CLOSING;
+				this._socket.destroy();
+			}
+		}
+	};
+	/**
+	* @constant {Number} CONNECTING
+	* @memberof WebSocket
+	*/
+	Object.defineProperty(WebSocket, "CONNECTING", {
+		enumerable: true,
+		value: readyStates.indexOf("CONNECTING")
+	});
+	/**
+	* @constant {Number} CONNECTING
+	* @memberof WebSocket.prototype
+	*/
+	Object.defineProperty(WebSocket.prototype, "CONNECTING", {
+		enumerable: true,
+		value: readyStates.indexOf("CONNECTING")
+	});
+	/**
+	* @constant {Number} OPEN
+	* @memberof WebSocket
+	*/
+	Object.defineProperty(WebSocket, "OPEN", {
+		enumerable: true,
+		value: readyStates.indexOf("OPEN")
+	});
+	/**
+	* @constant {Number} OPEN
+	* @memberof WebSocket.prototype
+	*/
+	Object.defineProperty(WebSocket.prototype, "OPEN", {
+		enumerable: true,
+		value: readyStates.indexOf("OPEN")
+	});
+	/**
+	* @constant {Number} CLOSING
+	* @memberof WebSocket
+	*/
+	Object.defineProperty(WebSocket, "CLOSING", {
+		enumerable: true,
+		value: readyStates.indexOf("CLOSING")
+	});
+	/**
+	* @constant {Number} CLOSING
+	* @memberof WebSocket.prototype
+	*/
+	Object.defineProperty(WebSocket.prototype, "CLOSING", {
+		enumerable: true,
+		value: readyStates.indexOf("CLOSING")
+	});
+	/**
+	* @constant {Number} CLOSED
+	* @memberof WebSocket
+	*/
+	Object.defineProperty(WebSocket, "CLOSED", {
+		enumerable: true,
+		value: readyStates.indexOf("CLOSED")
+	});
+	/**
+	* @constant {Number} CLOSED
+	* @memberof WebSocket.prototype
+	*/
+	Object.defineProperty(WebSocket.prototype, "CLOSED", {
+		enumerable: true,
+		value: readyStates.indexOf("CLOSED")
+	});
+	[
+		"binaryType",
+		"bufferedAmount",
+		"extensions",
+		"isPaused",
+		"protocol",
+		"readyState",
+		"url"
+	].forEach((property) => {
+		Object.defineProperty(WebSocket.prototype, property, { enumerable: true });
+	});
+	[
+		"open",
+		"error",
+		"close",
+		"message"
+	].forEach((method) => {
+		Object.defineProperty(WebSocket.prototype, `on${method}`, {
+			enumerable: true,
+			get() {
+				for (const listener of this.listeners(method)) if (listener[kForOnEventAttribute]) return listener[kListener];
+				return null;
+			},
+			set(handler) {
+				for (const listener of this.listeners(method)) if (listener[kForOnEventAttribute]) {
+					this.removeListener(method, listener);
+					break;
+				}
+				if (typeof handler !== "function") return;
+				this.addEventListener(method, handler, { [kForOnEventAttribute]: true });
+			}
+		});
+	});
+	WebSocket.prototype.addEventListener = addEventListener;
+	WebSocket.prototype.removeEventListener = removeEventListener;
+	module.exports = WebSocket;
+	/**
+	* Initialize a WebSocket client.
+	*
+	* @param {WebSocket} websocket The client to initialize
+	* @param {(String|URL)} address The URL to which to connect
+	* @param {Array} protocols The subprotocols
+	* @param {Object} [options] Connection options
+	* @param {Boolean} [options.allowSynchronousEvents=true] Specifies whether any
+	*     of the `'message'`, `'ping'`, and `'pong'` events can be emitted multiple
+	*     times in the same tick
+	* @param {Boolean} [options.autoPong=true] Specifies whether or not to
+	*     automatically send a pong in response to a ping
+	* @param {Number} [options.closeTimeout=30000] Duration in milliseconds to wait
+	*     for the closing handshake to finish after `websocket.close()` is called
+	* @param {Function} [options.finishRequest] A function which can be used to
+	*     customize the headers of each http request before it is sent
+	* @param {Boolean} [options.followRedirects=false] Whether or not to follow
+	*     redirects
+	* @param {Function} [options.generateMask] The function used to generate the
+	*     masking key
+	* @param {Number} [options.handshakeTimeout] Timeout in milliseconds for the
+	*     handshake request
+	* @param {Number} [options.maxPayload=104857600] The maximum allowed message
+	*     size
+	* @param {Number} [options.maxRedirects=10] The maximum number of redirects
+	*     allowed
+	* @param {String} [options.origin] Value of the `Origin` or
+	*     `Sec-WebSocket-Origin` header
+	* @param {(Boolean|Object)} [options.perMessageDeflate=true] Enable/disable
+	*     permessage-deflate
+	* @param {Number} [options.protocolVersion=13] Value of the
+	*     `Sec-WebSocket-Version` header
+	* @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
+	*     not to skip UTF-8 validation for text and close messages
+	* @private
+	*/
+	function initAsClient(websocket, address, protocols, options) {
+		const opts = {
+			allowSynchronousEvents: true,
+			autoPong: true,
+			closeTimeout: CLOSE_TIMEOUT,
+			protocolVersion: protocolVersions[1],
+			maxPayload: 100 * 1024 * 1024,
+			skipUTF8Validation: false,
+			perMessageDeflate: true,
+			followRedirects: false,
+			maxRedirects: 10,
+			...options,
+			socketPath: void 0,
+			hostname: void 0,
+			protocol: void 0,
+			timeout: void 0,
+			method: "GET",
+			host: void 0,
+			path: void 0,
+			port: void 0
+		};
+		websocket._autoPong = opts.autoPong;
+		websocket._closeTimeout = opts.closeTimeout;
+		if (!protocolVersions.includes(opts.protocolVersion)) throw new RangeError(`Unsupported protocol version: ${opts.protocolVersion} (supported versions: ${protocolVersions.join(", ")})`);
+		let parsedUrl;
+		if (address instanceof URL$2) parsedUrl = address;
+		else try {
+			parsedUrl = new URL$2(address);
+		} catch {
+			throw new SyntaxError(`Invalid URL: ${address}`);
+		}
+		if (parsedUrl.protocol === "http:") parsedUrl.protocol = "ws:";
+		else if (parsedUrl.protocol === "https:") parsedUrl.protocol = "wss:";
+		websocket._url = parsedUrl.href;
+		const isSecure = parsedUrl.protocol === "wss:";
+		const isIpcUrl = parsedUrl.protocol === "ws+unix:";
+		let invalidUrlMessage;
+		if (parsedUrl.protocol !== "ws:" && !isSecure && !isIpcUrl) invalidUrlMessage = "The URL's protocol must be one of \"ws:\", \"wss:\", \"http:\", \"https:\", or \"ws+unix:\"";
+		else if (isIpcUrl && !parsedUrl.pathname) invalidUrlMessage = "The URL's pathname is empty";
+		else if (parsedUrl.hash) invalidUrlMessage = "The URL contains a fragment identifier";
+		if (invalidUrlMessage) {
+			const err = new SyntaxError(invalidUrlMessage);
+			if (websocket._redirects === 0) throw err;
+			else {
+				emitErrorAndClose(websocket, err);
+				return;
+			}
+		}
+		const defaultPort = isSecure ? 443 : 80;
+		const key = randomBytes$1(16).toString("base64");
+		const request = isSecure ? https.request : http$1.request;
+		const protocolSet = /* @__PURE__ */ new Set();
+		let perMessageDeflate;
+		opts.createConnection = opts.createConnection || (isSecure ? tlsConnect : netConnect);
+		opts.defaultPort = opts.defaultPort || defaultPort;
+		opts.port = parsedUrl.port || defaultPort;
+		opts.host = parsedUrl.hostname.startsWith("[") ? parsedUrl.hostname.slice(1, -1) : parsedUrl.hostname;
+		opts.headers = {
+			...opts.headers,
+			"Sec-WebSocket-Version": opts.protocolVersion,
+			"Sec-WebSocket-Key": key,
+			Connection: "Upgrade",
+			Upgrade: "websocket"
+		};
+		opts.path = parsedUrl.pathname + parsedUrl.search;
+		opts.timeout = opts.handshakeTimeout;
+		if (opts.perMessageDeflate) {
+			perMessageDeflate = new PerMessageDeflate({
+				...opts.perMessageDeflate,
+				isServer: false,
+				maxPayload: opts.maxPayload
+			});
+			opts.headers["Sec-WebSocket-Extensions"] = format({ [PerMessageDeflate.extensionName]: perMessageDeflate.offer() });
+		}
+		if (protocols.length) {
+			for (const protocol of protocols) {
+				if (typeof protocol !== "string" || !subprotocolRegex.test(protocol) || protocolSet.has(protocol)) throw new SyntaxError("An invalid or duplicated subprotocol was specified");
+				protocolSet.add(protocol);
+			}
+			opts.headers["Sec-WebSocket-Protocol"] = protocols.join(",");
+		}
+		if (opts.origin) if (opts.protocolVersion < 13) opts.headers["Sec-WebSocket-Origin"] = opts.origin;
+		else opts.headers.Origin = opts.origin;
+		if (parsedUrl.username || parsedUrl.password) opts.auth = `${parsedUrl.username}:${parsedUrl.password}`;
+		if (isIpcUrl) {
+			const parts = opts.path.split(":");
+			opts.socketPath = parts[0];
+			opts.path = parts[1];
+		}
+		let req;
+		if (opts.followRedirects) {
+			if (websocket._redirects === 0) {
+				websocket._originalIpc = isIpcUrl;
+				websocket._originalSecure = isSecure;
+				websocket._originalHostOrSocketPath = isIpcUrl ? opts.socketPath : parsedUrl.host;
+				const headers = options && options.headers;
+				options = {
+					...options,
+					headers: {}
+				};
+				if (headers) for (const [key, value] of Object.entries(headers)) options.headers[key.toLowerCase()] = value;
+			} else if (websocket.listenerCount("redirect") === 0) {
+				const isSameHost = isIpcUrl ? websocket._originalIpc ? opts.socketPath === websocket._originalHostOrSocketPath : false : websocket._originalIpc ? false : parsedUrl.host === websocket._originalHostOrSocketPath;
+				if (!isSameHost || websocket._originalSecure && !isSecure) {
+					delete opts.headers.authorization;
+					delete opts.headers.cookie;
+					if (!isSameHost) delete opts.headers.host;
+					opts.auth = void 0;
+				}
+			}
+			if (opts.auth && !options.headers.authorization) options.headers.authorization = "Basic " + Buffer.from(opts.auth).toString("base64");
+			req = websocket._req = request(opts);
+			if (websocket._redirects) websocket.emit("redirect", websocket.url, req);
+		} else req = websocket._req = request(opts);
+		if (opts.timeout) req.on("timeout", () => {
+			abortHandshake(websocket, req, "Opening handshake has timed out");
+		});
+		req.on("error", (err) => {
+			if (req === null || req[kAborted]) return;
+			req = websocket._req = null;
+			emitErrorAndClose(websocket, err);
+		});
+		req.on("response", (res) => {
+			const location = res.headers.location;
+			const statusCode = res.statusCode;
+			if (location && opts.followRedirects && statusCode >= 300 && statusCode < 400) {
+				if (++websocket._redirects > opts.maxRedirects) {
+					abortHandshake(websocket, req, "Maximum redirects exceeded");
+					return;
+				}
+				req.abort();
+				let addr;
+				try {
+					addr = new URL$2(location, address);
+				} catch (e) {
+					emitErrorAndClose(websocket, /* @__PURE__ */ new SyntaxError(`Invalid URL: ${location}`));
+					return;
+				}
+				initAsClient(websocket, addr, protocols, options);
+			} else if (!websocket.emit("unexpected-response", req, res)) abortHandshake(websocket, req, `Unexpected server response: ${res.statusCode}`);
+		});
+		req.on("upgrade", (res, socket, head) => {
+			websocket.emit("upgrade", res);
+			if (websocket.readyState !== WebSocket.CONNECTING) return;
+			req = websocket._req = null;
+			const upgrade = res.headers.upgrade;
+			if (upgrade === void 0 || upgrade.toLowerCase() !== "websocket") {
+				abortHandshake(websocket, socket, "Invalid Upgrade header");
+				return;
+			}
+			const digest = createHash$1("sha1").update(key + GUID).digest("base64");
+			if (res.headers["sec-websocket-accept"] !== digest) {
+				abortHandshake(websocket, socket, "Invalid Sec-WebSocket-Accept header");
+				return;
+			}
+			const serverProt = res.headers["sec-websocket-protocol"];
+			let protError;
+			if (serverProt !== void 0) {
+				if (!protocolSet.size) protError = "Server sent a subprotocol but none was requested";
+				else if (!protocolSet.has(serverProt)) protError = "Server sent an invalid subprotocol";
+			} else if (protocolSet.size) protError = "Server sent no subprotocol";
+			if (protError) {
+				abortHandshake(websocket, socket, protError);
+				return;
+			}
+			if (serverProt) websocket._protocol = serverProt;
+			const secWebSocketExtensions = res.headers["sec-websocket-extensions"];
+			if (secWebSocketExtensions !== void 0) {
+				if (!perMessageDeflate) {
+					abortHandshake(websocket, socket, "Server sent a Sec-WebSocket-Extensions header but no extension was requested");
+					return;
+				}
+				let extensions;
+				try {
+					extensions = parse(secWebSocketExtensions);
+				} catch (err) {
+					abortHandshake(websocket, socket, "Invalid Sec-WebSocket-Extensions header");
+					return;
+				}
+				const extensionNames = Object.keys(extensions);
+				if (extensionNames.length !== 1 || extensionNames[0] !== PerMessageDeflate.extensionName) {
+					abortHandshake(websocket, socket, "Server indicated an extension that was not requested");
+					return;
+				}
+				try {
+					perMessageDeflate.accept(extensions[PerMessageDeflate.extensionName]);
+				} catch (err) {
+					abortHandshake(websocket, socket, "Invalid Sec-WebSocket-Extensions header");
+					return;
+				}
+				websocket._extensions[PerMessageDeflate.extensionName] = perMessageDeflate;
+			}
+			websocket.setSocket(socket, head, {
+				allowSynchronousEvents: opts.allowSynchronousEvents,
+				generateMask: opts.generateMask,
+				maxPayload: opts.maxPayload,
+				skipUTF8Validation: opts.skipUTF8Validation
+			});
+		});
+		if (opts.finishRequest) opts.finishRequest(req, websocket);
+		else req.end();
+	}
+	/**
+	* Emit the `'error'` and `'close'` events.
+	*
+	* @param {WebSocket} websocket The WebSocket instance
+	* @param {Error} The error to emit
+	* @private
+	*/
+	function emitErrorAndClose(websocket, err) {
+		websocket._readyState = WebSocket.CLOSING;
+		websocket._errorEmitted = true;
+		websocket.emit("error", err);
+		websocket.emitClose();
+	}
+	/**
+	* Create a `net.Socket` and initiate a connection.
+	*
+	* @param {Object} options Connection options
+	* @return {net.Socket} The newly created socket used to start the connection
+	* @private
+	*/
+	function netConnect(options) {
+		options.path = options.socketPath;
+		return net.connect(options);
+	}
+	/**
+	* Create a `tls.TLSSocket` and initiate a connection.
+	*
+	* @param {Object} options Connection options
+	* @return {tls.TLSSocket} The newly created socket used to start the connection
+	* @private
+	*/
+	function tlsConnect(options) {
+		options.path = void 0;
+		if (!options.servername && options.servername !== "") options.servername = net.isIP(options.host) ? "" : options.host;
+		return tls.connect(options);
+	}
+	/**
+	* Abort the handshake and emit an error.
+	*
+	* @param {WebSocket} websocket The WebSocket instance
+	* @param {(http.ClientRequest|net.Socket|tls.Socket)} stream The request to
+	*     abort or the socket to destroy
+	* @param {String} message The error message
+	* @private
+	*/
+	function abortHandshake(websocket, stream, message) {
+		websocket._readyState = WebSocket.CLOSING;
+		const err = new Error(message);
+		Error.captureStackTrace(err, abortHandshake);
+		if (stream.setHeader) {
+			stream[kAborted] = true;
+			stream.abort();
+			if (stream.socket && !stream.socket.destroyed) stream.socket.destroy();
+			process.nextTick(emitErrorAndClose, websocket, err);
+		} else {
+			stream.destroy(err);
+			stream.once("error", websocket.emit.bind(websocket, "error"));
+			stream.once("close", websocket.emitClose.bind(websocket));
+		}
+	}
+	/**
+	* Handle cases where the `ping()`, `pong()`, or `send()` methods are called
+	* when the `readyState` attribute is `CLOSING` or `CLOSED`.
+	*
+	* @param {WebSocket} websocket The WebSocket instance
+	* @param {*} [data] The data to send
+	* @param {Function} [cb] Callback
+	* @private
+	*/
+	function sendAfterClose(websocket, data, cb) {
+		if (data) {
+			const length = isBlob(data) ? data.size : toBuffer(data).length;
+			if (websocket._socket) websocket._sender._bufferedBytes += length;
+			else websocket._bufferedAmount += length;
+		}
+		if (cb) {
+			const err = /* @__PURE__ */ new Error(`WebSocket is not open: readyState ${websocket.readyState} (${readyStates[websocket.readyState]})`);
+			process.nextTick(cb, err);
+		}
+	}
+	/**
+	* The listener of the `Receiver` `'conclude'` event.
+	*
+	* @param {Number} code The status code
+	* @param {Buffer} reason The reason for closing
+	* @private
+	*/
+	function receiverOnConclude(code, reason) {
+		const websocket = this[kWebSocket];
+		websocket._closeFrameReceived = true;
+		websocket._closeMessage = reason;
+		websocket._closeCode = code;
+		if (websocket._socket[kWebSocket] === void 0) return;
+		websocket._socket.removeListener("data", socketOnData);
+		process.nextTick(resume, websocket._socket);
+		if (code === 1005) websocket.close();
+		else websocket.close(code, reason);
+	}
+	/**
+	* The listener of the `Receiver` `'drain'` event.
+	*
+	* @private
+	*/
+	function receiverOnDrain() {
+		const websocket = this[kWebSocket];
+		if (!websocket.isPaused) websocket._socket.resume();
+	}
+	/**
+	* The listener of the `Receiver` `'error'` event.
+	*
+	* @param {(RangeError|Error)} err The emitted error
+	* @private
+	*/
+	function receiverOnError(err) {
+		const websocket = this[kWebSocket];
+		if (websocket._socket[kWebSocket] !== void 0) {
+			websocket._socket.removeListener("data", socketOnData);
+			process.nextTick(resume, websocket._socket);
+			websocket.close(err[kStatusCode]);
+		}
+		if (!websocket._errorEmitted) {
+			websocket._errorEmitted = true;
+			websocket.emit("error", err);
+		}
+	}
+	/**
+	* The listener of the `Receiver` `'finish'` event.
+	*
+	* @private
+	*/
+	function receiverOnFinish() {
+		this[kWebSocket].emitClose();
+	}
+	/**
+	* The listener of the `Receiver` `'message'` event.
+	*
+	* @param {Buffer|ArrayBuffer|Buffer[])} data The message
+	* @param {Boolean} isBinary Specifies whether the message is binary or not
+	* @private
+	*/
+	function receiverOnMessage(data, isBinary) {
+		this[kWebSocket].emit("message", data, isBinary);
+	}
+	/**
+	* The listener of the `Receiver` `'ping'` event.
+	*
+	* @param {Buffer} data The data included in the ping frame
+	* @private
+	*/
+	function receiverOnPing(data) {
+		const websocket = this[kWebSocket];
+		if (websocket._autoPong) websocket.pong(data, !this._isServer, NOOP);
+		websocket.emit("ping", data);
+	}
+	/**
+	* The listener of the `Receiver` `'pong'` event.
+	*
+	* @param {Buffer} data The data included in the pong frame
+	* @private
+	*/
+	function receiverOnPong(data) {
+		this[kWebSocket].emit("pong", data);
+	}
+	/**
+	* Resume a readable stream
+	*
+	* @param {Readable} stream The readable stream
+	* @private
+	*/
+	function resume(stream) {
+		stream.resume();
+	}
+	/**
+	* The `Sender` error event handler.
+	*
+	* @param {Error} The error
+	* @private
+	*/
+	function senderOnError(err) {
+		const websocket = this[kWebSocket];
+		if (websocket.readyState === WebSocket.CLOSED) return;
+		if (websocket.readyState === WebSocket.OPEN) {
+			websocket._readyState = WebSocket.CLOSING;
+			setCloseTimer(websocket);
+		}
+		this._socket.end();
+		if (!websocket._errorEmitted) {
+			websocket._errorEmitted = true;
+			websocket.emit("error", err);
+		}
+	}
+	/**
+	* Set a timer to destroy the underlying raw socket of a WebSocket.
+	*
+	* @param {WebSocket} websocket The WebSocket instance
+	* @private
+	*/
+	function setCloseTimer(websocket) {
+		websocket._closeTimer = setTimeout(websocket._socket.destroy.bind(websocket._socket), websocket._closeTimeout);
+	}
+	/**
+	* The listener of the socket `'close'` event.
+	*
+	* @private
+	*/
+	function socketOnClose() {
+		const websocket = this[kWebSocket];
+		this.removeListener("close", socketOnClose);
+		this.removeListener("data", socketOnData);
+		this.removeListener("end", socketOnEnd);
+		websocket._readyState = WebSocket.CLOSING;
+		if (!this._readableState.endEmitted && !websocket._closeFrameReceived && !websocket._receiver._writableState.errorEmitted && this._readableState.length !== 0) {
+			const chunk = this.read(this._readableState.length);
+			websocket._receiver.write(chunk);
+		}
+		websocket._receiver.end();
+		this[kWebSocket] = void 0;
+		clearTimeout(websocket._closeTimer);
+		if (websocket._receiver._writableState.finished || websocket._receiver._writableState.errorEmitted) websocket.emitClose();
+		else {
+			websocket._receiver.on("error", receiverOnFinish);
+			websocket._receiver.on("finish", receiverOnFinish);
+		}
+	}
+	/**
+	* The listener of the socket `'data'` event.
+	*
+	* @param {Buffer} chunk A chunk of data
+	* @private
+	*/
+	function socketOnData(chunk) {
+		if (!this[kWebSocket]._receiver.write(chunk)) this.pause();
+	}
+	/**
+	* The listener of the socket `'end'` event.
+	*
+	* @private
+	*/
+	function socketOnEnd() {
+		const websocket = this[kWebSocket];
+		websocket._readyState = WebSocket.CLOSING;
+		websocket._receiver.end();
+		this.end();
+	}
+	/**
+	* The listener of the socket `'error'` event.
+	*
+	* @private
+	*/
+	function socketOnError() {
+		const websocket = this[kWebSocket];
+		this.removeListener("error", socketOnError);
+		this.on("error", NOOP);
+		if (websocket) {
+			websocket._readyState = WebSocket.CLOSING;
+			this.destroy();
+		}
+	}
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/stream.js
+var require_stream = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	require_websocket();
+	const { Duplex: Duplex$1 } = __require("stream");
+	/**
+	* Emits the `'close'` event on a stream.
+	*
+	* @param {Duplex} stream The stream.
+	* @private
+	*/
+	function emitClose(stream) {
+		stream.emit("close");
+	}
+	/**
+	* The listener of the `'end'` event.
+	*
+	* @private
+	*/
+	function duplexOnEnd() {
+		if (!this.destroyed && this._writableState.finished) this.destroy();
+	}
+	/**
+	* The listener of the `'error'` event.
+	*
+	* @param {Error} err The error
+	* @private
+	*/
+	function duplexOnError(err) {
+		this.removeListener("error", duplexOnError);
+		this.destroy();
+		if (this.listenerCount("error") === 0) this.emit("error", err);
+	}
+	/**
+	* Wraps a `WebSocket` in a duplex stream.
+	*
+	* @param {WebSocket} ws The `WebSocket` to wrap
+	* @param {Object} [options] The options for the `Duplex` constructor
+	* @return {Duplex} The duplex stream
+	* @public
+	*/
+	function createWebSocketStream(ws, options) {
+		let terminateOnDestroy = true;
+		const duplex = new Duplex$1({
+			...options,
+			autoDestroy: false,
+			emitClose: false,
+			objectMode: false,
+			writableObjectMode: false
+		});
+		ws.on("message", function message(msg, isBinary) {
+			const data = !isBinary && duplex._readableState.objectMode ? msg.toString() : msg;
+			if (!duplex.push(data)) ws.pause();
+		});
+		ws.once("error", function error(err) {
+			if (duplex.destroyed) return;
+			terminateOnDestroy = false;
+			duplex.destroy(err);
+		});
+		ws.once("close", function close() {
+			if (duplex.destroyed) return;
+			duplex.push(null);
+		});
+		duplex._destroy = function(err, callback) {
+			if (ws.readyState === ws.CLOSED) {
+				callback(err);
+				process.nextTick(emitClose, duplex);
+				return;
+			}
+			let called = false;
+			ws.once("error", function error(err) {
+				called = true;
+				callback(err);
+			});
+			ws.once("close", function close() {
+				if (!called) callback(err);
+				process.nextTick(emitClose, duplex);
+			});
+			if (terminateOnDestroy) ws.terminate();
+		};
+		duplex._final = function(callback) {
+			if (ws.readyState === ws.CONNECTING) {
+				ws.once("open", function open() {
+					duplex._final(callback);
+				});
+				return;
+			}
+			if (ws._socket === null) return;
+			if (ws._socket._writableState.finished) {
+				callback();
+				if (duplex._readableState.endEmitted) duplex.destroy();
+			} else {
+				ws._socket.once("finish", function finish() {
+					callback();
+				});
+				ws.close();
+			}
+		};
+		duplex._read = function() {
+			if (ws.isPaused) ws.resume();
+		};
+		duplex._write = function(chunk, encoding, callback) {
+			if (ws.readyState === ws.CONNECTING) {
+				ws.once("open", function open() {
+					duplex._write(chunk, encoding, callback);
+				});
+				return;
+			}
+			ws.send(chunk, callback);
+		};
+		duplex.on("end", duplexOnEnd);
+		duplex.on("error", duplexOnError);
+		return duplex;
+	}
+	module.exports = createWebSocketStream;
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/subprotocol.js
+var require_subprotocol = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const { tokenChars } = require_validation();
+	/**
+	* Parses the `Sec-WebSocket-Protocol` header into a set of subprotocol names.
+	*
+	* @param {String} header The field value of the header
+	* @return {Set} The subprotocol names
+	* @public
+	*/
+	function parse(header) {
+		const protocols = /* @__PURE__ */ new Set();
+		let start = -1;
+		let end = -1;
+		let i = 0;
+		for (; i < header.length; i++) {
+			const code = header.charCodeAt(i);
+			if (end === -1 && tokenChars[code] === 1) {
+				if (start === -1) start = i;
+			} else if (i !== 0 && (code === 32 || code === 9)) {
+				if (end === -1 && start !== -1) end = i;
+			} else if (code === 44) {
+				if (start === -1) throw new SyntaxError(`Unexpected character at index ${i}`);
+				if (end === -1) end = i;
+				const protocol = header.slice(start, end);
+				if (protocols.has(protocol)) throw new SyntaxError(`The "${protocol}" subprotocol is duplicated`);
+				protocols.add(protocol);
+				start = end = -1;
+			} else throw new SyntaxError(`Unexpected character at index ${i}`);
+		}
+		if (start === -1 || end !== -1) throw new SyntaxError("Unexpected end of input");
+		const protocol = header.slice(start, i);
+		if (protocols.has(protocol)) throw new SyntaxError(`The "${protocol}" subprotocol is duplicated`);
+		protocols.add(protocol);
+		return protocols;
+	}
+	module.exports = { parse };
+}));
+//#endregion
+//#region ../../node_modules/puppeteer-core/node_modules/ws/lib/websocket-server.js
+var require_websocket_server = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+	const EventEmitter$1 = __require("events");
+	const http = __require("http");
+	const { Duplex } = __require("stream");
+	const { createHash } = __require("crypto");
+	const extension = require_extension();
+	const PerMessageDeflate = require_permessage_deflate();
+	const subprotocol = require_subprotocol();
+	const WebSocket = require_websocket();
+	const { CLOSE_TIMEOUT, GUID, kWebSocket } = require_constants();
+	const keyRegex = /^[+/0-9A-Za-z]{22}==$/;
+	const RUNNING = 0;
+	const CLOSING = 1;
+	const CLOSED = 2;
+	/**
+	* Class representing a WebSocket server.
+	*
+	* @extends EventEmitter
+	*/
+	var WebSocketServer = class extends EventEmitter$1 {
+		/**
+		* Create a `WebSocketServer` instance.
+		*
+		* @param {Object} options Configuration options
+		* @param {Boolean} [options.allowSynchronousEvents=true] Specifies whether
+		*     any of the `'message'`, `'ping'`, and `'pong'` events can be emitted
+		*     multiple times in the same tick
+		* @param {Boolean} [options.autoPong=true] Specifies whether or not to
+		*     automatically send a pong in response to a ping
+		* @param {Number} [options.backlog=511] The maximum length of the queue of
+		*     pending connections
+		* @param {Boolean} [options.clientTracking=true] Specifies whether or not to
+		*     track clients
+		* @param {Number} [options.closeTimeout=30000] Duration in milliseconds to
+		*     wait for the closing handshake to finish after `websocket.close()` is
+		*     called
+		* @param {Function} [options.handleProtocols] A hook to handle protocols
+		* @param {String} [options.host] The hostname where to bind the server
+		* @param {Number} [options.maxPayload=104857600] The maximum allowed message
+		*     size
+		* @param {Boolean} [options.noServer=false] Enable no server mode
+		* @param {String} [options.path] Accept only connections matching this path
+		* @param {(Boolean|Object)} [options.perMessageDeflate=false] Enable/disable
+		*     permessage-deflate
+		* @param {Number} [options.port] The port where to bind the server
+		* @param {(http.Server|https.Server)} [options.server] A pre-created HTTP/S
+		*     server to use
+		* @param {Boolean} [options.skipUTF8Validation=false] Specifies whether or
+		*     not to skip UTF-8 validation for text and close messages
+		* @param {Function} [options.verifyClient] A hook to reject connections
+		* @param {Function} [options.WebSocket=WebSocket] Specifies the `WebSocket`
+		*     class to use. It must be the `WebSocket` class or class that extends it
+		* @param {Function} [callback] A listener for the `listening` event
+		*/
+		constructor(options, callback) {
+			super();
+			options = {
+				allowSynchronousEvents: true,
+				autoPong: true,
+				maxPayload: 100 * 1024 * 1024,
+				skipUTF8Validation: false,
+				perMessageDeflate: false,
+				handleProtocols: null,
+				clientTracking: true,
+				closeTimeout: CLOSE_TIMEOUT,
+				verifyClient: null,
+				noServer: false,
+				backlog: null,
+				server: null,
+				host: null,
+				path: null,
+				port: null,
+				WebSocket,
+				...options
+			};
+			if (options.port == null && !options.server && !options.noServer || options.port != null && (options.server || options.noServer) || options.server && options.noServer) throw new TypeError("One and only one of the \"port\", \"server\", or \"noServer\" options must be specified");
+			if (options.port != null) {
+				this._server = http.createServer((req, res) => {
+					const body = http.STATUS_CODES[426];
+					res.writeHead(426, {
+						"Content-Length": body.length,
+						"Content-Type": "text/plain"
+					});
+					res.end(body);
+				});
+				this._server.listen(options.port, options.host, options.backlog, callback);
+			} else if (options.server) this._server = options.server;
+			if (this._server) {
+				const emitConnection = this.emit.bind(this, "connection");
+				this._removeListeners = addListeners(this._server, {
+					listening: this.emit.bind(this, "listening"),
+					error: this.emit.bind(this, "error"),
+					upgrade: (req, socket, head) => {
+						this.handleUpgrade(req, socket, head, emitConnection);
+					}
+				});
+			}
+			if (options.perMessageDeflate === true) options.perMessageDeflate = {};
+			if (options.clientTracking) {
+				this.clients = /* @__PURE__ */ new Set();
+				this._shouldEmitClose = false;
+			}
+			this.options = options;
+			this._state = RUNNING;
+		}
+		/**
+		* Returns the bound address, the address family name, and port of the server
+		* as reported by the operating system if listening on an IP socket.
+		* If the server is listening on a pipe or UNIX domain socket, the name is
+		* returned as a string.
+		*
+		* @return {(Object|String|null)} The address of the server
+		* @public
+		*/
+		address() {
+			if (this.options.noServer) throw new Error("The server is operating in \"noServer\" mode");
+			if (!this._server) return null;
+			return this._server.address();
+		}
+		/**
+		* Stop the server from accepting new connections and emit the `'close'` event
+		* when all existing connections are closed.
+		*
+		* @param {Function} [cb] A one-time listener for the `'close'` event
+		* @public
+		*/
+		close(cb) {
+			if (this._state === CLOSED) {
+				if (cb) this.once("close", () => {
+					cb(/* @__PURE__ */ new Error("The server is not running"));
+				});
+				process.nextTick(emitClose, this);
+				return;
+			}
+			if (cb) this.once("close", cb);
+			if (this._state === CLOSING) return;
+			this._state = CLOSING;
+			if (this.options.noServer || this.options.server) {
+				if (this._server) {
+					this._removeListeners();
+					this._removeListeners = this._server = null;
+				}
+				if (this.clients) if (!this.clients.size) process.nextTick(emitClose, this);
+				else this._shouldEmitClose = true;
+				else process.nextTick(emitClose, this);
+			} else {
+				const server = this._server;
+				this._removeListeners();
+				this._removeListeners = this._server = null;
+				server.close(() => {
+					emitClose(this);
+				});
+			}
+		}
+		/**
+		* See if a given request should be handled by this server instance.
+		*
+		* @param {http.IncomingMessage} req Request object to inspect
+		* @return {Boolean} `true` if the request is valid, else `false`
+		* @public
+		*/
+		shouldHandle(req) {
+			if (this.options.path) {
+				const index = req.url.indexOf("?");
+				if ((index !== -1 ? req.url.slice(0, index) : req.url) !== this.options.path) return false;
+			}
+			return true;
+		}
+		/**
+		* Handle a HTTP Upgrade request.
+		*
+		* @param {http.IncomingMessage} req The request object
+		* @param {Duplex} socket The network socket between the server and client
+		* @param {Buffer} head The first packet of the upgraded stream
+		* @param {Function} cb Callback
+		* @public
+		*/
+		handleUpgrade(req, socket, head, cb) {
+			socket.on("error", socketOnError);
+			const key = req.headers["sec-websocket-key"];
+			const upgrade = req.headers.upgrade;
+			const version = +req.headers["sec-websocket-version"];
+			if (req.method !== "GET") {
+				abortHandshakeOrEmitwsClientError(this, req, socket, 405, "Invalid HTTP method");
+				return;
+			}
+			if (upgrade === void 0 || upgrade.toLowerCase() !== "websocket") {
+				abortHandshakeOrEmitwsClientError(this, req, socket, 400, "Invalid Upgrade header");
+				return;
+			}
+			if (key === void 0 || !keyRegex.test(key)) {
+				abortHandshakeOrEmitwsClientError(this, req, socket, 400, "Missing or invalid Sec-WebSocket-Key header");
+				return;
+			}
+			if (version !== 13 && version !== 8) {
+				abortHandshakeOrEmitwsClientError(this, req, socket, 400, "Missing or invalid Sec-WebSocket-Version header", { "Sec-WebSocket-Version": "13, 8" });
+				return;
+			}
+			if (!this.shouldHandle(req)) {
+				abortHandshake(socket, 400);
+				return;
+			}
+			const secWebSocketProtocol = req.headers["sec-websocket-protocol"];
+			let protocols = /* @__PURE__ */ new Set();
+			if (secWebSocketProtocol !== void 0) try {
+				protocols = subprotocol.parse(secWebSocketProtocol);
+			} catch (err) {
+				abortHandshakeOrEmitwsClientError(this, req, socket, 400, "Invalid Sec-WebSocket-Protocol header");
+				return;
+			}
+			const secWebSocketExtensions = req.headers["sec-websocket-extensions"];
+			const extensions = {};
+			if (this.options.perMessageDeflate && secWebSocketExtensions !== void 0) {
+				const perMessageDeflate = new PerMessageDeflate({
+					...this.options.perMessageDeflate,
+					isServer: true,
+					maxPayload: this.options.maxPayload
+				});
+				try {
+					const offers = extension.parse(secWebSocketExtensions);
+					if (offers[PerMessageDeflate.extensionName]) {
+						perMessageDeflate.accept(offers[PerMessageDeflate.extensionName]);
+						extensions[PerMessageDeflate.extensionName] = perMessageDeflate;
+					}
+				} catch (err) {
+					abortHandshakeOrEmitwsClientError(this, req, socket, 400, "Invalid or unacceptable Sec-WebSocket-Extensions header");
+					return;
+				}
+			}
+			if (this.options.verifyClient) {
+				const info = {
+					origin: req.headers[`${version === 8 ? "sec-websocket-origin" : "origin"}`],
+					secure: !!(req.socket.authorized || req.socket.encrypted),
+					req
+				};
+				if (this.options.verifyClient.length === 2) {
+					this.options.verifyClient(info, (verified, code, message, headers) => {
+						if (!verified) return abortHandshake(socket, code || 401, message, headers);
+						this.completeUpgrade(extensions, key, protocols, req, socket, head, cb);
+					});
+					return;
+				}
+				if (!this.options.verifyClient(info)) return abortHandshake(socket, 401);
+			}
+			this.completeUpgrade(extensions, key, protocols, req, socket, head, cb);
+		}
+		/**
+		* Upgrade the connection to WebSocket.
+		*
+		* @param {Object} extensions The accepted extensions
+		* @param {String} key The value of the `Sec-WebSocket-Key` header
+		* @param {Set} protocols The subprotocols
+		* @param {http.IncomingMessage} req The request object
+		* @param {Duplex} socket The network socket between the server and client
+		* @param {Buffer} head The first packet of the upgraded stream
+		* @param {Function} cb Callback
+		* @throws {Error} If called more than once with the same socket
+		* @private
+		*/
+		completeUpgrade(extensions, key, protocols, req, socket, head, cb) {
+			if (!socket.readable || !socket.writable) return socket.destroy();
+			if (socket[kWebSocket]) throw new Error("server.handleUpgrade() was called more than once with the same socket, possibly due to a misconfiguration");
+			if (this._state > RUNNING) return abortHandshake(socket, 503);
+			const headers = [
+				"HTTP/1.1 101 Switching Protocols",
+				"Upgrade: websocket",
+				"Connection: Upgrade",
+				`Sec-WebSocket-Accept: ${createHash("sha1").update(key + GUID).digest("base64")}`
+			];
+			const ws = new this.options.WebSocket(null, void 0, this.options);
+			if (protocols.size) {
+				const protocol = this.options.handleProtocols ? this.options.handleProtocols(protocols, req) : protocols.values().next().value;
+				if (protocol) {
+					headers.push(`Sec-WebSocket-Protocol: ${protocol}`);
+					ws._protocol = protocol;
+				}
+			}
+			if (extensions[PerMessageDeflate.extensionName]) {
+				const params = extensions[PerMessageDeflate.extensionName].params;
+				const value = extension.format({ [PerMessageDeflate.extensionName]: [params] });
+				headers.push(`Sec-WebSocket-Extensions: ${value}`);
+				ws._extensions = extensions;
+			}
+			this.emit("headers", headers, req);
+			socket.write(headers.concat("\r\n").join("\r\n"));
+			socket.removeListener("error", socketOnError);
+			ws.setSocket(socket, head, {
+				allowSynchronousEvents: this.options.allowSynchronousEvents,
+				maxPayload: this.options.maxPayload,
+				skipUTF8Validation: this.options.skipUTF8Validation
+			});
+			if (this.clients) {
+				this.clients.add(ws);
+				ws.on("close", () => {
+					this.clients.delete(ws);
+					if (this._shouldEmitClose && !this.clients.size) process.nextTick(emitClose, this);
+				});
+			}
+			cb(ws, req);
+		}
+	};
+	module.exports = WebSocketServer;
+	/**
+	* Add event listeners on an `EventEmitter` using a map of <event, listener>
+	* pairs.
+	*
+	* @param {EventEmitter} server The event emitter
+	* @param {Object.<String, Function>} map The listeners to add
+	* @return {Function} A function that will remove the added listeners when
+	*     called
+	* @private
+	*/
+	function addListeners(server, map) {
+		for (const event of Object.keys(map)) server.on(event, map[event]);
+		return function removeListeners() {
+			for (const event of Object.keys(map)) server.removeListener(event, map[event]);
+		};
+	}
+	/**
+	* Emit a `'close'` event on an `EventEmitter`.
+	*
+	* @param {EventEmitter} server The event emitter
+	* @private
+	*/
+	function emitClose(server) {
+		server._state = CLOSED;
+		server.emit("close");
+	}
+	/**
+	* Handle socket errors.
+	*
+	* @private
+	*/
+	function socketOnError() {
+		this.destroy();
+	}
+	/**
+	* Close the connection when preconditions are not fulfilled.
+	*
+	* @param {Duplex} socket The socket of the upgrade request
+	* @param {Number} code The HTTP response status code
+	* @param {String} [message] The HTTP response body
+	* @param {Object} [headers] Additional HTTP response headers
+	* @private
+	*/
+	function abortHandshake(socket, code, message, headers) {
+		message = message || http.STATUS_CODES[code];
+		headers = {
+			Connection: "close",
+			"Content-Type": "text/html",
+			"Content-Length": Buffer.byteLength(message),
+			...headers
+		};
+		socket.once("finish", socket.destroy);
+		socket.end(`HTTP/1.1 ${code} ${http.STATUS_CODES[code]}\r\n` + Object.keys(headers).map((h) => `${h}: ${headers[h]}`).join("\r\n") + "\r\n\r\n" + message);
+	}
+	/**
+	* Emit a `'wsClientError'` event on a `WebSocketServer` if there is at least
+	* one listener for it, otherwise call `abortHandshake()`.
+	*
+	* @param {WebSocketServer} server The WebSocket server
+	* @param {http.IncomingMessage} req The request object
+	* @param {Duplex} socket The socket of the upgrade request
+	* @param {Number} code The HTTP response status code
+	* @param {String} message The HTTP response body
+	* @param {Object} [headers] The HTTP response headers
+	* @private
+	*/
+	function abortHandshakeOrEmitwsClientError(server, req, socket, code, message, headers) {
+		if (server.listenerCount("wsClientError")) {
+			const err = new Error(message);
+			Error.captureStackTrace(err, abortHandshakeOrEmitwsClientError);
+			server.emit("wsClientError", err, socket, req);
+		} else abortHandshake(socket, code, message, headers);
+	}
+}));
+require_stream();
+require_extension();
+require_permessage_deflate();
+require_receiver();
+require_sender();
+require_subprotocol();
+var import_websocket = /* @__PURE__ */ __toESM(require_websocket(), 1);
+require_websocket_server();
+var wrapper_default = import_websocket.default;
+//#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/node/NodeWebSocketTransport.js
+/**
+* @license
+* Copyright 2018 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
+var NodeWebSocketTransport_exports = /* @__PURE__ */ __exportAll({ NodeWebSocketTransport: () => NodeWebSocketTransport });
+/**
+* @internal
+*/
+var NodeWebSocketTransport = class NodeWebSocketTransport {
+	static create(url, headers) {
+		return new Promise((resolve, reject) => {
+			const ws = new wrapper_default(url, [], {
+				followRedirects: true,
+				perMessageDeflate: false,
+				allowSynchronousEvents: false,
+				maxPayload: 256 * 1024 * 1024,
+				headers: {
+					"User-Agent": `Puppeteer ${packageVersion}`,
+					...headers
+				}
+			});
+			ws.addEventListener("open", () => {
+				return resolve(new NodeWebSocketTransport(ws));
+			});
+			ws.addEventListener("error", reject);
+		});
+	}
+	#ws;
+	onmessage;
+	onclose;
+	constructor(ws) {
+		this.#ws = ws;
+		this.#ws.addEventListener("message", (event) => {
+			if (this.onmessage) this.onmessage.call(null, event.data);
+		});
+		this.#ws.addEventListener("close", () => {
+			if (this.onclose) this.onclose.call(null);
+		});
+		this.#ws.addEventListener("error", () => {});
+	}
+	send(message) {
+		this.#ws.send(message);
+	}
+	close() {
+		this.#ws.close();
+	}
+};
+//#endregion
 //#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/node/PipeTransport.js
 /**
 * @internal
@@ -284575,7 +287314,7 @@ var PipeTransport = class {
 	onmessage;
 	constructor(pipeWrite, pipeRead) {
 		this.#pipeWrite = pipeWrite;
-		const pipeReadEmitter = this.#subscriptions.use(new EventEmitter$6(pipeRead));
+		const pipeReadEmitter = this.#subscriptions.use(new EventEmitter$8(pipeRead));
 		pipeReadEmitter.on("data", (buffer) => {
 			return this.#dispatch(buffer);
 		});
@@ -284583,7 +287322,7 @@ var PipeTransport = class {
 			if (this.onclose) this.onclose.call(null);
 		});
 		pipeReadEmitter.on("error", debugError);
-		this.#subscriptions.use(new EventEmitter$6(pipeWrite)).on("error", debugError);
+		this.#subscriptions.use(new EventEmitter$8(pipeWrite)).on("error", debugError);
 	}
 	send(message) {
 		assert$2(!this.#isClosed, "`PipeTransport` is closed.");
@@ -284774,7 +287513,7 @@ var BrowserLauncher = class {
 		const bidiOnly = process.env["PUPPETEER_WEBDRIVER_BIDI_ONLY"] === "true";
 		const BiDi = await import(
 			/* webpackIgnore: true */
-			"./bidi-du3ZDQ6f.mjs"
+			"./bidi-D6VK8MCE.mjs"
 );
 		const bidiConnection = await BiDi.connectBidiOverCdp(cdpConnection);
 		return await BiDi.BidiBrowser.create({
@@ -284796,7 +287535,7 @@ var BrowserLauncher = class {
 		const transport = await NodeWebSocketTransport.create(browserWSEndpoint);
 		const BiDi = await import(
 			/* webpackIgnore: true */
-			"./bidi-du3ZDQ6f.mjs"
+			"./bidi-D6VK8MCE.mjs"
 );
 		const bidiConnection = new BiDi.BidiConnection(browserWSEndpoint, transport, opts.idGenerator, opts.slowMo, opts.protocolTimeout);
 		return await BiDi.BidiBrowser.create({
@@ -284851,6 +287590,25 @@ var BrowserLauncher = class {
 		return executablePath;
 	}
 };
+//#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/node/LaunchOptions.js
+/**
+* @license
+* Copyright 2020 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
+var LaunchOptions_exports = /* @__PURE__ */ __exportAll({ convertPuppeteerChannelToBrowsersChannel: () => convertPuppeteerChannelToBrowsersChannel });
+/**
+* @internal
+*/
+function convertPuppeteerChannelToBrowsersChannel(channel) {
+	switch (channel) {
+		case "chrome": return ChromeReleaseChannel.STABLE;
+		case "chrome-dev": return ChromeReleaseChannel.DEV;
+		case "chrome-beta": return ChromeReleaseChannel.BETA;
+		case "chrome-canary": return ChromeReleaseChannel.CANARY;
+	}
+}
 //#endregion
 //#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/node/util/fs.js
 /**
@@ -285475,7 +288233,26 @@ const CRF_VALUE = 30;
 const DEFAULT_FPS = 30;
 const debugFfmpeg = (0, import_src.default)("puppeteer:ffmpeg");
 //#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/node/node.js
+/**
+* @license
+* Copyright 2022 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
+//#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/index.js
+/**
+* @license
+* Copyright 2017 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
+//#endregion
 //#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/puppeteer-core.js
+/**
+* @license
+* Copyright 2017 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 environment.value = {
 	fs,
 	path,
@@ -287635,4 +290412,4 @@ if (isEntrypoint(import.meta.url)) main().catch((err) => {
 	process.exit(1);
 });
 //#endregion
-export { parseOptionalParentPid, parseSidecarLaunchOptions, startSidecar };
+export { NodeWebSocketTransport_exports as n, parseOptionalParentPid, parseSidecarLaunchOptions, startSidecar, LaunchOptions_exports as t };

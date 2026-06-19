@@ -1,5 +1,5 @@
-import { s as __toESM } from "./chunk-B6ditiVD.mjs";
-import { t as packageVersion } from "./version-DthN7kjE.mjs";
+import { s as __toESM } from "./rolldown-runtime-DlpNvrWU.mjs";
+import { t as packageVersion } from "./version-CwgB0SQw.mjs";
 //#region ../../node_modules/puppeteer-core/lib/esm/third_party/rxjs/rxjs.js
 /**
 Apache License
@@ -2791,7 +2791,7 @@ let debugModule = null;
 * @internal
 */
 async function importDebug() {
-	if (!debugModule) debugModule = (await import("./src-B9BmFhjL.mjs").then((n) => /* @__PURE__ */ __toESM(n.t(), 1))).default;
+	if (!debugModule) debugModule = (await import("./src-BF-NK-y6.mjs").then((n) => /* @__PURE__ */ __toESM(n.t(), 1))).default;
 	return debugModule;
 }
 /**
@@ -11646,6 +11646,13 @@ var WebWorker = class extends EventEmitter {
 		throw new UnsupportedOperation("WebWorker.close() is not supported");
 	}
 };
+//#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/api/api.js
+/**
+* @license
+* Copyright 2022 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 //#endregion
 //#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/cdp/Accessibility.js
 /**
@@ -21800,6 +21807,11 @@ async function _connectToCdpBrowser(connectionTransport, url, options) {
 		return connection.send("Browser.close").catch(debugError);
 	}, targetFilter, isPageTarget, void 0, networkEnabled, issuesEnabled, handleDevToolsAsPage, blocklist, allowlist);
 }
+/**
+* @license
+* Copyright 2021 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 Object.freeze({
 	"Slow 3G": {
 		download: 500 * 1e3 / 8 * .8,
@@ -21822,6 +21834,13 @@ Object.freeze({
 		latency: 60 * 2.75
 	}
 });
+//#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/cdp/cdp.js
+/**
+* @license
+* Copyright 2023 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 //#endregion
 //#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/common/Device.js
 /**
@@ -23426,7 +23445,7 @@ async function _connectToBiDiBrowser(connectionTransport, url, options) {
 	const { bidiConnection, cdpConnection, closeCallback } = await getBiDiConnection(connectionTransport, url, options);
 	return await (await import(
 		/* webpackIgnore: true */
-		"./bidi-du3ZDQ6f.mjs"
+		"./bidi-D6VK8MCE.mjs"
 )).BidiBrowser.create({
 		connection: bidiConnection,
 		cdpConnection,
@@ -23449,7 +23468,7 @@ async function _connectToBiDiBrowser(connectionTransport, url, options) {
 async function getBiDiConnection(connectionTransport, url, options) {
 	const BiDi = await import(
 		/* webpackIgnore: true */
-		"./bidi-du3ZDQ6f.mjs"
+		"./bidi-D6VK8MCE.mjs"
 );
 	const { slowMo = 0, protocolTimeout, idGenerator = createIncrementalIdGenerator() } = options;
 	const pureBidiConnection = new BiDi.BidiConnection(url, connectionTransport, idGenerator, slowMo, protocolTimeout);
@@ -23483,7 +23502,7 @@ async function getBiDiConnection(connectionTransport, url, options) {
 * SPDX-License-Identifier: Apache-2.0
 */
 const getWebSocketTransportClass = async () => {
-	return isNode ? (await import("./NodeWebSocketTransport-CIJNr5hR.mjs").then((n) => n.n)).NodeWebSocketTransport : (await import("./BrowserWebSocketTransport-CR16wsxL.mjs").then((n) => n.t)).BrowserWebSocketTransport;
+	return isNode ? (await import("./index.mjs").then((n) => n.n)).NodeWebSocketTransport : (await import("./BrowserWebSocketTransport-BYKoB3VP.mjs").then((n) => n.t)).BrowserWebSocketTransport;
 };
 /**
 * Users should never call this directly; it's called when calling
@@ -23519,10 +23538,10 @@ async function getConnectionTransport(options) {
 			endpointUrl: connectionURL
 		};
 	} else if (options.channel && isNode) {
-		const { detectBrowserPlatform, resolveDefaultUserDataDir, Browser } = await import("./main-BDBh5RkZ.mjs").then((n) => n.t);
+		const { detectBrowserPlatform, resolveDefaultUserDataDir, Browser } = await import("./main-4v1XJRMu.mjs").then((n) => n.t);
 		const platform = detectBrowserPlatform();
 		if (!platform) throw new Error("Could not detect required browser platform");
-		const { convertPuppeteerChannelToBrowsersChannel } = await import("./LaunchOptions-DzpdU-vJ.mjs").then((n) => n.t);
+		const { convertPuppeteerChannelToBrowsersChannel } = await import("./index.mjs").then((n) => n.t);
 		const { join } = await import("node:path");
 		const portPath = join(resolveDefaultUserDataDir(Browser.CHROME, platform, convertPuppeteerChannelToBrowsersChannel(options.channel)), "DevToolsActivePort");
 		try {
@@ -23655,6 +23674,13 @@ var Puppeteer = class {
 	}
 };
 //#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/common/common.js
+/**
+* @license
+* Copyright 2022 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
+//#endregion
 //#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/revisions.js
 /**
 * @license
@@ -23669,5 +23695,19 @@ const PUPPETEER_REVISIONS = Object.freeze({
 	"chrome-headless-shell": "148.0.7778.97",
 	firefox: "stable_150.0.1"
 });
+//#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/util/util.js
+/**
+* @license
+* Copyright 2022 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
+//#endregion
+//#region ../../node_modules/puppeteer-core/lib/esm/puppeteer/index-browser.js
+/**
+* @license
+* Copyright 2017 Google Inc.
+* SPDX-License-Identifier: Apache-2.0
+*/
 //#endregion
 export { WEB_PERMISSION_TO_PROTOCOL_PERMISSION as $, throwIfDetached as A, bufferCount as At, ARIAQueryHandler as B, lastValueFrom as Bt, createIncrementalIdGenerator as C, stringToTypedArray as Ct, STATUS_TEXTS as D, DisposableStack as Dt, InterceptResolutionAction as E, EventEmitter as Et, guarded as F, filter as Ft, AsyncIterableUtil as G, switchMap as Gt, interpolateFunction as H, of as Ht, inertIfDisposed as I, first as It, CDPSession as J, timer as Jt, Dialog as K, takeUntil as Kt, invokeAtMostOnceForArguments as L, firstValueFrom as Lt, bindIsolatedHandle as M, concatMap as Mt, JSHandle as N, defer as Nt, handleError as O, asyncDisposeSymbol as Ot, bubble as P, delayWhen as Pt, Browser as Q, throwIfDisposed as R, from as Rt, Touchscreen as S, stringToBase64 as St, HTTPRequest as T, environment as Tt, stringifyFunction as U, race as Ut, LazyArg as V, map as Vt, isErrorLike as W, raceWith as Wt, BrowserContext as X, CDPSessionEvent as Y, Deferred as Z, Realm as _, TargetCloseError as _t, SecurityDetails as a, fromAbortSignal as at, Mouse as b, UnsupportedOperation as bt, Connection as c, getSourceUrlComment as ct, ConsoleMessage as d, isRegExp as dt, DEFAULT_VIEWPORT as et, Accessibility as f, isString as ft, TargetType as g, ProtocolError as gt, Target as h, ConnectionClosedError as ht, Tracing as i, evaluationString as it, ElementHandle as j, combineLatest as jt, Frame as k, disposeSymbol as kt, CallbackRegistry as l, isDate as lt, WebWorkerEvent as m, timeout as mt, Puppeteer as n, SOURCE_URL_REGEX as nt, EmulationManager as o, fromEmitterEvent as ot, WebWorker as p, parsePDFOptions as pt, DeviceRequestPrompt as q, tap as qt, CdpBrowser as r, debugError as rt, Coverage as s, getSourcePuppeteerURLIfAvailable as st, PUPPETEER_REVISIONS as t, PuppeteerURL as tt, FileChooser as u, isPlainObject as ut, Page as v, TimeoutError as vt, HTTPResponse as w, assert as wt, MouseButton as x, debug as xt, Keyboard as y, TouchError as yt, scriptInjector as z, fromEvent as zt };
